@@ -1,0 +1,1001 @@
+tournament_name,stage_name,map_name,aggregation_level,total_maps_played,attacker_win_pct,defender_win_pct
+"Valorant Champions 2026","All Stages",Abyss,Tournament,8,55.00,45.00
+"VCT 2026: Americas Stage 2","All Stages",Abyss,Tournament,7,53.00,47.00
+"VCT 2026: Pacific Stage 2","All Stages",Abyss,Tournament,6,53.00,47.00
+"VCT 2026: EMEA Stage 2","All Stages",Abyss,Tournament,5,59.00,41.00
+"Valorant Masters Santiago 2026","All Stages",Abyss,Tournament,9,50.00,50.00
+"VCT 2026: Americas Kickoff","All Stages",Abyss,Tournament,13,54.00,46.00
+"VCT 2026: EMEA Kickoff","All Stages",Abyss,Tournament,16,53.00,47.00
+"VCT 2026: Pacific Kickoff","All Stages",Abyss,Tournament,8,52.00,48.00
+"VCT 2026: China Kickoff","All Stages",Abyss,Tournament,17,55.00,45.00
+"Valorant Champions 2026",Playoffs,Abyss,Substage,2,49.00,51.00
+"Valorant Champions 2026",Playoffs,Abyss,Substage,1,71.00,29.00
+"Valorant Champions 2026",Playoffs,Abyss,Substage,1,43.00,57.00
+"Valorant Champions 2026","Group Stage",Abyss,Substage,1,44.00,56.00
+"Valorant Champions 2026","Group Stage",Abyss,Substage,1,61.00,39.00
+"Valorant Champions 2026","Group Stage",Abyss,Substage,1,55.00,45.00
+"Valorant Champions 2026","Group Stage",Abyss,Substage,1,63.00,37.00
+"VCT 2026: Americas Stage 2",Playoffs,Abyss,Substage,1,45.00,55.00
+"VCT 2026: Americas Stage 2",Playoffs,Abyss,Substage,1,46.00,54.00
+"VCT 2026: Americas Stage 2",Playoffs,Abyss,Substage,1,56.00,44.00
+"VCT 2026: Americas Stage 2",Playoffs,Abyss,Substage,1,50.00,50.00
+"VCT 2026: Americas Stage 2",Playoffs,Abyss,Substage,1,41.00,59.00
+"VCT 2026: Americas Stage 2",Playoffs,Abyss,Substage,1,44.00,56.00
+"VCT 2026: Americas Stage 2",Playoffs,Abyss,Substage,1,83.00,17.00
+"VCT 2026: Pacific Stage 2",Playoffs,Abyss,Substage,2,62.00,38.00
+"VCT 2026: Pacific Stage 2",Playoffs,Abyss,Substage,1,47.00,53.00
+"VCT 2026: Pacific Stage 2",Playoffs,Abyss,Substage,1,48.00,52.00
+"VCT 2026: Pacific Stage 2",Playoffs,Abyss,Substage,2,50.00,50.00
+"VCT 2026: EMEA Stage 2",Playoffs,Abyss,Substage,1,63.00,38.00
+"VCT 2026: EMEA Stage 2",Playoffs,Abyss,Substage,1,59.00,41.00
+"VCT 2026: EMEA Stage 2",Playoffs,Abyss,Substage,1,54.00,46.00
+"VCT 2026: EMEA Stage 2",Playoffs,Abyss,Substage,2,60.00,40.00
+"Valorant Masters Santiago 2026",Playoffs,Abyss,Substage,2,53.00,47.00
+"Valorant Masters Santiago 2026",Playoffs,Abyss,Substage,1,45.00,55.00
+"Valorant Masters Santiago 2026",Playoffs,Abyss,Substage,1,71.00,29.00
+"Valorant Masters Santiago 2026",Playoffs,Abyss,Substage,1,31.00,69.00
+"Valorant Masters Santiago 2026",Playoffs,Abyss,Substage,1,29.00,71.00
+"Valorant Masters Santiago 2026","Swiss Stage",Abyss,Substage,1,70.00,30.00
+"Valorant Masters Santiago 2026","Swiss Stage",Abyss,Substage,1,38.00,62.00
+"Valorant Masters Santiago 2026","Swiss Stage",Abyss,Substage,1,53.00,47.00
+"VCT 2026: Americas Kickoff","Main Event",Abyss,Substage,3,45.00,55.00
+"VCT 2026: Americas Kickoff","Main Event",Abyss,Substage,1,35.00,65.00
+"VCT 2026: Americas Kickoff","Main Event",Abyss,Substage,2,64.00,36.00
+"VCT 2026: Americas Kickoff","Main Event",Abyss,Substage,1,76.00,24.00
+"VCT 2026: Americas Kickoff","Main Event",Abyss,Substage,2,63.00,37.00
+"VCT 2026: Americas Kickoff","Main Event",Abyss,Substage,1,42.00,58.00
+"VCT 2026: Americas Kickoff","Main Event",Abyss,Substage,1,67.00,33.00
+"VCT 2026: Americas Kickoff","Main Event",Abyss,Substage,1,52.00,48.00
+"VCT 2026: Americas Kickoff","Main Event",Abyss,Substage,1,41.00,59.00
+"VCT 2026: EMEA Kickoff","Main Event",Abyss,Substage,2,46.00,54.00
+"VCT 2026: EMEA Kickoff","Main Event",Abyss,Substage,2,51.00,49.00
+"VCT 2026: EMEA Kickoff","Main Event",Abyss,Substage,1,58.00,42.00
+"VCT 2026: EMEA Kickoff","Main Event",Abyss,Substage,3,40.00,60.00
+"VCT 2026: EMEA Kickoff","Main Event",Abyss,Substage,1,57.00,43.00
+"VCT 2026: EMEA Kickoff","Main Event",Abyss,Substage,1,92.00,8.00
+"VCT 2026: EMEA Kickoff","Main Event",Abyss,Substage,1,61.00,39.00
+"VCT 2026: EMEA Kickoff","Main Event",Abyss,Substage,1,43.00,57.00
+"VCT 2026: EMEA Kickoff","Main Event",Abyss,Substage,1,67.00,33.00
+"VCT 2026: EMEA Kickoff","Main Event",Abyss,Substage,1,67.00,33.00
+"VCT 2026: EMEA Kickoff","Main Event",Abyss,Substage,1,54.00,46.00
+"VCT 2026: EMEA Kickoff","Main Event",Abyss,Substage,1,42.00,58.00
+"VCT 2026: Pacific Kickoff","Main Event",Abyss,Substage,2,54.00,46.00
+"VCT 2026: Pacific Kickoff","Main Event",Abyss,Substage,1,46.00,54.00
+"VCT 2026: Pacific Kickoff","Main Event",Abyss,Substage,1,41.00,59.00
+"VCT 2026: Pacific Kickoff","Main Event",Abyss,Substage,1,75.00,25.00
+"VCT 2026: Pacific Kickoff","Main Event",Abyss,Substage,1,38.00,63.00
+"VCT 2026: Pacific Kickoff","Main Event",Abyss,Substage,1,46.00,54.00
+"VCT 2026: Pacific Kickoff","Main Event",Abyss,Substage,1,68.00,32.00
+"VCT 2026: China Kickoff","Main Event",Abyss,Substage,2,51.00,49.00
+"VCT 2026: China Kickoff","Main Event",Abyss,Substage,4,53.00,47.00
+"VCT 2026: China Kickoff","Main Event",Abyss,Substage,1,57.00,43.00
+"VCT 2026: China Kickoff","Main Event",Abyss,Substage,1,42.00,58.00
+"VCT 2026: China Kickoff","Main Event",Abyss,Substage,1,70.00,30.00
+"VCT 2026: China Kickoff","Main Event",Abyss,Substage,1,65.00,35.00
+"VCT 2026: China Kickoff","Main Event",Abyss,Substage,1,33.00,67.00
+"VCT 2026: China Kickoff","Main Event",Abyss,Substage,1,58.00,42.00
+"VCT 2026: China Kickoff","Main Event",Abyss,Substage,1,61.00,39.00
+"VCT 2026: China Kickoff","Main Event",Abyss,Substage,1,58.00,42.00
+"VCT 2026: China Kickoff","Main Event",Abyss,Substage,2,51.00,49.00
+"VCT 2026: China Kickoff","Main Event",Abyss,Substage,1,57.00,43.00
+"Valorant Champions 2026",Playoffs,Abyss,Stage,4,54.00,46.00
+"Valorant Champions 2026","Group Stage",Abyss,Stage,4,56.00,44.00
+"VCT 2026: Americas Stage 2",Playoffs,Abyss,Stage,7,53.00,47.00
+"VCT 2026: Pacific Stage 2",Playoffs,Abyss,Stage,6,53.00,47.00
+"VCT 2026: EMEA Stage 2",Playoffs,Abyss,Stage,5,59.00,41.00
+"Valorant Masters Santiago 2026",Playoffs,Abyss,Stage,6,48.00,53.00
+"Valorant Masters Santiago 2026","Swiss Stage",Abyss,Stage,3,54.00,46.00
+"VCT 2026: Americas Kickoff","Main Event",Abyss,Stage,13,54.00,46.00
+"VCT 2026: EMEA Kickoff","Main Event",Abyss,Stage,16,53.00,47.00
+"VCT 2026: Pacific Kickoff","Main Event",Abyss,Stage,8,52.00,48.00
+"VCT 2026: China Kickoff","Main Event",Abyss,Stage,17,55.00,45.00
+"Valorant Champions 2026","All Stages",Ascent,Tournament,13,45.00,55.00
+"VCT 2026: Americas Stage 2","All Stages",Ascent,Tournament,15,45.00,55.00
+"VCT 2026: Pacific Stage 2","All Stages",Ascent,Tournament,24,50.00,50.00
+"VCT 2026: EMEA Stage 2","All Stages",Ascent,Tournament,26,46.00,54.00
+"VCT 2026: China Stage 2","All Stages",Ascent,Tournament,22,45.00,55.00
+"Valorant Masters London 2026","All Stages",Ascent,Tournament,7,43.00,57.00
+"VCT 2026: Americas Stage 1","All Stages",Ascent,Tournament,4,51.00,49.00
+"VCT 2026: EMEA Stage 1","All Stages",Ascent,Tournament,9,50.00,50.00
+"VCT 2026: Pacific Stage 1","All Stages",Ascent,Tournament,4,57.00,43.00
+"VCT 2026: China Stage 1","All Stages",Ascent,Tournament,1,25.00,75.00
+"Valorant Champions 2026",Playoffs,Ascent,Substage,1,54.00,46.00
+"Valorant Champions 2026",Playoffs,Ascent,Substage,2,39.00,61.00
+"Valorant Champions 2026",Playoffs,Ascent,Substage,1,32.00,68.00
+"Valorant Champions 2026",Playoffs,Ascent,Substage,1,35.00,65.00
+"Valorant Champions 2026",Playoffs,Ascent,Substage,1,59.00,41.00
+"Valorant Champions 2026","Group Stage",Ascent,Substage,2,33.00,67.00
+"Valorant Champions 2026","Group Stage",Ascent,Substage,1,57.00,43.00
+"Valorant Champions 2026","Group Stage",Ascent,Substage,1,50.00,50.00
+"Valorant Champions 2026","Group Stage",Ascent,Substage,1,55.00,45.00
+"Valorant Champions 2026","Group Stage",Ascent,Substage,1,47.00,53.00
+"Valorant Champions 2026","Group Stage",Ascent,Substage,1,45.00,55.00
+"VCT 2026: Americas Stage 2",Playoffs,Ascent,Substage,1,55.00,45.00
+"VCT 2026: Americas Stage 2",Playoffs,Ascent,Substage,1,17.00,83.00
+"VCT 2026: Americas Stage 2",Play-Ins,Ascent,Substage,2,43.00,57.00
+"VCT 2026: Americas Stage 2",Play-Ins,Ascent,Substage,1,43.00,57.00
+"VCT 2026: Americas Stage 2",Play-Ins,Ascent,Substage,1,41.00,59.00
+"VCT 2026: Americas Stage 2",Play-Ins,Ascent,Substage,1,71.00,29.00
+"VCT 2026: Americas Stage 2",Play-Ins,Ascent,Substage,2,37.00,63.00
+"VCT 2026: Americas Stage 2",Play-Ins,Ascent,Substage,1,58.00,42.00
+"VCT 2026: Americas Stage 2","Group Stage",Ascent,Substage,1,71.00,29.00
+"VCT 2026: Americas Stage 2","Group Stage",Ascent,Substage,1,43.00,57.00
+"VCT 2026: Americas Stage 2","Group Stage",Ascent,Substage,3,38.00,62.00
+"VCT 2026: Pacific Stage 2",Playoffs,Ascent,Substage,1,48.00,52.00
+"VCT 2026: Pacific Stage 2",Playoffs,Ascent,Substage,1,48.00,52.00
+"VCT 2026: Pacific Stage 2",Playoffs,Ascent,Substage,1,50.00,50.00
+"VCT 2026: Pacific Stage 2",Playoffs,Ascent,Substage,1,72.00,28.00
+"VCT 2026: Pacific Stage 2",Playoffs,Ascent,Substage,1,72.00,28.00
+"VCT 2026: Pacific Stage 2",Play-Ins,Ascent,Substage,1,58.00,42.00
+"VCT 2026: Pacific Stage 2",Play-Ins,Ascent,Substage,2,26.00,74.00
+"VCT 2026: Pacific Stage 2",Play-Ins,Ascent,Substage,2,43.00,57.00
+"VCT 2026: Pacific Stage 2",Play-Ins,Ascent,Substage,1,47.00,53.00
+"VCT 2026: Pacific Stage 2",Play-Ins,Ascent,Substage,2,60.00,40.00
+"VCT 2026: Pacific Stage 2","Group Stage",Ascent,Substage,4,53.00,47.00
+"VCT 2026: Pacific Stage 2","Group Stage",Ascent,Substage,4,48.00,52.00
+"VCT 2026: Pacific Stage 2","Group Stage",Ascent,Substage,3,52.00,48.00
+"VCT 2026: EMEA Stage 2",Playoffs,Ascent,Substage,1,39.00,61.00
+"VCT 2026: EMEA Stage 2",Playoffs,Ascent,Substage,1,47.00,53.00
+"VCT 2026: EMEA Stage 2",Playoffs,Ascent,Substage,2,74.00,26.00
+"VCT 2026: EMEA Stage 2",Playoffs,Ascent,Substage,1,24.00,76.00
+"VCT 2026: EMEA Stage 2",Play-Ins,Ascent,Substage,2,37.00,63.00
+"VCT 2026: EMEA Stage 2",Play-Ins,Ascent,Substage,2,48.00,52.00
+"VCT 2026: EMEA Stage 2",Play-Ins,Ascent,Substage,1,59.00,41.00
+"VCT 2026: EMEA Stage 2",Play-Ins,Ascent,Substage,1,43.00,57.00
+"VCT 2026: EMEA Stage 2","Group Stage",Ascent,Substage,5,50.00,50.00
+"VCT 2026: EMEA Stage 2","Group Stage",Ascent,Substage,4,51.00,49.00
+"VCT 2026: EMEA Stage 2","Group Stage",Ascent,Substage,6,35.00,65.00
+"VCT 2026: China Stage 2",Playoffs,Ascent,Substage,1,32.00,68.00
+"VCT 2026: China Stage 2",Playoffs,Ascent,Substage,1,41.00,59.00
+"VCT 2026: China Stage 2",Playoffs,Ascent,Substage,1,45.00,55.00
+"VCT 2026: China Stage 2",Play-Ins,Ascent,Substage,1,67.00,33.00
+"VCT 2026: China Stage 2",Play-Ins,Ascent,Substage,1,23.00,77.00
+"VCT 2026: China Stage 2",Play-Ins,Ascent,Substage,1,21.00,79.00
+"VCT 2026: China Stage 2",Play-Ins,Ascent,Substage,1,58.00,42.00
+"VCT 2026: China Stage 2",Play-Ins,Ascent,Substage,1,62.00,38.00
+"VCT 2026: China Stage 2",Play-Ins,Ascent,Substage,2,48.00,52.00
+"VCT 2026: China Stage 2",Play-Ins,Ascent,Substage,1,41.00,59.00
+"VCT 2026: China Stage 2","Group Stage",Ascent,Substage,6,41.00,59.00
+"VCT 2026: China Stage 2","Group Stage",Ascent,Substage,3,49.00,51.00
+"VCT 2026: China Stage 2","Group Stage",Ascent,Substage,2,59.00,41.00
+"Valorant Masters London 2026",Playoffs,Ascent,Substage,2,39.00,61.00
+"Valorant Masters London 2026",Playoffs,Ascent,Substage,1,35.00,65.00
+"Valorant Masters London 2026",Playoffs,Ascent,Substage,2,55.00,45.00
+"Valorant Masters London 2026",Playoffs,Ascent,Substage,1,33.00,67.00
+"Valorant Masters London 2026","Swiss Stage",Ascent,Substage,1,45.00,55.00
+"VCT 2026: Americas Stage 1",Playoffs,Ascent,Substage,1,55.00,45.00
+"VCT 2026: Americas Stage 1",Playoffs,Ascent,Substage,1,65.00,35.00
+"VCT 2026: Americas Stage 1",Playoffs,Ascent,Substage,1,50.00,50.00
+"VCT 2026: Americas Stage 1",Playoffs,Ascent,Substage,1,35.00,65.00
+"VCT 2026: EMEA Stage 1",Playoffs,Ascent,Substage,1,63.00,38.00
+"VCT 2026: EMEA Stage 1",Playoffs,Ascent,Substage,1,59.00,41.00
+"VCT 2026: EMEA Stage 1",Playoffs,Ascent,Substage,1,38.00,62.00
+"VCT 2026: EMEA Stage 1",Playoffs,Ascent,Substage,2,40.00,60.00
+"VCT 2026: EMEA Stage 1",Playoffs,Ascent,Substage,2,45.00,55.00
+"VCT 2026: EMEA Stage 1",Playoffs,Ascent,Substage,1,70.00,30.00
+"VCT 2026: EMEA Stage 1",Playoffs,Ascent,Substage,1,47.00,53.00
+"VCT 2026: Pacific Stage 1",Playoffs,Ascent,Substage,1,59.00,41.00
+"VCT 2026: Pacific Stage 1",Playoffs,Ascent,Substage,1,62.00,38.00
+"VCT 2026: Pacific Stage 1",Playoffs,Ascent,Substage,1,52.00,48.00
+"VCT 2026: Pacific Stage 1",Playoffs,Ascent,Substage,1,54.00,46.00
+"VCT 2026: China Stage 1",Playoffs,Ascent,Substage,1,25.00,75.00
+"Valorant Champions 2026",Playoffs,Ascent,Stage,6,44.00,56.00
+"Valorant Champions 2026","Group Stage",Ascent,Stage,7,46.00,54.00
+"VCT 2026: Americas Stage 2",Playoffs,Ascent,Stage,2,34.00,66.00
+"VCT 2026: Americas Stage 2",Play-Ins,Ascent,Stage,8,47.00,53.00
+"VCT 2026: Americas Stage 2","Group Stage",Ascent,Stage,5,45.00,55.00
+"VCT 2026: Pacific Stage 2",Playoffs,Ascent,Stage,5,57.00,43.00
+"VCT 2026: Pacific Stage 2",Play-Ins,Ascent,Stage,8,45.00,55.00
+"VCT 2026: Pacific Stage 2","Group Stage",Ascent,Stage,11,51.00,49.00
+"VCT 2026: EMEA Stage 2",Playoffs,Ascent,Stage,5,51.00,49.00
+"VCT 2026: EMEA Stage 2",Play-Ins,Ascent,Stage,6,45.00,55.00
+"VCT 2026: EMEA Stage 2","Group Stage",Ascent,Stage,15,44.00,56.00
+"VCT 2026: China Stage 2",Playoffs,Ascent,Stage,3,39.00,61.00
+"VCT 2026: China Stage 2",Play-Ins,Ascent,Stage,8,46.00,54.00
+"VCT 2026: China Stage 2","Group Stage",Ascent,Stage,11,47.00,53.00
+"Valorant Masters London 2026",Playoffs,Ascent,Stage,6,43.00,57.00
+"Valorant Masters London 2026","Swiss Stage",Ascent,Stage,1,45.00,55.00
+"VCT 2026: Americas Stage 1",Playoffs,Ascent,Stage,4,51.00,49.00
+"VCT 2026: EMEA Stage 1",Playoffs,Ascent,Stage,9,50.00,50.00
+"VCT 2026: Pacific Stage 1",Playoffs,Ascent,Stage,4,57.00,43.00
+"VCT 2026: China Stage 1",Playoffs,Ascent,Stage,1,25.00,75.00
+"VCT 2026: Americas Stage 1","All Stages",Bind,Tournament,7,54.00,46.00
+"VCT 2026: EMEA Stage 1","All Stages",Bind,Tournament,9,51.00,49.00
+"VCT 2026: Pacific Stage 1","All Stages",Bind,Tournament,8,58.00,42.00
+"VCT 2026: China Stage 1","All Stages",Bind,Tournament,14,51.00,49.00
+"Valorant Masters Santiago 2026","All Stages",Bind,Tournament,5,67.00,33.00
+"VCT 2026: Americas Kickoff","All Stages",Bind,Tournament,12,49.00,51.00
+"VCT 2026: EMEA Kickoff","All Stages",Bind,Tournament,12,54.00,46.00
+"VCT 2026: Pacific Kickoff","All Stages",Bind,Tournament,11,53.00,47.00
+"VCT 2026: China Kickoff","All Stages",Bind,Tournament,11,51.00,49.00
+"VCT 2026: Americas Stage 1","Group Stage",Bind,Substage,1,50.00,50.00
+"VCT 2026: Americas Stage 1","Group Stage",Bind,Substage,2,56.00,44.00
+"VCT 2026: Americas Stage 1","Group Stage",Bind,Substage,1,71.00,29.00
+"VCT 2026: Americas Stage 1","Group Stage",Bind,Substage,3,49.00,51.00
+"VCT 2026: EMEA Stage 1","Group Stage",Bind,Substage,3,48.00,52.00
+"VCT 2026: EMEA Stage 1","Group Stage",Bind,Substage,2,44.00,56.00
+"VCT 2026: EMEA Stage 1","Group Stage",Bind,Substage,1,71.00,29.00
+"VCT 2026: EMEA Stage 1","Group Stage",Bind,Substage,3,51.00,49.00
+"VCT 2026: Pacific Stage 1","Group Stage",Bind,Substage,2,57.00,43.00
+"VCT 2026: Pacific Stage 1","Group Stage",Bind,Substage,1,71.00,29.00
+"VCT 2026: Pacific Stage 1","Group Stage",Bind,Substage,2,48.00,52.00
+"VCT 2026: Pacific Stage 1","Group Stage",Bind,Substage,3,61.00,39.00
+"VCT 2026: China Stage 1","Group Stage",Bind,Substage,5,59.00,41.00
+"VCT 2026: China Stage 1","Group Stage",Bind,Substage,4,43.00,57.00
+"VCT 2026: China Stage 1","Group Stage",Bind,Substage,3,56.00,44.00
+"VCT 2026: China Stage 1","Group Stage",Bind,Substage,2,40.00,60.00
+"Valorant Masters Santiago 2026",Playoffs,Bind,Substage,1,63.00,38.00
+"Valorant Masters Santiago 2026",Playoffs,Bind,Substage,1,50.00,50.00
+"Valorant Masters Santiago 2026",Playoffs,Bind,Substage,1,81.00,19.00
+"Valorant Masters Santiago 2026","Swiss Stage",Bind,Substage,1,69.00,31.00
+"Valorant Masters Santiago 2026","Swiss Stage",Bind,Substage,1,79.00,21.00
+"VCT 2026: Americas Kickoff","Main Event",Bind,Substage,2,59.00,41.00
+"VCT 2026: Americas Kickoff","Main Event",Bind,Substage,1,63.00,38.00
+"VCT 2026: Americas Kickoff","Main Event",Bind,Substage,1,42.00,58.00
+"VCT 2026: Americas Kickoff","Main Event",Bind,Substage,1,71.00,29.00
+"VCT 2026: Americas Kickoff","Main Event",Bind,Substage,1,37.00,63.00
+"VCT 2026: Americas Kickoff","Main Event",Bind,Substage,1,41.00,59.00
+"VCT 2026: Americas Kickoff","Main Event",Bind,Substage,1,41.00,59.00
+"VCT 2026: Americas Kickoff","Main Event",Bind,Substage,1,33.00,67.00
+"VCT 2026: Americas Kickoff","Main Event",Bind,Substage,2,40.00,60.00
+"VCT 2026: Americas Kickoff","Main Event",Bind,Substage,1,59.00,41.00
+"VCT 2026: EMEA Kickoff","Main Event",Bind,Substage,2,65.00,35.00
+"VCT 2026: EMEA Kickoff","Main Event",Bind,Substage,1,41.00,59.00
+"VCT 2026: EMEA Kickoff","Main Event",Bind,Substage,2,40.00,60.00
+"VCT 2026: EMEA Kickoff","Main Event",Bind,Substage,1,75.00,25.00
+"VCT 2026: EMEA Kickoff","Main Event",Bind,Substage,1,38.00,62.00
+"VCT 2026: EMEA Kickoff","Main Event",Bind,Substage,1,58.00,42.00
+"VCT 2026: EMEA Kickoff","Main Event",Bind,Substage,1,33.00,67.00
+"VCT 2026: EMEA Kickoff","Main Event",Bind,Substage,1,81.00,19.00
+"VCT 2026: EMEA Kickoff","Main Event",Bind,Substage,1,44.00,56.00
+"VCT 2026: EMEA Kickoff","Main Event",Bind,Substage,1,65.00,35.00
+"VCT 2026: Pacific Kickoff","Main Event",Bind,Substage,1,48.00,52.00
+"VCT 2026: Pacific Kickoff","Main Event",Bind,Substage,2,47.00,53.00
+"VCT 2026: Pacific Kickoff","Main Event",Bind,Substage,1,67.00,33.00
+"VCT 2026: Pacific Kickoff","Main Event",Bind,Substage,3,55.00,45.00
+"VCT 2026: Pacific Kickoff","Main Event",Bind,Substage,1,43.00,57.00
+"VCT 2026: Pacific Kickoff","Main Event",Bind,Substage,1,62.00,38.00
+"VCT 2026: Pacific Kickoff","Main Event",Bind,Substage,1,47.00,53.00
+"VCT 2026: Pacific Kickoff","Main Event",Bind,Substage,1,55.00,45.00
+"VCT 2026: China Kickoff","Main Event",Bind,Substage,1,50.00,50.00
+"VCT 2026: China Kickoff","Main Event",Bind,Substage,1,33.00,67.00
+"VCT 2026: China Kickoff","Main Event",Bind,Substage,1,58.00,42.00
+"VCT 2026: China Kickoff","Main Event",Bind,Substage,1,55.00,45.00
+"VCT 2026: China Kickoff","Main Event",Bind,Substage,2,48.00,52.00
+"VCT 2026: China Kickoff","Main Event",Bind,Substage,1,59.00,41.00
+"VCT 2026: China Kickoff","Main Event",Bind,Substage,1,31.00,69.00
+"VCT 2026: China Kickoff","Main Event",Bind,Substage,2,67.00,33.00
+"VCT 2026: China Kickoff","Main Event",Bind,Substage,1,44.00,56.00
+"VCT 2026: Americas Stage 1","Group Stage",Bind,Stage,7,54.00,46.00
+"VCT 2026: EMEA Stage 1","Group Stage",Bind,Stage,9,51.00,49.00
+"VCT 2026: Pacific Stage 1","Group Stage",Bind,Stage,8,58.00,42.00
+"VCT 2026: China Stage 1","Group Stage",Bind,Stage,14,51.00,49.00
+"Valorant Masters Santiago 2026",Playoffs,Bind,Stage,3,64.00,36.00
+"Valorant Masters Santiago 2026","Swiss Stage",Bind,Stage,2,73.00,27.00
+"VCT 2026: Americas Kickoff","Main Event",Bind,Stage,12,49.00,51.00
+"VCT 2026: EMEA Kickoff","Main Event",Bind,Stage,12,54.00,46.00
+"VCT 2026: Pacific Kickoff","Main Event",Bind,Stage,11,53.00,47.00
+"VCT 2026: China Kickoff","Main Event",Bind,Stage,11,51.00,49.00
+"VCT 2026: Americas Stage 2","All Stages",Breeze,Tournament,26,56.00,44.00
+"VCT 2026: Pacific Stage 2","All Stages",Breeze,Tournament,16,53.00,47.00
+"VCT 2026: EMEA Stage 2","All Stages",Breeze,Tournament,5,43.00,57.00
+"VCT 2026: China Stage 2","All Stages",Breeze,Tournament,18,49.00,51.00
+"Valorant Masters London 2026","All Stages",Breeze,Tournament,8,54.00,46.00
+"VCT 2026: Americas Stage 1","All Stages",Breeze,Tournament,19,57.00,43.00
+"VCT 2026: EMEA Stage 1","All Stages",Breeze,Tournament,12,58.00,42.00
+"VCT 2026: Pacific Stage 1","All Stages",Breeze,Tournament,15,49.00,51.00
+"VCT 2026: China Stage 1","All Stages",Breeze,Tournament,17,47.00,53.00
+"Valorant Masters Santiago 2026","All Stages",Breeze,Tournament,8,49.00,51.00
+"VCT 2026: Americas Kickoff","All Stages",Breeze,Tournament,10,47.00,53.00
+"VCT 2026: EMEA Kickoff","All Stages",Breeze,Tournament,11,51.00,49.00
+"VCT 2026: Pacific Kickoff","All Stages",Breeze,Tournament,12,49.00,51.00
+"VCT 2026: China Kickoff","All Stages",Breeze,Tournament,7,49.00,51.00
+"VCT 2026: Americas Stage 2",Play-Ins,Breeze,Substage,2,36.00,64.00
+"VCT 2026: Americas Stage 2",Play-Ins,Breeze,Substage,3,55.00,45.00
+"VCT 2026: Americas Stage 2",Play-Ins,Breeze,Substage,1,85.00,15.00
+"VCT 2026: Americas Stage 2",Play-Ins,Breeze,Substage,2,43.00,57.00
+"VCT 2026: Americas Stage 2",Play-Ins,Breeze,Substage,1,67.00,33.00
+"VCT 2026: Americas Stage 2","Group Stage",Breeze,Substage,4,67.00,33.00
+"VCT 2026: Americas Stage 2","Group Stage",Breeze,Substage,4,49.00,51.00
+"VCT 2026: Americas Stage 2","Group Stage",Breeze,Substage,4,55.00,45.00
+"VCT 2026: Americas Stage 2","Group Stage",Breeze,Substage,5,58.00,42.00
+"VCT 2026: Pacific Stage 2",Play-Ins,Breeze,Substage,1,53.00,47.00
+"VCT 2026: Pacific Stage 2",Play-Ins,Breeze,Substage,3,62.00,38.00
+"VCT 2026: Pacific Stage 2",Play-Ins,Breeze,Substage,1,25.00,75.00
+"VCT 2026: Pacific Stage 2",Play-Ins,Breeze,Substage,1,67.00,33.00
+"VCT 2026: Pacific Stage 2","Group Stage",Breeze,Substage,1,58.00,42.00
+"VCT 2026: Pacific Stage 2","Group Stage",Breeze,Substage,3,42.00,58.00
+"VCT 2026: Pacific Stage 2","Group Stage",Breeze,Substage,2,42.00,58.00
+"VCT 2026: Pacific Stage 2","Group Stage",Breeze,Substage,4,63.00,37.00
+"VCT 2026: EMEA Stage 2",Play-Ins,Breeze,Substage,1,62.00,38.00
+"VCT 2026: EMEA Stage 2",Play-Ins,Breeze,Substage,1,43.00,57.00
+"VCT 2026: EMEA Stage 2","Group Stage",Breeze,Substage,2,33.00,67.00
+"VCT 2026: EMEA Stage 2","Group Stage",Breeze,Substage,1,47.00,53.00
+"VCT 2026: China Stage 2",Playoffs,Breeze,Substage,1,75.00,25.00
+"VCT 2026: China Stage 2",Playoffs,Breeze,Substage,1,35.00,65.00
+"VCT 2026: China Stage 2",Playoffs,Breeze,Substage,1,81.00,19.00
+"VCT 2026: China Stage 2",Play-Ins,Breeze,Substage,1,35.00,65.00
+"VCT 2026: China Stage 2",Play-Ins,Breeze,Substage,1,37.00,63.00
+"VCT 2026: China Stage 2","Group Stage",Breeze,Substage,2,58.00,43.00
+"VCT 2026: China Stage 2","Group Stage",Breeze,Substage,6,46.00,54.00
+"VCT 2026: China Stage 2","Group Stage",Breeze,Substage,1,59.00,41.00
+"VCT 2026: China Stage 2","Group Stage",Breeze,Substage,4,44.00,56.00
+"Valorant Masters London 2026",Playoffs,Breeze,Substage,1,53.00,47.00
+"Valorant Masters London 2026",Playoffs,Breeze,Substage,2,38.00,62.00
+"Valorant Masters London 2026",Playoffs,Breeze,Substage,1,58.00,42.00
+"Valorant Masters London 2026",Playoffs,Breeze,Substage,1,71.00,29.00
+"Valorant Masters London 2026","Swiss Stage",Breeze,Substage,1,56.00,44.00
+"Valorant Masters London 2026","Swiss Stage",Breeze,Substage,1,48.00,52.00
+"Valorant Masters London 2026","Swiss Stage",Breeze,Substage,1,61.00,39.00
+"VCT 2026: Americas Stage 1",Playoffs,Breeze,Substage,1,48.00,52.00
+"VCT 2026: Americas Stage 1",Playoffs,Breeze,Substage,1,65.00,35.00
+"VCT 2026: Americas Stage 1",Playoffs,Breeze,Substage,1,61.00,39.00
+"VCT 2026: Americas Stage 1",Playoffs,Breeze,Substage,2,54.00,46.00
+"VCT 2026: Americas Stage 1",Playoffs,Breeze,Substage,1,54.00,46.00
+"VCT 2026: Americas Stage 1",Playoffs,Breeze,Substage,1,68.00,32.00
+"VCT 2026: Americas Stage 1","Group Stage",Breeze,Substage,3,55.00,45.00
+"VCT 2026: Americas Stage 1","Group Stage",Breeze,Substage,1,58.00,42.00
+"VCT 2026: Americas Stage 1","Group Stage",Breeze,Substage,2,62.00,38.00
+"VCT 2026: Americas Stage 1","Group Stage",Breeze,Substage,3,61.00,39.00
+"VCT 2026: Americas Stage 1","Group Stage",Breeze,Substage,3,49.00,51.00
+"VCT 2026: EMEA Stage 1",Playoffs,Breeze,Substage,1,41.00,59.00
+"VCT 2026: EMEA Stage 1",Playoffs,Breeze,Substage,1,65.00,35.00
+"VCT 2026: EMEA Stage 1",Playoffs,Breeze,Substage,1,53.00,47.00
+"VCT 2026: EMEA Stage 1",Playoffs,Breeze,Substage,1,79.00,21.00
+"VCT 2026: EMEA Stage 1","Group Stage",Breeze,Substage,2,64.00,36.00
+"VCT 2026: EMEA Stage 1","Group Stage",Breeze,Substage,1,48.00,52.00
+"VCT 2026: EMEA Stage 1","Group Stage",Breeze,Substage,1,41.00,59.00
+"VCT 2026: EMEA Stage 1","Group Stage",Breeze,Substage,2,55.00,45.00
+"VCT 2026: EMEA Stage 1","Group Stage",Breeze,Substage,2,64.00,36.00
+"VCT 2026: Pacific Stage 1",Playoffs,Breeze,Substage,1,63.00,38.00
+"VCT 2026: Pacific Stage 1",Playoffs,Breeze,Substage,1,41.00,59.00
+"VCT 2026: Pacific Stage 1",Playoffs,Breeze,Substage,1,76.00,24.00
+"VCT 2026: Pacific Stage 1",Playoffs,Breeze,Substage,1,46.00,54.00
+"VCT 2026: Pacific Stage 1",Playoffs,Breeze,Substage,2,50.00,50.00
+"VCT 2026: Pacific Stage 1",Playoffs,Breeze,Substage,1,67.00,33.00
+"VCT 2026: Pacific Stage 1","Group Stage",Breeze,Substage,2,42.00,58.00
+"VCT 2026: Pacific Stage 1","Group Stage",Breeze,Substage,1,62.00,38.00
+"VCT 2026: Pacific Stage 1","Group Stage",Breeze,Substage,5,39.00,61.00
+"VCT 2026: China Stage 1",Playoffs,Breeze,Substage,2,43.00,57.00
+"VCT 2026: China Stage 1",Playoffs,Breeze,Substage,1,43.00,57.00
+"VCT 2026: China Stage 1",Playoffs,Breeze,Substage,1,39.00,61.00
+"VCT 2026: China Stage 1",Playoffs,Breeze,Substage,1,63.00,37.00
+"VCT 2026: China Stage 1","Group Stage",Breeze,Substage,5,49.00,51.00
+"VCT 2026: China Stage 1","Group Stage",Breeze,Substage,4,51.00,49.00
+"VCT 2026: China Stage 1","Group Stage",Breeze,Substage,1,35.00,65.00
+"VCT 2026: China Stage 1","Group Stage",Breeze,Substage,2,49.00,51.00
+"Valorant Masters Santiago 2026",Playoffs,Breeze,Substage,1,41.00,59.00
+"Valorant Masters Santiago 2026",Playoffs,Breeze,Substage,1,48.00,52.00
+"Valorant Masters Santiago 2026",Playoffs,Breeze,Substage,1,38.00,62.00
+"Valorant Masters Santiago 2026",Playoffs,Breeze,Substage,1,41.00,59.00
+"Valorant Masters Santiago 2026",Playoffs,Breeze,Substage,1,68.00,32.00
+"Valorant Masters Santiago 2026","Swiss Stage",Breeze,Substage,1,43.00,57.00
+"Valorant Masters Santiago 2026","Swiss Stage",Breeze,Substage,2,53.00,47.00
+"VCT 2026: Americas Kickoff","Main Event",Breeze,Substage,1,71.00,29.00
+"VCT 2026: Americas Kickoff","Main Event",Breeze,Substage,2,39.00,61.00
+"VCT 2026: Americas Kickoff","Main Event",Breeze,Substage,1,67.00,33.00
+"VCT 2026: Americas Kickoff","Main Event",Breeze,Substage,1,7.00,93.00
+"VCT 2026: Americas Kickoff","Main Event",Breeze,Substage,2,39.00,61.00
+"VCT 2026: Americas Kickoff","Main Event",Breeze,Substage,1,48.00,52.00
+"VCT 2026: Americas Kickoff","Main Event",Breeze,Substage,1,58.00,42.00
+"VCT 2026: Americas Kickoff","Main Event",Breeze,Substage,1,55.00,45.00
+"VCT 2026: EMEA Kickoff","Main Event",Breeze,Substage,2,54.00,46.00
+"VCT 2026: EMEA Kickoff","Main Event",Breeze,Substage,2,38.00,63.00
+"VCT 2026: EMEA Kickoff","Main Event",Breeze,Substage,1,74.00,26.00
+"VCT 2026: EMEA Kickoff","Main Event",Breeze,Substage,2,51.00,49.00
+"VCT 2026: EMEA Kickoff","Main Event",Breeze,Substage,1,61.00,39.00
+"VCT 2026: EMEA Kickoff","Main Event",Breeze,Substage,2,56.00,44.00
+"VCT 2026: EMEA Kickoff","Main Event",Breeze,Substage,1,32.00,68.00
+"VCT 2026: Pacific Kickoff","Main Event",Breeze,Substage,2,54.00,46.00
+"VCT 2026: Pacific Kickoff","Main Event",Breeze,Substage,1,85.00,15.00
+"VCT 2026: Pacific Kickoff","Main Event",Breeze,Substage,1,55.00,45.00
+"VCT 2026: Pacific Kickoff","Main Event",Breeze,Substage,1,31.00,69.00
+"VCT 2026: Pacific Kickoff","Main Event",Breeze,Substage,1,77.00,23.00
+"VCT 2026: Pacific Kickoff","Main Event",Breeze,Substage,1,33.00,67.00
+"VCT 2026: Pacific Kickoff","Main Event",Breeze,Substage,1,61.00,39.00
+"VCT 2026: Pacific Kickoff","Main Event",Breeze,Substage,1,25.00,75.00
+"VCT 2026: Pacific Kickoff","Main Event",Breeze,Substage,1,47.00,53.00
+"VCT 2026: Pacific Kickoff","Main Event",Breeze,Substage,1,26.00,74.00
+"VCT 2026: Pacific Kickoff","Main Event",Breeze,Substage,1,39.00,61.00
+"VCT 2026: China Kickoff","Main Event",Breeze,Substage,2,45.00,55.00
+"VCT 2026: China Kickoff","Main Event",Breeze,Substage,1,38.00,63.00
+"VCT 2026: China Kickoff","Main Event",Breeze,Substage,2,48.00,52.00
+"VCT 2026: China Kickoff","Main Event",Breeze,Substage,1,72.00,28.00
+"VCT 2026: China Kickoff","Main Event",Breeze,Substage,1,50.00,50.00
+"VCT 2026: Americas Stage 2",Play-Ins,Breeze,Stage,9,53.00,47.00
+"VCT 2026: Americas Stage 2","Group Stage",Breeze,Stage,17,57.00,43.00
+"VCT 2026: Pacific Stage 2",Play-Ins,Breeze,Stage,6,55.00,45.00
+"VCT 2026: Pacific Stage 2","Group Stage",Breeze,Stage,10,52.00,48.00
+"VCT 2026: EMEA Stage 2",Play-Ins,Breeze,Stage,2,52.00,48.00
+"VCT 2026: EMEA Stage 2","Group Stage",Breeze,Stage,3,37.00,63.00
+"VCT 2026: China Stage 2",Playoffs,Breeze,Stage,3,61.00,39.00
+"VCT 2026: China Stage 2",Play-Ins,Breeze,Stage,2,36.00,64.00
+"VCT 2026: China Stage 2","Group Stage",Breeze,Stage,13,48.00,52.00
+"Valorant Masters London 2026",Playoffs,Breeze,Stage,5,53.00,47.00
+"Valorant Masters London 2026","Swiss Stage",Breeze,Stage,3,55.00,45.00
+"VCT 2026: Americas Stage 1",Playoffs,Breeze,Stage,7,57.00,43.00
+"VCT 2026: Americas Stage 1","Group Stage",Breeze,Stage,12,56.00,44.00
+"VCT 2026: EMEA Stage 1",Playoffs,Breeze,Stage,4,59.00,41.00
+"VCT 2026: EMEA Stage 1","Group Stage",Breeze,Stage,8,57.00,43.00
+"VCT 2026: Pacific Stage 1",Playoffs,Breeze,Stage,7,56.00,44.00
+"VCT 2026: Pacific Stage 1","Group Stage",Breeze,Stage,8,43.00,57.00
+"VCT 2026: China Stage 1",Playoffs,Breeze,Stage,5,46.00,54.00
+"VCT 2026: China Stage 1","Group Stage",Breeze,Stage,12,48.00,52.00
+"Valorant Masters Santiago 2026",Playoffs,Breeze,Stage,5,48.00,52.00
+"Valorant Masters Santiago 2026","Swiss Stage",Breeze,Stage,3,50.00,50.00
+"VCT 2026: Americas Kickoff","Main Event",Breeze,Stage,10,47.00,53.00
+"VCT 2026: EMEA Kickoff","Main Event",Breeze,Stage,11,51.00,49.00
+"VCT 2026: Pacific Kickoff","Main Event",Breeze,Stage,12,49.00,51.00
+"VCT 2026: China Kickoff","Main Event",Breeze,Stage,7,49.00,51.00
+"Valorant Masters Santiago 2026","All Stages",Corrode,Tournament,7,56.00,44.00
+"VCT 2026: Americas Kickoff","All Stages",Corrode,Tournament,10,51.00,49.00
+"VCT 2026: EMEA Kickoff","All Stages",Corrode,Tournament,9,43.00,57.00
+"VCT 2026: Pacific Kickoff","All Stages",Corrode,Tournament,9,58.00,42.00
+"VCT 2026: China Kickoff","All Stages",Corrode,Tournament,10,54.00,46.00
+"Valorant Masters Santiago 2026",Playoffs,Corrode,Substage,1,65.00,35.00
+"Valorant Masters Santiago 2026",Playoffs,Corrode,Substage,1,75.00,25.00
+"Valorant Masters Santiago 2026",Playoffs,Corrode,Substage,1,29.00,71.00
+"Valorant Masters Santiago 2026",Playoffs,Corrode,Substage,1,70.00,30.00
+"Valorant Masters Santiago 2026",Playoffs,Corrode,Substage,1,29.00,71.00
+"Valorant Masters Santiago 2026",Playoffs,Corrode,Substage,1,58.00,42.00
+"Valorant Masters Santiago 2026","Swiss Stage",Corrode,Substage,1,61.00,39.00
+"VCT 2026: Americas Kickoff","Main Event",Corrode,Substage,1,48.00,52.00
+"VCT 2026: Americas Kickoff","Main Event",Corrode,Substage,2,55.00,45.00
+"VCT 2026: Americas Kickoff","Main Event",Corrode,Substage,1,38.00,63.00
+"VCT 2026: Americas Kickoff","Main Event",Corrode,Substage,2,54.00,46.00
+"VCT 2026: Americas Kickoff","Main Event",Corrode,Substage,1,65.00,35.00
+"VCT 2026: Americas Kickoff","Main Event",Corrode,Substage,2,49.00,51.00
+"VCT 2026: Americas Kickoff","Main Event",Corrode,Substage,1,50.00,50.00
+"VCT 2026: EMEA Kickoff","Main Event",Corrode,Substage,1,21.00,79.00
+"VCT 2026: EMEA Kickoff","Main Event",Corrode,Substage,1,41.00,59.00
+"VCT 2026: EMEA Kickoff","Main Event",Corrode,Substage,1,42.00,58.00
+"VCT 2026: EMEA Kickoff","Main Event",Corrode,Substage,1,17.00,83.00
+"VCT 2026: EMEA Kickoff","Main Event",Corrode,Substage,1,39.00,61.00
+"VCT 2026: EMEA Kickoff","Main Event",Corrode,Substage,1,33.00,67.00
+"VCT 2026: EMEA Kickoff","Main Event",Corrode,Substage,1,54.00,46.00
+"VCT 2026: EMEA Kickoff","Main Event",Corrode,Substage,1,76.00,24.00
+"VCT 2026: EMEA Kickoff","Main Event",Corrode,Substage,1,58.00,42.00
+"VCT 2026: Pacific Kickoff","Main Event",Corrode,Substage,1,53.00,47.00
+"VCT 2026: Pacific Kickoff","Main Event",Corrode,Substage,2,65.00,35.00
+"VCT 2026: Pacific Kickoff","Main Event",Corrode,Substage,1,50.00,50.00
+"VCT 2026: Pacific Kickoff","Main Event",Corrode,Substage,1,65.00,35.00
+"VCT 2026: Pacific Kickoff","Main Event",Corrode,Substage,2,38.00,62.00
+"VCT 2026: Pacific Kickoff","Main Event",Corrode,Substage,1,71.00,29.00
+"VCT 2026: Pacific Kickoff","Main Event",Corrode,Substage,1,70.00,30.00
+"VCT 2026: China Kickoff","Main Event",Corrode,Substage,1,58.00,42.00
+"VCT 2026: China Kickoff","Main Event",Corrode,Substage,1,41.00,59.00
+"VCT 2026: China Kickoff","Main Event",Corrode,Substage,1,55.00,45.00
+"VCT 2026: China Kickoff","Main Event",Corrode,Substage,2,71.00,29.00
+"VCT 2026: China Kickoff","Main Event",Corrode,Substage,1,61.00,39.00
+"VCT 2026: China Kickoff","Main Event",Corrode,Substage,1,26.00,74.00
+"VCT 2026: China Kickoff","Main Event",Corrode,Substage,1,61.00,39.00
+"VCT 2026: China Kickoff","Main Event",Corrode,Substage,1,55.00,45.00
+"VCT 2026: China Kickoff","Main Event",Corrode,Substage,1,47.00,53.00
+"Valorant Masters Santiago 2026",Playoffs,Corrode,Stage,6,55.00,45.00
+"Valorant Masters Santiago 2026","Swiss Stage",Corrode,Stage,1,61.00,39.00
+"VCT 2026: Americas Kickoff","Main Event",Corrode,Stage,10,51.00,49.00
+"VCT 2026: EMEA Kickoff","Main Event",Corrode,Stage,9,43.00,57.00
+"VCT 2026: Pacific Kickoff","Main Event",Corrode,Stage,9,58.00,42.00
+"VCT 2026: China Kickoff","Main Event",Corrode,Stage,10,54.00,46.00
+"Valorant Masters London 2026","All Stages",Fracture,Tournament,9,49.00,51.00
+"VCT 2026: Americas Stage 1","All Stages",Fracture,Tournament,7,56.00,44.00
+"VCT 2026: EMEA Stage 1","All Stages",Fracture,Tournament,10,53.00,47.00
+"VCT 2026: Pacific Stage 1","All Stages",Fracture,Tournament,14,60.00,40.00
+"VCT 2026: China Stage 1","All Stages",Fracture,Tournament,17,51.00,49.00
+"Valorant Masters London 2026",Playoffs,Fracture,Substage,1,39.00,61.00
+"Valorant Masters London 2026",Playoffs,Fracture,Substage,1,47.00,53.00
+"Valorant Masters London 2026",Playoffs,Fracture,Substage,1,58.00,42.00
+"Valorant Masters London 2026",Playoffs,Fracture,Substage,1,33.00,67.00
+"Valorant Masters London 2026","Swiss Stage",Fracture,Substage,2,50.00,50.00
+"Valorant Masters London 2026","Swiss Stage",Fracture,Substage,1,61.00,39.00
+"Valorant Masters London 2026","Swiss Stage",Fracture,Substage,1,50.00,50.00
+"Valorant Masters London 2026","Swiss Stage",Fracture,Substage,1,46.00,54.00
+"VCT 2026: Americas Stage 1",Playoffs,Fracture,Substage,1,47.00,53.00
+"VCT 2026: Americas Stage 1",Playoffs,Fracture,Substage,1,50.00,50.00
+"VCT 2026: Americas Stage 1",Playoffs,Fracture,Substage,1,54.00,46.00
+"VCT 2026: Americas Stage 1",Playoffs,Fracture,Substage,1,41.00,59.00
+"VCT 2026: Americas Stage 1","Group Stage",Fracture,Substage,1,59.00,41.00
+"VCT 2026: Americas Stage 1","Group Stage",Fracture,Substage,1,67.00,33.00
+"VCT 2026: Americas Stage 1","Group Stage",Fracture,Substage,1,71.00,29.00
+"VCT 2026: EMEA Stage 1",Playoffs,Fracture,Substage,1,45.00,55.00
+"VCT 2026: EMEA Stage 1",Playoffs,Fracture,Substage,1,7.00,93.00
+"VCT 2026: EMEA Stage 1",Playoffs,Fracture,Substage,1,43.00,57.00
+"VCT 2026: EMEA Stage 1",Playoffs,Fracture,Substage,1,83.00,17.00
+"VCT 2026: EMEA Stage 1","Group Stage",Fracture,Substage,2,59.00,41.00
+"VCT 2026: EMEA Stage 1","Group Stage",Fracture,Substage,1,35.00,65.00
+"VCT 2026: EMEA Stage 1","Group Stage",Fracture,Substage,2,63.00,37.00
+"VCT 2026: EMEA Stage 1","Group Stage",Fracture,Substage,1,61.00,39.00
+"VCT 2026: Pacific Stage 1",Playoffs,Fracture,Substage,1,65.00,35.00
+"VCT 2026: Pacific Stage 1",Playoffs,Fracture,Substage,1,57.00,43.00
+"VCT 2026: Pacific Stage 1","Group Stage",Fracture,Substage,3,55.00,45.00
+"VCT 2026: Pacific Stage 1","Group Stage",Fracture,Substage,3,58.00,42.00
+"VCT 2026: Pacific Stage 1","Group Stage",Fracture,Substage,1,67.00,33.00
+"VCT 2026: Pacific Stage 1","Group Stage",Fracture,Substage,3,69.00,31.00
+"VCT 2026: Pacific Stage 1","Group Stage",Fracture,Substage,2,56.00,44.00
+"VCT 2026: China Stage 1",Playoffs,Fracture,Substage,1,86.00,14.00
+"VCT 2026: China Stage 1",Playoffs,Fracture,Substage,1,75.00,25.00
+"VCT 2026: China Stage 1",Playoffs,Fracture,Substage,1,63.00,37.00
+"VCT 2026: China Stage 1",Playoffs,Fracture,Substage,1,32.00,68.00
+"VCT 2026: China Stage 1",Playoffs,Fracture,Substage,1,47.00,53.00
+"VCT 2026: China Stage 1","Group Stage",Fracture,Substage,4,38.00,62.00
+"VCT 2026: China Stage 1","Group Stage",Fracture,Substage,4,54.00,46.00
+"VCT 2026: China Stage 1","Group Stage",Fracture,Substage,2,44.00,56.00
+"VCT 2026: China Stage 1","Group Stage",Fracture,Substage,2,51.00,49.00
+"Valorant Masters London 2026",Playoffs,Fracture,Stage,4,46.00,54.00
+"Valorant Masters London 2026","Swiss Stage",Fracture,Stage,5,51.00,49.00
+"VCT 2026: Americas Stage 1",Playoffs,Fracture,Stage,4,48.00,52.00
+"VCT 2026: Americas Stage 1","Group Stage",Fracture,Stage,3,66.00,34.00
+"VCT 2026: EMEA Stage 1",Playoffs,Fracture,Stage,4,48.00,52.00
+"VCT 2026: EMEA Stage 1","Group Stage",Fracture,Stage,6,57.00,43.00
+"VCT 2026: Pacific Stage 1",Playoffs,Fracture,Stage,2,60.00,40.00
+"VCT 2026: Pacific Stage 1","Group Stage",Fracture,Stage,12,60.00,40.00
+"VCT 2026: China Stage 1",Playoffs,Fracture,Stage,5,61.00,39.00
+"VCT 2026: China Stage 1","Group Stage",Fracture,Stage,12,47.00,53.00
+"Valorant Champions 2026","All Stages",Haven,Tournament,10,51.00,49.00
+"VCT 2026: Americas Stage 2","All Stages",Haven,Tournament,23,56.00,44.00
+"VCT 2026: Pacific Stage 2","All Stages",Haven,Tournament,27,52.00,48.00
+"VCT 2026: EMEA Stage 2","All Stages",Haven,Tournament,20,52.00,48.00
+"VCT 2026: China Stage 2","All Stages",Haven,Tournament,15,56.00,44.00
+"Valorant Masters London 2026","All Stages",Haven,Tournament,8,51.00,49.00
+"VCT 2026: Americas Stage 1","All Stages",Haven,Tournament,21,48.00,52.00
+"VCT 2026: EMEA Stage 1","All Stages",Haven,Tournament,16,56.00,44.00
+"VCT 2026: Pacific Stage 1","All Stages",Haven,Tournament,15,54.00,46.00
+"VCT 2026: China Stage 1","All Stages",Haven,Tournament,17,54.00,46.00
+"Valorant Masters Santiago 2026","All Stages",Haven,Tournament,11,57.00,43.00
+"VCT 2026: Americas Kickoff","All Stages",Haven,Tournament,7,49.00,51.00
+"VCT 2026: EMEA Kickoff","All Stages",Haven,Tournament,11,50.00,50.00
+"VCT 2026: Pacific Kickoff","All Stages",Haven,Tournament,13,54.00,46.00
+"VCT 2026: China Kickoff","All Stages",Haven,Tournament,13,52.00,48.00
+"Valorant Champions 2026",Playoffs,Haven,Substage,1,58.00,42.00
+"Valorant Champions 2026",Playoffs,Haven,Substage,1,32.00,68.00
+"Valorant Champions 2026",Playoffs,Haven,Substage,1,46.00,54.00
+"Valorant Champions 2026",Playoffs,Haven,Substage,1,57.00,43.00
+"Valorant Champions 2026",Playoffs,Haven,Substage,1,53.00,47.00
+"Valorant Champions 2026","Group Stage",Haven,Substage,1,50.00,50.00
+"Valorant Champions 2026","Group Stage",Haven,Substage,1,55.00,45.00
+"Valorant Champions 2026","Group Stage",Haven,Substage,1,63.00,38.00
+"Valorant Champions 2026","Group Stage",Haven,Substage,1,50.00,50.00
+"Valorant Champions 2026","Group Stage",Haven,Substage,1,42.00,58.00
+"VCT 2026: Americas Stage 2",Playoffs,Haven,Substage,2,58.00,42.00
+"VCT 2026: Americas Stage 2",Playoffs,Haven,Substage,1,58.00,42.00
+"VCT 2026: Americas Stage 2",Playoffs,Haven,Substage,2,58.00,42.00
+"VCT 2026: Americas Stage 2",Playoffs,Haven,Substage,1,50.00,50.00
+"VCT 2026: Americas Stage 2",Play-Ins,Haven,Substage,2,62.00,38.00
+"VCT 2026: Americas Stage 2",Play-Ins,Haven,Substage,1,48.00,52.00
+"VCT 2026: Americas Stage 2",Play-Ins,Haven,Substage,1,67.00,33.00
+"VCT 2026: Americas Stage 2",Play-Ins,Haven,Substage,1,29.00,71.00
+"VCT 2026: Americas Stage 2",Play-Ins,Haven,Substage,1,62.00,38.00
+"VCT 2026: Americas Stage 2","Group Stage",Haven,Substage,3,57.00,43.00
+"VCT 2026: Americas Stage 2","Group Stage",Haven,Substage,2,68.00,32.00
+"VCT 2026: Americas Stage 2","Group Stage",Haven,Substage,4,57.00,43.00
+"VCT 2026: Americas Stage 2","Group Stage",Haven,Substage,2,40.00,60.00
+"VCT 2026: Pacific Stage 2",Playoffs,Haven,Substage,1,55.00,45.00
+"VCT 2026: Pacific Stage 2",Playoffs,Haven,Substage,1,57.00,43.00
+"VCT 2026: Pacific Stage 2",Playoffs,Haven,Substage,1,41.00,59.00
+"VCT 2026: Pacific Stage 2",Playoffs,Haven,Substage,1,57.00,43.00
+"VCT 2026: Pacific Stage 2",Play-Ins,Haven,Substage,2,43.00,57.00
+"VCT 2026: Pacific Stage 2",Play-Ins,Haven,Substage,1,53.00,47.00
+"VCT 2026: Pacific Stage 2",Play-Ins,Haven,Substage,2,53.00,47.00
+"VCT 2026: Pacific Stage 2",Play-Ins,Haven,Substage,1,63.00,38.00
+"VCT 2026: Pacific Stage 2",Play-Ins,Haven,Substage,1,52.00,48.00
+"VCT 2026: Pacific Stage 2",Play-Ins,Haven,Substage,2,36.00,64.00
+"VCT 2026: Pacific Stage 2","Group Stage",Haven,Substage,4,51.00,49.00
+"VCT 2026: Pacific Stage 2","Group Stage",Haven,Substage,4,45.00,55.00
+"VCT 2026: Pacific Stage 2","Group Stage",Haven,Substage,5,67.00,33.00
+"VCT 2026: Pacific Stage 2","Group Stage",Haven,Substage,1,39.00,61.00
+"VCT 2026: EMEA Stage 2",Playoffs,Haven,Substage,1,21.00,79.00
+"VCT 2026: EMEA Stage 2",Playoffs,Haven,Substage,2,48.00,52.00
+"VCT 2026: EMEA Stage 2",Playoffs,Haven,Substage,1,29.00,71.00
+"VCT 2026: EMEA Stage 2",Playoffs,Haven,Substage,1,22.00,78.00
+"VCT 2026: EMEA Stage 2",Play-Ins,Haven,Substage,1,54.00,46.00
+"VCT 2026: EMEA Stage 2",Play-Ins,Haven,Substage,2,61.00,39.00
+"VCT 2026: EMEA Stage 2",Play-Ins,Haven,Substage,1,35.00,65.00
+"VCT 2026: EMEA Stage 2","Group Stage",Haven,Substage,3,67.00,33.00
+"VCT 2026: EMEA Stage 2","Group Stage",Haven,Substage,4,62.00,38.00
+"VCT 2026: EMEA Stage 2","Group Stage",Haven,Substage,4,55.00,45.00
+"VCT 2026: China Stage 2",Playoffs,Haven,Substage,1,63.00,37.00
+"VCT 2026: China Stage 2",Playoffs,Haven,Substage,1,28.00,72.00
+"VCT 2026: China Stage 2",Play-Ins,Haven,Substage,1,59.00,41.00
+"VCT 2026: China Stage 2",Play-Ins,Haven,Substage,1,43.00,57.00
+"VCT 2026: China Stage 2",Play-Ins,Haven,Substage,1,71.00,29.00
+"VCT 2026: China Stage 2",Play-Ins,Haven,Substage,1,37.00,63.00
+"VCT 2026: China Stage 2","Group Stage",Haven,Substage,3,73.00,27.00
+"VCT 2026: China Stage 2","Group Stage",Haven,Substage,4,46.00,54.00
+"VCT 2026: China Stage 2","Group Stage",Haven,Substage,1,45.00,55.00
+"VCT 2026: China Stage 2","Group Stage",Haven,Substage,1,71.00,29.00
+"Valorant Masters London 2026",Playoffs,Haven,Substage,1,71.00,29.00
+"Valorant Masters London 2026",Playoffs,Haven,Substage,1,45.00,55.00
+"Valorant Masters London 2026",Playoffs,Haven,Substage,1,28.00,72.00
+"Valorant Masters London 2026","Swiss Stage",Haven,Substage,1,25.00,75.00
+"Valorant Masters London 2026","Swiss Stage",Haven,Substage,1,71.00,29.00
+"Valorant Masters London 2026","Swiss Stage",Haven,Substage,1,41.00,59.00
+"Valorant Masters London 2026","Swiss Stage",Haven,Substage,2,62.00,38.00
+"VCT 2026: Americas Stage 1",Playoffs,Haven,Substage,1,46.00,54.00
+"VCT 2026: Americas Stage 1",Playoffs,Haven,Substage,1,38.00,62.00
+"VCT 2026: Americas Stage 1",Playoffs,Haven,Substage,1,18.00,82.00
+"VCT 2026: Americas Stage 1",Playoffs,Haven,Substage,1,43.00,57.00
+"VCT 2026: Americas Stage 1","Group Stage",Haven,Substage,2,44.00,56.00
+"VCT 2026: Americas Stage 1","Group Stage",Haven,Substage,4,48.00,52.00
+"VCT 2026: Americas Stage 1","Group Stage",Haven,Substage,3,46.00,54.00
+"VCT 2026: Americas Stage 1","Group Stage",Haven,Substage,4,46.00,54.00
+"VCT 2026: Americas Stage 1","Group Stage",Haven,Substage,4,65.00,35.00
+"VCT 2026: EMEA Stage 1",Playoffs,Haven,Substage,1,75.00,25.00
+"VCT 2026: EMEA Stage 1",Playoffs,Haven,Substage,1,58.00,42.00
+"VCT 2026: EMEA Stage 1",Playoffs,Haven,Substage,1,33.00,67.00
+"VCT 2026: EMEA Stage 1","Group Stage",Haven,Substage,3,54.00,46.00
+"VCT 2026: EMEA Stage 1","Group Stage",Haven,Substage,2,42.00,58.00
+"VCT 2026: EMEA Stage 1","Group Stage",Haven,Substage,3,58.00,42.00
+"VCT 2026: EMEA Stage 1","Group Stage",Haven,Substage,3,64.00,36.00
+"VCT 2026: EMEA Stage 1","Group Stage",Haven,Substage,2,63.00,37.00
+"VCT 2026: Pacific Stage 1",Playoffs,Haven,Substage,1,77.00,23.00
+"VCT 2026: Pacific Stage 1",Playoffs,Haven,Substage,1,53.00,47.00
+"VCT 2026: Pacific Stage 1",Playoffs,Haven,Substage,1,37.00,63.00
+"VCT 2026: Pacific Stage 1","Group Stage",Haven,Substage,2,71.00,29.00
+"VCT 2026: Pacific Stage 1","Group Stage",Haven,Substage,2,40.00,60.00
+"VCT 2026: Pacific Stage 1","Group Stage",Haven,Substage,2,45.00,55.00
+"VCT 2026: Pacific Stage 1","Group Stage",Haven,Substage,4,48.00,52.00
+"VCT 2026: Pacific Stage 1","Group Stage",Haven,Substage,2,63.00,38.00
+"VCT 2026: China Stage 1",Playoffs,Haven,Substage,1,33.00,67.00
+"VCT 2026: China Stage 1",Playoffs,Haven,Substage,1,59.00,41.00
+"VCT 2026: China Stage 1",Playoffs,Haven,Substage,2,69.00,31.00
+"VCT 2026: China Stage 1",Playoffs,Haven,Substage,1,53.00,47.00
+"VCT 2026: China Stage 1",Playoffs,Haven,Substage,1,30.00,70.00
+"VCT 2026: China Stage 1","Group Stage",Haven,Substage,2,51.00,49.00
+"VCT 2026: China Stage 1","Group Stage",Haven,Substage,5,62.00,38.00
+"VCT 2026: China Stage 1","Group Stage",Haven,Substage,2,47.00,53.00
+"VCT 2026: China Stage 1","Group Stage",Haven,Substage,2,50.00,50.00
+"Valorant Masters Santiago 2026",Playoffs,Haven,Substage,2,53.00,47.00
+"Valorant Masters Santiago 2026",Playoffs,Haven,Substage,1,35.00,65.00
+"Valorant Masters Santiago 2026",Playoffs,Haven,Substage,1,83.00,17.00
+"Valorant Masters Santiago 2026",Playoffs,Haven,Substage,1,46.00,54.00
+"Valorant Masters Santiago 2026","Swiss Stage",Haven,Substage,2,64.00,36.00
+"Valorant Masters Santiago 2026","Swiss Stage",Haven,Substage,1,63.00,38.00
+"Valorant Masters Santiago 2026","Swiss Stage",Haven,Substage,2,41.00,59.00
+"Valorant Masters Santiago 2026","Swiss Stage",Haven,Substage,1,83.00,17.00
+"VCT 2026: Americas Kickoff","Main Event",Haven,Substage,1,55.00,45.00
+"VCT 2026: Americas Kickoff","Main Event",Haven,Substage,1,46.00,54.00
+"VCT 2026: Americas Kickoff","Main Event",Haven,Substage,1,50.00,50.00
+"VCT 2026: Americas Kickoff","Main Event",Haven,Substage,1,47.00,53.00
+"VCT 2026: Americas Kickoff","Main Event",Haven,Substage,1,39.00,61.00
+"VCT 2026: Americas Kickoff","Main Event",Haven,Substage,1,79.00,21.00
+"VCT 2026: Americas Kickoff","Main Event",Haven,Substage,1,17.00,83.00
+"VCT 2026: EMEA Kickoff","Main Event",Haven,Substage,1,25.00,75.00
+"VCT 2026: EMEA Kickoff","Main Event",Haven,Substage,2,63.00,37.00
+"VCT 2026: EMEA Kickoff","Main Event",Haven,Substage,1,41.00,59.00
+"VCT 2026: EMEA Kickoff","Main Event",Haven,Substage,1,46.00,54.00
+"VCT 2026: EMEA Kickoff","Main Event",Haven,Substage,1,65.00,35.00
+"VCT 2026: EMEA Kickoff","Main Event",Haven,Substage,1,55.00,45.00
+"VCT 2026: EMEA Kickoff","Main Event",Haven,Substage,1,42.00,58.00
+"VCT 2026: EMEA Kickoff","Main Event",Haven,Substage,1,42.00,58.00
+"VCT 2026: EMEA Kickoff","Main Event",Haven,Substage,1,62.00,38.00
+"VCT 2026: EMEA Kickoff","Main Event",Haven,Substage,1,50.00,50.00
+"VCT 2026: Pacific Kickoff","Main Event",Haven,Substage,1,61.00,39.00
+"VCT 2026: Pacific Kickoff","Main Event",Haven,Substage,2,35.00,65.00
+"VCT 2026: Pacific Kickoff","Main Event",Haven,Substage,1,61.00,39.00
+"VCT 2026: Pacific Kickoff","Main Event",Haven,Substage,2,57.00,43.00
+"VCT 2026: Pacific Kickoff","Main Event",Haven,Substage,1,68.00,32.00
+"VCT 2026: Pacific Kickoff","Main Event",Haven,Substage,1,32.00,68.00
+"VCT 2026: Pacific Kickoff","Main Event",Haven,Substage,2,59.00,41.00
+"VCT 2026: Pacific Kickoff","Main Event",Haven,Substage,1,38.00,63.00
+"VCT 2026: Pacific Kickoff","Main Event",Haven,Substage,1,63.00,38.00
+"VCT 2026: Pacific Kickoff","Main Event",Haven,Substage,1,81.00,19.00
+"VCT 2026: China Kickoff","Main Event",Haven,Substage,3,50.00,50.00
+"VCT 2026: China Kickoff","Main Event",Haven,Substage,1,65.00,35.00
+"VCT 2026: China Kickoff","Main Event",Haven,Substage,1,48.00,52.00
+"VCT 2026: China Kickoff","Main Event",Haven,Substage,1,32.00,68.00
+"VCT 2026: China Kickoff","Main Event",Haven,Substage,2,56.00,44.00
+"VCT 2026: China Kickoff","Main Event",Haven,Substage,1,48.00,52.00
+"VCT 2026: China Kickoff","Main Event",Haven,Substage,2,51.00,49.00
+"VCT 2026: China Kickoff","Main Event",Haven,Substage,1,77.00,23.00
+"VCT 2026: China Kickoff","Main Event",Haven,Substage,1,43.00,57.00
+"Valorant Champions 2026",Playoffs,Haven,Stage,5,49.00,51.00
+"Valorant Champions 2026","Group Stage",Haven,Stage,5,52.00,48.00
+"VCT 2026: Americas Stage 2",Playoffs,Haven,Stage,6,57.00,43.00
+"VCT 2026: Americas Stage 2",Play-Ins,Haven,Stage,6,55.00,45.00
+"VCT 2026: Americas Stage 2","Group Stage",Haven,Stage,11,56.00,44.00
+"VCT 2026: Pacific Stage 2",Playoffs,Haven,Stage,4,52.00,48.00
+"VCT 2026: Pacific Stage 2",Play-Ins,Haven,Stage,9,48.00,52.00
+"VCT 2026: Pacific Stage 2","Group Stage",Haven,Stage,14,54.00,46.00
+"VCT 2026: EMEA Stage 2",Playoffs,Haven,Stage,5,33.00,67.00
+"VCT 2026: EMEA Stage 2",Play-Ins,Haven,Stage,4,53.00,47.00
+"VCT 2026: EMEA Stage 2","Group Stage",Haven,Stage,11,61.00,39.00
+"VCT 2026: China Stage 2",Playoffs,Haven,Stage,2,46.00,54.00
+"VCT 2026: China Stage 2",Play-Ins,Haven,Stage,4,53.00,47.00
+"VCT 2026: China Stage 2","Group Stage",Haven,Stage,9,58.00,42.00
+"Valorant Masters London 2026",Playoffs,Haven,Stage,3,47.00,53.00
+"Valorant Masters London 2026","Swiss Stage",Haven,Stage,5,52.00,48.00
+"VCT 2026: Americas Stage 1",Playoffs,Haven,Stage,4,38.00,62.00
+"VCT 2026: Americas Stage 1","Group Stage",Haven,Stage,17,50.00,50.00
+"VCT 2026: EMEA Stage 1",Playoffs,Haven,Stage,3,56.00,44.00
+"VCT 2026: EMEA Stage 1","Group Stage",Haven,Stage,13,57.00,43.00
+"VCT 2026: Pacific Stage 1",Playoffs,Haven,Stage,3,57.00,43.00
+"VCT 2026: Pacific Stage 1","Group Stage",Haven,Stage,12,53.00,47.00
+"VCT 2026: China Stage 1",Playoffs,Haven,Stage,6,53.00,47.00
+"VCT 2026: China Stage 1","Group Stage",Haven,Stage,11,55.00,45.00
+"Valorant Masters Santiago 2026",Playoffs,Haven,Stage,5,53.00,47.00
+"Valorant Masters Santiago 2026","Swiss Stage",Haven,Stage,6,60.00,40.00
+"VCT 2026: Americas Kickoff","Main Event",Haven,Stage,7,49.00,51.00
+"VCT 2026: EMEA Kickoff","Main Event",Haven,Stage,11,50.00,50.00
+"VCT 2026: Pacific Kickoff","Main Event",Haven,Stage,13,54.00,46.00
+"VCT 2026: China Kickoff","Main Event",Haven,Stage,13,52.00,48.00
+"Valorant Champions 2026","All Stages",Lotus,Tournament,15,46.00,54.00
+"VCT 2026: Americas Stage 2","All Stages",Lotus,Tournament,17,49.00,51.00
+"VCT 2026: Pacific Stage 2","All Stages",Lotus,Tournament,15,55.00,45.00
+"VCT 2026: EMEA Stage 2","All Stages",Lotus,Tournament,30,50.00,50.00
+"VCT 2026: China Stage 2","All Stages",Lotus,Tournament,26,54.00,46.00
+"Valorant Masters London 2026","All Stages",Lotus,Tournament,15,57.00,43.00
+"VCT 2026: Americas Stage 1","All Stages",Lotus,Tournament,16,51.00,49.00
+"VCT 2026: EMEA Stage 1","All Stages",Lotus,Tournament,22,54.00,46.00
+"VCT 2026: Pacific Stage 1","All Stages",Lotus,Tournament,20,52.00,48.00
+"VCT 2026: China Stage 1","All Stages",Lotus,Tournament,27,57.00,43.00
+"Valorant Champions 2026",Playoffs,Lotus,Substage,1,63.00,38.00
+"Valorant Champions 2026",Playoffs,Lotus,Substage,1,38.00,62.00
+"Valorant Champions 2026",Playoffs,Lotus,Substage,1,43.00,57.00
+"Valorant Champions 2026",Playoffs,Lotus,Substage,1,55.00,45.00
+"Valorant Champions 2026",Playoffs,Lotus,Substage,1,54.00,46.00
+"Valorant Champions 2026",Playoffs,Lotus,Substage,1,57.00,43.00
+"Valorant Champions 2026",Playoffs,Lotus,Substage,1,46.00,54.00
+"Valorant Champions 2026","Group Stage",Lotus,Substage,1,26.00,74.00
+"Valorant Champions 2026","Group Stage",Lotus,Substage,1,54.00,46.00
+"Valorant Champions 2026","Group Stage",Lotus,Substage,1,33.00,67.00
+"Valorant Champions 2026","Group Stage",Lotus,Substage,2,48.00,52.00
+"Valorant Champions 2026","Group Stage",Lotus,Substage,1,59.00,41.00
+"Valorant Champions 2026","Group Stage",Lotus,Substage,1,7.00,93.00
+"Valorant Champions 2026","Group Stage",Lotus,Substage,1,50.00,50.00
+"VCT 2026: Americas Stage 2",Playoffs,Lotus,Substage,2,58.00,42.00
+"VCT 2026: Americas Stage 2",Playoffs,Lotus,Substage,1,33.00,67.00
+"VCT 2026: Americas Stage 2",Playoffs,Lotus,Substage,1,43.00,57.00
+"VCT 2026: Americas Stage 2",Playoffs,Lotus,Substage,1,56.00,44.00
+"VCT 2026: Americas Stage 2",Play-Ins,Lotus,Substage,1,55.00,45.00
+"VCT 2026: Americas Stage 2",Play-Ins,Lotus,Substage,2,40.00,60.00
+"VCT 2026: Americas Stage 2",Play-Ins,Lotus,Substage,2,54.00,46.00
+"VCT 2026: Americas Stage 2","Group Stage",Lotus,Substage,2,54.00,46.00
+"VCT 2026: Americas Stage 2","Group Stage",Lotus,Substage,1,63.00,37.00
+"VCT 2026: Americas Stage 2","Group Stage",Lotus,Substage,2,39.00,61.00
+"VCT 2026: Americas Stage 2","Group Stage",Lotus,Substage,2,50.00,50.00
+"VCT 2026: Pacific Stage 2",Playoffs,Lotus,Substage,1,46.00,54.00
+"VCT 2026: Pacific Stage 2",Playoffs,Lotus,Substage,1,83.00,17.00
+"VCT 2026: Pacific Stage 2",Playoffs,Lotus,Substage,1,57.00,43.00
+"VCT 2026: Pacific Stage 2",Playoffs,Lotus,Substage,2,51.00,49.00
+"VCT 2026: Pacific Stage 2",Playoffs,Lotus,Substage,1,14.00,86.00
+"VCT 2026: Pacific Stage 2",Playoffs,Lotus,Substage,1,26.00,74.00
+"VCT 2026: Pacific Stage 2",Play-Ins,Lotus,Substage,1,61.00,39.00
+"VCT 2026: Pacific Stage 2",Play-Ins,Lotus,Substage,2,56.00,44.00
+"VCT 2026: Pacific Stage 2",Play-Ins,Lotus,Substage,2,80.00,20.00
+"VCT 2026: Pacific Stage 2","Group Stage",Lotus,Substage,1,46.00,54.00
+"VCT 2026: Pacific Stage 2","Group Stage",Lotus,Substage,2,65.00,35.00
+"VCT 2026: EMEA Stage 2",Playoffs,Lotus,Substage,1,59.00,41.00
+"VCT 2026: EMEA Stage 2",Playoffs,Lotus,Substage,1,63.00,37.00
+"VCT 2026: EMEA Stage 2",Playoffs,Lotus,Substage,1,74.00,26.00
+"VCT 2026: EMEA Stage 2",Playoffs,Lotus,Substage,1,55.00,45.00
+"VCT 2026: EMEA Stage 2",Playoffs,Lotus,Substage,1,47.00,53.00
+"VCT 2026: EMEA Stage 2",Playoffs,Lotus,Substage,1,41.00,59.00
+"VCT 2026: EMEA Stage 2",Playoffs,Lotus,Substage,1,22.00,78.00
+"VCT 2026: EMEA Stage 2",Playoffs,Lotus,Substage,1,48.00,52.00
+"VCT 2026: EMEA Stage 2",Play-Ins,Lotus,Substage,2,59.00,41.00
+"VCT 2026: EMEA Stage 2",Play-Ins,Lotus,Substage,2,60.00,40.00
+"VCT 2026: EMEA Stage 2",Play-Ins,Lotus,Substage,2,46.00,54.00
+"VCT 2026: EMEA Stage 2",Play-Ins,Lotus,Substage,1,47.00,53.00
+"VCT 2026: EMEA Stage 2",Play-Ins,Lotus,Substage,2,46.00,54.00
+"VCT 2026: EMEA Stage 2",Play-Ins,Lotus,Substage,2,49.00,51.00
+"VCT 2026: EMEA Stage 2","Group Stage",Lotus,Substage,2,38.00,62.00
+"VCT 2026: EMEA Stage 2","Group Stage",Lotus,Substage,5,46.00,54.00
+"VCT 2026: EMEA Stage 2","Group Stage",Lotus,Substage,4,56.00,44.00
+"VCT 2026: China Stage 2",Playoffs,Lotus,Substage,2,38.00,62.00
+"VCT 2026: China Stage 2",Playoffs,Lotus,Substage,1,54.00,46.00
+"VCT 2026: China Stage 2",Playoffs,Lotus,Substage,1,65.00,35.00
+"VCT 2026: China Stage 2",Playoffs,Lotus,Substage,1,47.00,53.00
+"VCT 2026: China Stage 2",Playoffs,Lotus,Substage,1,50.00,50.00
+"VCT 2026: China Stage 2",Playoffs,Lotus,Substage,1,72.00,28.00
+"VCT 2026: China Stage 2",Play-Ins,Lotus,Substage,1,68.00,32.00
+"VCT 2026: China Stage 2",Play-Ins,Lotus,Substage,1,63.00,38.00
+"VCT 2026: China Stage 2",Play-Ins,Lotus,Substage,1,35.00,65.00
+"VCT 2026: China Stage 2","Group Stage",Lotus,Substage,3,73.00,27.00
+"VCT 2026: China Stage 2","Group Stage",Lotus,Substage,6,48.00,52.00
+"VCT 2026: China Stage 2","Group Stage",Lotus,Substage,5,52.00,48.00
+"VCT 2026: China Stage 2","Group Stage",Lotus,Substage,2,56.00,44.00
+"Valorant Masters London 2026",Playoffs,Lotus,Substage,3,59.00,41.00
+"Valorant Masters London 2026",Playoffs,Lotus,Substage,1,61.00,39.00
+"Valorant Masters London 2026",Playoffs,Lotus,Substage,1,83.00,17.00
+"Valorant Masters London 2026",Playoffs,Lotus,Substage,2,52.00,48.00
+"Valorant Masters London 2026",Playoffs,Lotus,Substage,2,61.00,39.00
+"Valorant Masters London 2026",Playoffs,Lotus,Substage,1,47.00,53.00
+"Valorant Masters London 2026","Swiss Stage",Lotus,Substage,2,43.00,57.00
+"Valorant Masters London 2026","Swiss Stage",Lotus,Substage,1,50.00,50.00
+"Valorant Masters London 2026","Swiss Stage",Lotus,Substage,2,61.00,39.00
+"VCT 2026: Americas Stage 1",Playoffs,Lotus,Substage,1,45.00,55.00
+"VCT 2026: Americas Stage 1",Playoffs,Lotus,Substage,1,63.00,38.00
+"VCT 2026: Americas Stage 1",Playoffs,Lotus,Substage,1,53.00,47.00
+"VCT 2026: Americas Stage 1",Playoffs,Lotus,Substage,1,57.00,43.00
+"VCT 2026: Americas Stage 1","Group Stage",Lotus,Substage,3,45.00,55.00
+"VCT 2026: Americas Stage 1","Group Stage",Lotus,Substage,2,46.00,54.00
+"VCT 2026: Americas Stage 1","Group Stage",Lotus,Substage,2,48.00,53.00
+"VCT 2026: Americas Stage 1","Group Stage",Lotus,Substage,2,67.00,33.00
+"VCT 2026: Americas Stage 1","Group Stage",Lotus,Substage,3,52.00,48.00
+"VCT 2026: EMEA Stage 1",Playoffs,Lotus,Substage,2,56.00,44.00
+"VCT 2026: EMEA Stage 1",Playoffs,Lotus,Substage,1,42.00,58.00
+"VCT 2026: EMEA Stage 1",Playoffs,Lotus,Substage,2,62.00,38.00
+"VCT 2026: EMEA Stage 1",Playoffs,Lotus,Substage,1,63.00,38.00
+"VCT 2026: EMEA Stage 1",Playoffs,Lotus,Substage,1,41.00,59.00
+"VCT 2026: EMEA Stage 1","Group Stage",Lotus,Substage,2,43.00,57.00
+"VCT 2026: EMEA Stage 1","Group Stage",Lotus,Substage,5,53.00,47.00
+"VCT 2026: EMEA Stage 1","Group Stage",Lotus,Substage,5,55.00,45.00
+"VCT 2026: EMEA Stage 1","Group Stage",Lotus,Substage,3,57.00,43.00
+"VCT 2026: Pacific Stage 1",Playoffs,Lotus,Substage,1,68.00,32.00
+"VCT 2026: Pacific Stage 1",Playoffs,Lotus,Substage,2,48.00,53.00
+"VCT 2026: Pacific Stage 1",Playoffs,Lotus,Substage,1,59.00,41.00
+"VCT 2026: Pacific Stage 1",Playoffs,Lotus,Substage,1,62.00,38.00
+"VCT 2026: Pacific Stage 1",Playoffs,Lotus,Substage,1,26.00,74.00
+"VCT 2026: Pacific Stage 1",Playoffs,Lotus,Substage,1,59.00,41.00
+"VCT 2026: Pacific Stage 1","Group Stage",Lotus,Substage,1,68.00,32.00
+"VCT 2026: Pacific Stage 1","Group Stage",Lotus,Substage,4,50.00,50.00
+"VCT 2026: Pacific Stage 1","Group Stage",Lotus,Substage,2,57.00,43.00
+"VCT 2026: Pacific Stage 1","Group Stage",Lotus,Substage,3,50.00,50.00
+"VCT 2026: Pacific Stage 1","Group Stage",Lotus,Substage,3,45.00,55.00
+"VCT 2026: China Stage 1",Playoffs,Lotus,Substage,3,46.00,54.00
+"VCT 2026: China Stage 1",Playoffs,Lotus,Substage,2,81.00,19.00
+"VCT 2026: China Stage 1",Playoffs,Lotus,Substage,1,68.00,32.00
+"VCT 2026: China Stage 1",Playoffs,Lotus,Substage,1,41.00,59.00
+"VCT 2026: China Stage 1",Playoffs,Lotus,Substage,1,52.00,48.00
+"VCT 2026: China Stage 1",Playoffs,Lotus,Substage,1,67.00,33.00
+"VCT 2026: China Stage 1","Group Stage",Lotus,Substage,6,54.00,46.00
+"VCT 2026: China Stage 1","Group Stage",Lotus,Substage,7,51.00,49.00
+"VCT 2026: China Stage 1","Group Stage",Lotus,Substage,4,70.00,30.00
+"VCT 2026: China Stage 1","Group Stage",Lotus,Substage,1,62.00,38.00
+"Valorant Champions 2026",Playoffs,Lotus,Stage,7,51.00,49.00
+"Valorant Champions 2026","Group Stage",Lotus,Stage,8,42.00,58.00
+"VCT 2026: Americas Stage 2",Playoffs,Lotus,Stage,5,48.00,52.00
+"VCT 2026: Americas Stage 2",Play-Ins,Lotus,Stage,5,49.00,51.00
+"VCT 2026: Americas Stage 2","Group Stage",Lotus,Stage,7,50.00,50.00
+"VCT 2026: Pacific Stage 2",Playoffs,Lotus,Stage,7,46.00,54.00
+"VCT 2026: Pacific Stage 2",Play-Ins,Lotus,Stage,5,66.00,34.00
+"VCT 2026: Pacific Stage 2","Group Stage",Lotus,Stage,3,58.00,42.00
+"VCT 2026: EMEA Stage 2",Playoffs,Lotus,Stage,8,50.00,50.00
+"VCT 2026: EMEA Stage 2",Play-Ins,Lotus,Stage,11,51.00,49.00
+"VCT 2026: EMEA Stage 2","Group Stage",Lotus,Stage,11,48.00,52.00
+"VCT 2026: China Stage 2",Playoffs,Lotus,Stage,7,52.00,48.00
+"VCT 2026: China Stage 2",Play-Ins,Lotus,Stage,3,56.00,44.00
+"VCT 2026: China Stage 2","Group Stage",Lotus,Stage,16,55.00,45.00
+"Valorant Masters London 2026",Playoffs,Lotus,Stage,10,59.00,41.00
+"Valorant Masters London 2026","Swiss Stage",Lotus,Stage,5,52.00,48.00
+"VCT 2026: Americas Stage 1",Playoffs,Lotus,Stage,4,55.00,45.00
+"VCT 2026: Americas Stage 1","Group Stage",Lotus,Stage,12,50.00,50.00
+"VCT 2026: EMEA Stage 1",Playoffs,Lotus,Stage,7,55.00,45.00
+"VCT 2026: EMEA Stage 1","Group Stage",Lotus,Stage,15,54.00,46.00
+"VCT 2026: Pacific Stage 1",Playoffs,Lotus,Stage,7,52.00,48.00
+"VCT 2026: Pacific Stage 1","Group Stage",Lotus,Stage,13,51.00,49.00
+"VCT 2026: China Stage 1",Playoffs,Lotus,Stage,9,58.00,42.00
+"VCT 2026: China Stage 1","Group Stage",Lotus,Stage,18,57.00,43.00
+"Valorant Masters London 2026","All Stages",Pearl,Tournament,7,55.00,45.00
+"VCT 2026: Americas Stage 1","All Stages",Pearl,Tournament,14,52.00,48.00
+"VCT 2026: EMEA Stage 1","All Stages",Pearl,Tournament,14,42.00,58.00
+"VCT 2026: Pacific Stage 1","All Stages",Pearl,Tournament,17,49.00,51.00
+"VCT 2026: China Stage 1","All Stages",Pearl,Tournament,11,50.00,50.00
+"Valorant Masters Santiago 2026","All Stages",Pearl,Tournament,8,49.00,51.00
+"VCT 2026: Americas Kickoff","All Stages",Pearl,Tournament,12,43.00,57.00
+"VCT 2026: EMEA Kickoff","All Stages",Pearl,Tournament,7,47.00,53.00
+"VCT 2026: Pacific Kickoff","All Stages",Pearl,Tournament,10,55.00,45.00
+"VCT 2026: China Kickoff","All Stages",Pearl,Tournament,12,46.00,54.00
+"Valorant Masters London 2026",Playoffs,Pearl,Substage,1,33.00,67.00
+"Valorant Masters London 2026",Playoffs,Pearl,Substage,1,68.00,32.00
+"Valorant Masters London 2026","Swiss Stage",Pearl,Substage,2,50.00,50.00
+"Valorant Masters London 2026","Swiss Stage",Pearl,Substage,2,53.00,47.00
+"Valorant Masters London 2026","Swiss Stage",Pearl,Substage,1,76.00,24.00
+"VCT 2026: Americas Stage 1",Playoffs,Pearl,Substage,2,39.00,61.00
+"VCT 2026: Americas Stage 1",Playoffs,Pearl,Substage,1,68.00,32.00
+"VCT 2026: Americas Stage 1",Playoffs,Pearl,Substage,1,30.00,70.00
+"VCT 2026: Americas Stage 1",Playoffs,Pearl,Substage,1,45.00,55.00
+"VCT 2026: Americas Stage 1","Group Stage",Pearl,Substage,3,54.00,46.00
+"VCT 2026: Americas Stage 1","Group Stage",Pearl,Substage,2,56.00,44.00
+"VCT 2026: Americas Stage 1","Group Stage",Pearl,Substage,2,58.00,42.00
+"VCT 2026: Americas Stage 1","Group Stage",Pearl,Substage,1,50.00,50.00
+"VCT 2026: Americas Stage 1","Group Stage",Pearl,Substage,1,68.00,32.00
+"VCT 2026: EMEA Stage 1",Playoffs,Pearl,Substage,2,38.00,62.00
+"VCT 2026: EMEA Stage 1",Playoffs,Pearl,Substage,1,50.00,50.00
+"VCT 2026: EMEA Stage 1",Playoffs,Pearl,Substage,1,42.00,58.00
+"VCT 2026: EMEA Stage 1",Playoffs,Pearl,Substage,1,25.00,75.00
+"VCT 2026: EMEA Stage 1","Group Stage",Pearl,Substage,4,53.00,47.00
+"VCT 2026: EMEA Stage 1","Group Stage",Pearl,Substage,4,41.00,59.00
+"VCT 2026: EMEA Stage 1","Group Stage",Pearl,Substage,1,17.00,83.00
+"VCT 2026: Pacific Stage 1",Playoffs,Pearl,Substage,1,57.00,43.00
+"VCT 2026: Pacific Stage 1",Playoffs,Pearl,Substage,2,40.00,60.00
+"VCT 2026: Pacific Stage 1",Playoffs,Pearl,Substage,1,65.00,35.00
+"VCT 2026: Pacific Stage 1",Playoffs,Pearl,Substage,1,38.00,63.00
+"VCT 2026: Pacific Stage 1","Group Stage",Pearl,Substage,3,57.00,43.00
+"VCT 2026: Pacific Stage 1","Group Stage",Pearl,Substage,1,50.00,50.00
+"VCT 2026: Pacific Stage 1","Group Stage",Pearl,Substage,3,52.00,48.00
+"VCT 2026: Pacific Stage 1","Group Stage",Pearl,Substage,4,43.00,57.00
+"VCT 2026: Pacific Stage 1","Group Stage",Pearl,Substage,1,50.00,50.00
+"VCT 2026: China Stage 1",Playoffs,Pearl,Substage,1,35.00,65.00
+"VCT 2026: China Stage 1",Playoffs,Pearl,Substage,1,50.00,50.00
+"VCT 2026: China Stage 1",Playoffs,Pearl,Substage,1,47.00,53.00
+"VCT 2026: China Stage 1",Playoffs,Pearl,Substage,1,48.00,52.00
+"VCT 2026: China Stage 1","Group Stage",Pearl,Substage,3,42.00,58.00
+"VCT 2026: China Stage 1","Group Stage",Pearl,Substage,3,62.00,38.00
+"VCT 2026: China Stage 1","Group Stage",Pearl,Substage,1,56.00,44.00
+"Valorant Masters Santiago 2026",Playoffs,Pearl,Substage,1,63.00,37.00
+"Valorant Masters Santiago 2026",Playoffs,Pearl,Substage,1,58.00,42.00
+"Valorant Masters Santiago 2026",Playoffs,Pearl,Substage,1,50.00,50.00
+"Valorant Masters Santiago 2026",Playoffs,Pearl,Substage,1,35.00,65.00
+"Valorant Masters Santiago 2026",Playoffs,Pearl,Substage,1,38.00,62.00
+"Valorant Masters Santiago 2026","Swiss Stage",Pearl,Substage,1,35.00,65.00
+"Valorant Masters Santiago 2026","Swiss Stage",Pearl,Substage,2,53.00,47.00
+"VCT 2026: Americas Kickoff","Main Event",Pearl,Substage,2,59.00,41.00
+"VCT 2026: Americas Kickoff","Main Event",Pearl,Substage,1,67.00,33.00
+"VCT 2026: Americas Kickoff","Main Event",Pearl,Substage,4,30.00,70.00
+"VCT 2026: Americas Kickoff","Main Event",Pearl,Substage,1,42.00,58.00
+"VCT 2026: Americas Kickoff","Main Event",Pearl,Substage,1,31.00,69.00
+"VCT 2026: Americas Kickoff","Main Event",Pearl,Substage,1,33.00,67.00
+"VCT 2026: Americas Kickoff","Main Event",Pearl,Substage,1,50.00,50.00
+"VCT 2026: Americas Kickoff","Main Event",Pearl,Substage,1,56.00,44.00
+"VCT 2026: EMEA Kickoff","Main Event",Pearl,Substage,1,29.00,71.00
+"VCT 2026: EMEA Kickoff","Main Event",Pearl,Substage,2,60.00,40.00
+"VCT 2026: EMEA Kickoff","Main Event",Pearl,Substage,1,50.00,50.00
+"VCT 2026: EMEA Kickoff","Main Event",Pearl,Substage,1,55.00,45.00
+"VCT 2026: EMEA Kickoff","Main Event",Pearl,Substage,1,50.00,50.00
+"VCT 2026: EMEA Kickoff","Main Event",Pearl,Substage,1,16.00,84.00
+"VCT 2026: Pacific Kickoff","Main Event",Pearl,Substage,1,35.00,65.00
+"VCT 2026: Pacific Kickoff","Main Event",Pearl,Substage,1,57.00,43.00
+"VCT 2026: Pacific Kickoff","Main Event",Pearl,Substage,1,72.00,28.00
+"VCT 2026: Pacific Kickoff","Main Event",Pearl,Substage,1,50.00,50.00
+"VCT 2026: Pacific Kickoff","Main Event",Pearl,Substage,2,51.00,49.00
+"VCT 2026: Pacific Kickoff","Main Event",Pearl,Substage,1,65.00,35.00
+"VCT 2026: Pacific Kickoff","Main Event",Pearl,Substage,1,65.00,35.00
+"VCT 2026: Pacific Kickoff","Main Event",Pearl,Substage,1,42.00,58.00
+"VCT 2026: Pacific Kickoff","Main Event",Pearl,Substage,1,65.00,35.00
+"VCT 2026: China Kickoff","Main Event",Pearl,Substage,2,43.00,58.00
+"VCT 2026: China Kickoff","Main Event",Pearl,Substage,1,37.00,63.00
+"VCT 2026: China Kickoff","Main Event",Pearl,Substage,1,17.00,83.00
+"VCT 2026: China Kickoff","Main Event",Pearl,Substage,2,68.00,32.00
+"VCT 2026: China Kickoff","Main Event",Pearl,Substage,1,58.00,42.00
+"VCT 2026: China Kickoff","Main Event",Pearl,Substage,1,29.00,71.00
+"VCT 2026: China Kickoff","Main Event",Pearl,Substage,2,38.00,62.00
+"VCT 2026: China Kickoff","Main Event",Pearl,Substage,1,80.00,20.00
+"VCT 2026: China Kickoff","Main Event",Pearl,Substage,1,41.00,59.00
+"Valorant Masters London 2026",Playoffs,Pearl,Stage,2,50.00,50.00
+"Valorant Masters London 2026","Swiss Stage",Pearl,Stage,5,57.00,43.00
+"VCT 2026: Americas Stage 1",Playoffs,Pearl,Stage,5,45.00,55.00
+"VCT 2026: Americas Stage 1","Group Stage",Pearl,Stage,9,56.00,44.00
+"VCT 2026: EMEA Stage 1",Playoffs,Pearl,Stage,5,38.00,62.00
+"VCT 2026: EMEA Stage 1","Group Stage",Pearl,Stage,9,43.00,57.00
+"VCT 2026: Pacific Stage 1",Playoffs,Pearl,Stage,5,48.00,52.00
+"VCT 2026: Pacific Stage 1","Group Stage",Pearl,Stage,12,50.00,50.00
+"VCT 2026: China Stage 1",Playoffs,Pearl,Stage,4,44.00,56.00
+"VCT 2026: China Stage 1","Group Stage",Pearl,Stage,7,53.00,47.00
+"Valorant Masters Santiago 2026",Playoffs,Pearl,Stage,5,49.00,51.00
+"Valorant Masters Santiago 2026","Swiss Stage",Pearl,Stage,3,48.00,52.00
+"VCT 2026: Americas Kickoff","Main Event",Pearl,Stage,12,43.00,57.00
+"VCT 2026: EMEA Kickoff","Main Event",Pearl,Stage,7,47.00,53.00
+"VCT 2026: Pacific Kickoff","Main Event",Pearl,Stage,10,55.00,45.00
+"VCT 2026: China Kickoff","Main Event",Pearl,Stage,12,46.00,54.00
+"Valorant Champions 2026","All Stages",Split,Tournament,10,61.00,39.00
+"VCT 2026: Americas Stage 2","All Stages",Split,Tournament,16,48.00,52.00
+"VCT 2026: Pacific Stage 2","All Stages",Split,Tournament,20,51.00,49.00
+"VCT 2026: EMEA Stage 2","All Stages",Split,Tournament,27,54.00,46.00
+"VCT 2026: China Stage 2","All Stages",Split,Tournament,25,49.00,51.00
+"Valorant Masters London 2026","All Stages",Split,Tournament,11,52.00,48.00
+"VCT 2026: Americas Stage 1","All Stages",Split,Tournament,17,49.00,51.00
+"VCT 2026: EMEA Stage 1","All Stages",Split,Tournament,17,46.00,54.00
+"VCT 2026: Pacific Stage 1","All Stages",Split,Tournament,13,48.00,52.00
+"VCT 2026: China Stage 1","All Stages",Split,Tournament,18,50.00,50.00
+"Valorant Masters Santiago 2026","All Stages",Split,Tournament,11,48.00,52.00
+"VCT 2026: Americas Kickoff","All Stages",Split,Tournament,13,56.00,44.00
+"VCT 2026: EMEA Kickoff","All Stages",Split,Tournament,13,51.00,49.00
+"VCT 2026: Pacific Kickoff","All Stages",Split,Tournament,17,52.00,48.00
+"VCT 2026: China Kickoff","All Stages",Split,Tournament,14,49.00,51.00
+"Valorant Champions 2026",Playoffs,Split,Substage,2,53.00,47.00
+"Valorant Champions 2026",Playoffs,Split,Substage,1,47.00,53.00
+"Valorant Champions 2026",Playoffs,Split,Substage,1,50.00,50.00
+"Valorant Champions 2026","Group Stage",Split,Substage,1,61.00,39.00
+"Valorant Champions 2026","Group Stage",Split,Substage,1,71.00,29.00
+"Valorant Champions 2026","Group Stage",Split,Substage,1,59.00,41.00
+"Valorant Champions 2026","Group Stage",Split,Substage,1,71.00,29.00
+"Valorant Champions 2026","Group Stage",Split,Substage,1,65.00,35.00
+"Valorant Champions 2026","Group Stage",Split,Substage,1,70.00,30.00
+"VCT 2026: Americas Stage 2",Playoffs,Split,Substage,1,65.00,35.00
+"VCT 2026: Americas Stage 2",Playoffs,Split,Substage,1,57.00,43.00
+"VCT 2026: Americas Stage 2",Play-Ins,Split,Substage,3,48.00,52.00
+"VCT 2026: Americas Stage 2",Play-Ins,Split,Substage,1,42.00,58.00
+"VCT 2026: Americas Stage 2",Play-Ins,Split,Substage,1,50.00,50.00
+"VCT 2026: Americas Stage 2",Play-Ins,Split,Substage,1,61.00,39.00
+"VCT 2026: Americas Stage 2","Group Stage",Split,Substage,1,62.00,38.00

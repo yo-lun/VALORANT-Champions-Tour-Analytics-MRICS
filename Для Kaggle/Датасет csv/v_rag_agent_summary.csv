@@ -1,0 +1,1001 @@
+tournament_name,stage_name,map_name,agent_name,team_map_picks,team_map_wins,team_map_win_rate_pct
+"Valorant Champions 2026","Group Stage",Abyss,Cypher,2,1,50.00
+"Valorant Champions 2026","Group Stage",Abyss,Omen,4,2,50.00
+"Valorant Champions 2026","Group Stage",Abyss,Sova,8,4,50.00
+"Valorant Champions 2026","Group Stage",Abyss,Waylay,7,3,42.86
+"Valorant Champions 2026","Group Stage",Abyss,Yoru,7,3,42.86
+"Valorant Champions 2026","Group Stage",Abyss,Astra,4,2,50.00
+"Valorant Champions 2026","Group Stage",Abyss,Harbor,5,3,60.00
+"Valorant Champions 2026","Group Stage",Abyss,Jett,1,1,100.00
+"Valorant Champions 2026","Group Stage",Abyss,Brimstone,1,0,0.00
+"Valorant Champions 2026","Group Stage",Abyss,Neon,1,1,100.00
+"Valorant Champions 2026",Playoffs,Abyss,Cypher,1,0,0.00
+"Valorant Champions 2026",Playoffs,Abyss,Harbor,8,4,50.00
+"Valorant Champions 2026",Playoffs,Abyss,Jett,3,1,33.33
+"Valorant Champions 2026",Playoffs,Abyss,Phoenix,1,0,0.00
+"Valorant Champions 2026",Playoffs,Abyss,Sova,8,4,50.00
+"Valorant Champions 2026",Playoffs,Abyss,Astra,5,2,40.00
+"Valorant Champions 2026",Playoffs,Abyss,Neon,4,2,50.00
+"Valorant Champions 2026",Playoffs,Abyss,Waylay,4,2,50.00
+"Valorant Champions 2026",Playoffs,Abyss,Yoru,4,3,75.00
+"Valorant Champions 2026",Playoffs,Abyss,Omen,2,2,100.00
+"VCT 2026: Americas Stage 2",Playoffs,Abyss,Astra,7,3,42.86
+"VCT 2026: Americas Stage 2",Playoffs,Abyss,Chamber,2,1,50.00
+"VCT 2026: Americas Stage 2",Playoffs,Abyss,Neon,5,3,60.00
+"VCT 2026: Americas Stage 2",Playoffs,Abyss,Phoenix,7,2,28.57
+"VCT 2026: Americas Stage 2",Playoffs,Abyss,Sova,14,7,50.00
+"VCT 2026: Americas Stage 2",Playoffs,Abyss,Jett,5,1,20.00
+"VCT 2026: Americas Stage 2",Playoffs,Abyss,Vyse,2,0,0.00
+"VCT 2026: Americas Stage 2",Playoffs,Abyss,Omen,5,3,60.00
+"VCT 2026: Americas Stage 2",Playoffs,Abyss,Viper,2,0,0.00
+"VCT 2026: Americas Stage 2",Playoffs,Abyss,Harbor,9,6,66.67
+"VCT 2026: Americas Stage 2",Playoffs,Abyss,Waylay,7,5,71.43
+"VCT 2026: Americas Stage 2",Playoffs,Abyss,Yoru,4,3,75.00
+"VCT 2026: Americas Stage 2",Playoffs,Abyss,Cypher,1,1,100.00
+"VCT 2026: Pacific Stage 2",Playoffs,Abyss,Astra,5,2,40.00
+"VCT 2026: Pacific Stage 2",Playoffs,Abyss,Harbor,2,1,50.00
+"VCT 2026: Pacific Stage 2",Playoffs,Abyss,Sova,12,6,50.00
+"VCT 2026: Pacific Stage 2",Playoffs,Abyss,Waylay,11,6,54.55
+"VCT 2026: Pacific Stage 2",Playoffs,Abyss,Yoru,11,6,54.55
+"VCT 2026: Pacific Stage 2",Playoffs,Abyss,Cypher,5,2,40.00
+"VCT 2026: Pacific Stage 2",Playoffs,Abyss,Omen,10,6,60.00
+"VCT 2026: Pacific Stage 2",Playoffs,Abyss,Jett,1,0,0.00
+"VCT 2026: Pacific Stage 2",Playoffs,Abyss,Kayo,1,0,0.00
+"VCT 2026: Pacific Stage 2",Playoffs,Abyss,Vyse,1,0,0.00
+"VCT 2026: Pacific Stage 2",Playoffs,Abyss,Brimstone,1,1,100.00
+"VCT 2026: EMEA Stage 2",Playoffs,Abyss,Harbor,6,4,66.67
+"VCT 2026: EMEA Stage 2",Playoffs,Abyss,Sova,10,5,50.00
+"VCT 2026: EMEA Stage 2",Playoffs,Abyss,Vyse,3,2,66.67
+"VCT 2026: EMEA Stage 2",Playoffs,Abyss,Waylay,4,1,25.00
+"VCT 2026: EMEA Stage 2",Playoffs,Abyss,Yoru,5,2,40.00
+"VCT 2026: EMEA Stage 2",Playoffs,Abyss,Astra,6,3,50.00
+"VCT 2026: EMEA Stage 2",Playoffs,Abyss,Jett,5,4,80.00
+"VCT 2026: EMEA Stage 2",Playoffs,Abyss,Phoenix,3,2,66.67
+"VCT 2026: EMEA Stage 2",Playoffs,Abyss,Chamber,1,0,0.00
+"VCT 2026: EMEA Stage 2",Playoffs,Abyss,Neon,1,0,0.00
+"VCT 2026: EMEA Stage 2",Playoffs,Abyss,Omen,3,1,33.33
+"VCT 2026: EMEA Stage 2",Playoffs,Abyss,Viper,1,0,0.00
+"VCT 2026: EMEA Stage 2",Playoffs,Abyss,Tejo,1,1,100.00
+"VCT 2026: EMEA Stage 2",Playoffs,Abyss,Cypher,1,0,0.00
+"Valorant Masters Santiago 2026","Swiss Stage",Abyss,Astra,4,1,25.00
+"Valorant Masters Santiago 2026","Swiss Stage",Abyss,Omen,4,2,50.00
+"Valorant Masters Santiago 2026","Swiss Stage",Abyss,Sova,5,3,60.00
+"Valorant Masters Santiago 2026","Swiss Stage",Abyss,Waylay,5,3,60.00
+"Valorant Masters Santiago 2026","Swiss Stage",Abyss,Yoru,3,0,0.00
+"Valorant Masters Santiago 2026","Swiss Stage",Abyss,Tejo,2,2,100.00
+"Valorant Masters Santiago 2026","Swiss Stage",Abyss,Viper,2,2,100.00
+"Valorant Masters Santiago 2026","Swiss Stage",Abyss,Harbor,2,1,50.00
+"Valorant Masters Santiago 2026","Swiss Stage",Abyss,Neon,2,1,50.00
+"Valorant Masters Santiago 2026","Swiss Stage",Abyss,Skye,1,0,0.00
+"Valorant Masters Santiago 2026",Playoffs,Abyss,Cypher,4,4,100.00
+"Valorant Masters Santiago 2026",Playoffs,Abyss,Omen,9,4,44.44
+"Valorant Masters Santiago 2026",Playoffs,Abyss,Sova,12,6,50.00
+"Valorant Masters Santiago 2026",Playoffs,Abyss,Waylay,12,6,50.00
+"Valorant Masters Santiago 2026",Playoffs,Abyss,Yoru,7,4,57.14
+"Valorant Masters Santiago 2026",Playoffs,Abyss,Tejo,3,0,0.00
+"Valorant Masters Santiago 2026",Playoffs,Abyss,Viper,2,0,0.00
+"Valorant Masters Santiago 2026",Playoffs,Abyss,Astra,5,2,40.00
+"Valorant Masters Santiago 2026",Playoffs,Abyss,Harbor,3,2,66.67
+"Valorant Masters Santiago 2026",Playoffs,Abyss,Neon,2,2,100.00
+"Valorant Masters Santiago 2026",Playoffs,Abyss,Vyse,1,0,0.00
+"VCT 2026: Americas Kickoff","Main Event",Abyss,Iso,2,0,0.00
+"VCT 2026: Americas Kickoff","Main Event",Abyss,Omen,11,6,54.55
+"VCT 2026: Americas Kickoff","Main Event",Abyss,Sova,22,11,50.00
+"VCT 2026: Americas Kickoff","Main Event",Abyss,Viper,6,3,50.00
+"VCT 2026: Americas Kickoff","Main Event",Abyss,Yoru,11,4,36.36
+"VCT 2026: Americas Kickoff","Main Event",Abyss,Astra,20,10,50.00
+"VCT 2026: Americas Kickoff","Main Event",Abyss,Breach,7,4,57.14
+"VCT 2026: Americas Kickoff","Main Event",Abyss,Veto,4,3,75.00
+"VCT 2026: Americas Kickoff","Main Event",Abyss,Chamber,5,1,20.00
+"VCT 2026: Americas Kickoff","Main Event",Abyss,Harbor,1,0,0.00
+"VCT 2026: Americas Kickoff","Main Event",Abyss,Waylay,14,10,71.43
+"VCT 2026: Americas Kickoff","Main Event",Abyss,Kayo,8,2,25.00
+"VCT 2026: Americas Kickoff","Main Event",Abyss,Tejo,10,8,80.00
+"VCT 2026: Americas Kickoff","Main Event",Abyss,Cypher,2,1,50.00
+"VCT 2026: Americas Kickoff","Main Event",Abyss,Jett,6,1,16.67
+"VCT 2026: Americas Kickoff","Main Event",Abyss,Brimstone,1,1,100.00
+"VCT 2026: EMEA Kickoff","Main Event",Abyss,Astra,23,11,47.83
+"VCT 2026: EMEA Kickoff","Main Event",Abyss,Cypher,10,4,40.00
+"VCT 2026: EMEA Kickoff","Main Event",Abyss,Sova,24,13,54.17
+"VCT 2026: EMEA Kickoff","Main Event",Abyss,Tejo,9,3,33.33
+"VCT 2026: EMEA Kickoff","Main Event",Abyss,Waylay,23,11,47.83
+"VCT 2026: EMEA Kickoff","Main Event",Abyss,Brimstone,7,3,42.86
+"VCT 2026: EMEA Kickoff","Main Event",Abyss,Yoru,12,6,50.00
+"VCT 2026: EMEA Kickoff","Main Event",Abyss,Kayo,12,6,50.00
+"VCT 2026: EMEA Kickoff","Main Event",Abyss,Omen,12,7,58.33
+"VCT 2026: EMEA Kickoff","Main Event",Abyss,Jett,9,6,66.67
+"VCT 2026: EMEA Kickoff","Main Event",Abyss,Breach,5,3,60.00
+"VCT 2026: EMEA Kickoff","Main Event",Abyss,Vyse,4,3,75.00
+"VCT 2026: EMEA Kickoff","Main Event",Abyss,Chamber,3,2,66.67
+"VCT 2026: EMEA Kickoff","Main Event",Abyss,Raze,1,0,0.00
+"VCT 2026: EMEA Kickoff","Main Event",Abyss,Skye,1,0,0.00
+"VCT 2026: EMEA Kickoff","Main Event",Abyss,Veto,4,1,25.00
+"VCT 2026: EMEA Kickoff","Main Event",Abyss,Neon,1,1,100.00
+"VCT 2026: Pacific Kickoff","Main Event",Abyss,Astra,14,7,50.00
+"VCT 2026: Pacific Kickoff","Main Event",Abyss,Harbor,1,0,0.00
+"VCT 2026: Pacific Kickoff","Main Event",Abyss,Sova,16,8,50.00
+"VCT 2026: Pacific Kickoff","Main Event",Abyss,Veto,7,4,57.14
+"VCT 2026: Pacific Kickoff","Main Event",Abyss,Yoru,15,7,46.67
+"VCT 2026: Pacific Kickoff","Main Event",Abyss,Omen,8,5,62.50
+"VCT 2026: Pacific Kickoff","Main Event",Abyss,Waylay,11,5,45.45
+"VCT 2026: Pacific Kickoff","Main Event",Abyss,Jett,1,0,0.00
+"VCT 2026: Pacific Kickoff","Main Event",Abyss,Vyse,1,0,0.00
+"VCT 2026: Pacific Kickoff","Main Event",Abyss,Cypher,2,1,50.00
+"VCT 2026: Pacific Kickoff","Main Event",Abyss,Kayo,1,1,100.00
+"VCT 2026: Pacific Kickoff","Main Event",Abyss,Brimstone,2,1,50.00
+"VCT 2026: Pacific Kickoff","Main Event",Abyss,Tejo,1,1,100.00
+"VCT 2026: China Kickoff","Main Event",Abyss,Astra,34,17,50.00
+"VCT 2026: China Kickoff","Main Event",Abyss,Breach,11,6,54.55
+"VCT 2026: China Kickoff","Main Event",Abyss,Sova,26,12,46.15
+"VCT 2026: China Kickoff","Main Event",Abyss,Waylay,28,14,50.00
+"VCT 2026: China Kickoff","Main Event",Abyss,Yoru,22,12,54.55
+"VCT 2026: China Kickoff","Main Event",Abyss,Kayo,1,0,0.00
+"VCT 2026: China Kickoff","Main Event",Abyss,Omen,15,9,60.00
+"VCT 2026: China Kickoff","Main Event",Abyss,Cypher,5,2,40.00
+"VCT 2026: China Kickoff","Main Event",Abyss,Neon,1,0,0.00
+"VCT 2026: China Kickoff","Main Event",Abyss,Tejo,9,5,55.56
+"VCT 2026: China Kickoff","Main Event",Abyss,Veto,10,5,50.00
+"VCT 2026: China Kickoff","Main Event",Abyss,Jett,5,3,60.00
+"VCT 2026: China Kickoff","Main Event",Abyss,Reyna,3,0,0.00
+"Valorant Champions 2026","Group Stage",Ascent,Cypher,8,3,37.50
+"Valorant Champions 2026","Group Stage",Ascent,Jett,5,2,40.00
+"Valorant Champions 2026","Group Stage",Ascent,Omen,14,7,50.00
+"Valorant Champions 2026","Group Stage",Ascent,Phoenix,6,3,50.00
+"Valorant Champions 2026","Group Stage",Ascent,Sova,14,7,50.00
+"Valorant Champions 2026","Group Stage",Ascent,Chamber,6,4,66.67
+"Valorant Champions 2026","Group Stage",Ascent,Sage,6,4,66.67
+"Valorant Champions 2026","Group Stage",Ascent,Yoru,5,2,40.00
+"Valorant Champions 2026","Group Stage",Ascent,Neon,4,3,75.00
+"Valorant Champions 2026","Group Stage",Ascent,Deadlock,1,0,0.00
+"Valorant Champions 2026","Group Stage",Ascent,Waylay,1,0,0.00
+"Valorant Champions 2026",Playoffs,Ascent,Cypher,4,2,50.00
+"Valorant Champions 2026",Playoffs,Ascent,Jett,4,2,50.00
+"Valorant Champions 2026",Playoffs,Ascent,Omen,12,6,50.00
+"Valorant Champions 2026",Playoffs,Ascent,Phoenix,4,2,50.00
+"Valorant Champions 2026",Playoffs,Ascent,Sova,12,6,50.00
+"Valorant Champions 2026",Playoffs,Ascent,Chamber,8,4,50.00
+"Valorant Champions 2026",Playoffs,Ascent,Neon,6,2,33.33
+"Valorant Champions 2026",Playoffs,Ascent,Vyse,3,2,66.67
+"Valorant Champions 2026",Playoffs,Ascent,Sage,5,2,40.00
+"Valorant Champions 2026",Playoffs,Ascent,Yoru,2,2,100.00
+"VCT 2026: Americas Stage 2","Group Stage",Ascent,Jett,6,3,50.00
+"VCT 2026: Americas Stage 2","Group Stage",Ascent,Kayo,2,0,0.00
+"VCT 2026: Americas Stage 2","Group Stage",Ascent,Killjoy,1,0,0.00
+"VCT 2026: Americas Stage 2","Group Stage",Ascent,Omen,10,5,50.00
+"VCT 2026: Americas Stage 2","Group Stage",Ascent,Sova,10,5,50.00
+"VCT 2026: Americas Stage 2","Group Stage",Ascent,Veto,2,1,50.00
+"VCT 2026: Americas Stage 2","Group Stage",Ascent,Vyse,2,1,50.00
+"VCT 2026: Americas Stage 2","Group Stage",Ascent,Yoru,2,1,50.00
+"VCT 2026: Americas Stage 2","Group Stage",Ascent,Cypher,6,3,50.00
+"VCT 2026: Americas Stage 2","Group Stage",Ascent,Phoenix,5,3,60.00
+"VCT 2026: Americas Stage 2","Group Stage",Ascent,Neon,3,2,66.67
+"VCT 2026: Americas Stage 2","Group Stage",Ascent,Chamber,1,1,100.00
+"VCT 2026: Americas Stage 2",Play-Ins,Ascent,Chamber,8,6,75.00
+"VCT 2026: Americas Stage 2",Play-Ins,Ascent,Neon,11,6,54.55
+"VCT 2026: Americas Stage 2",Play-Ins,Ascent,Omen,16,8,50.00
+"VCT 2026: Americas Stage 2",Play-Ins,Ascent,Phoenix,8,4,50.00
+"VCT 2026: Americas Stage 2",Play-Ins,Ascent,Sova,16,8,50.00
+"VCT 2026: Americas Stage 2",Play-Ins,Ascent,Cypher,7,2,28.57
+"VCT 2026: Americas Stage 2",Play-Ins,Ascent,Deadlock,1,0,0.00
+"VCT 2026: Americas Stage 2",Play-Ins,Ascent,Waylay,2,0,0.00
+"VCT 2026: Americas Stage 2",Play-Ins,Ascent,Vyse,3,1,33.33
+"VCT 2026: Americas Stage 2",Play-Ins,Ascent,Jett,3,2,66.67
+"VCT 2026: Americas Stage 2",Play-Ins,Ascent,Kayo,3,2,66.67
+"VCT 2026: Americas Stage 2",Play-Ins,Ascent,Yoru,2,1,50.00
+"VCT 2026: Americas Stage 2",Playoffs,Ascent,Cypher,2,2,100.00
+"VCT 2026: Americas Stage 2",Playoffs,Ascent,Jett,2,2,100.00
+"VCT 2026: Americas Stage 2",Playoffs,Ascent,Omen,4,2,50.00
+"VCT 2026: Americas Stage 2",Playoffs,Ascent,Phoenix,4,2,50.00
+"VCT 2026: Americas Stage 2",Playoffs,Ascent,Sova,4,2,50.00
+"VCT 2026: Americas Stage 2",Playoffs,Ascent,Chamber,2,0,0.00
+"VCT 2026: Americas Stage 2",Playoffs,Ascent,Neon,2,0,0.00
+"VCT 2026: Pacific Stage 2","Group Stage",Ascent,Chamber,4,3,75.00
+"VCT 2026: Pacific Stage 2","Group Stage",Ascent,Neon,9,2,22.22
+"VCT 2026: Pacific Stage 2","Group Stage",Ascent,Omen,18,8,44.44
+"VCT 2026: Pacific Stage 2","Group Stage",Ascent,Phoenix,7,3,42.86
+"VCT 2026: Pacific Stage 2","Group Stage",Ascent,Sova,22,11,50.00
+"VCT 2026: Pacific Stage 2","Group Stage",Ascent,Breach,1,0,0.00
+"VCT 2026: Pacific Stage 2","Group Stage",Ascent,Vyse,1,0,0.00
+"VCT 2026: Pacific Stage 2","Group Stage",Ascent,Waylay,1,0,0.00
+"VCT 2026: Pacific Stage 2","Group Stage",Ascent,Astra,3,2,66.67
+"VCT 2026: Pacific Stage 2","Group Stage",Ascent,Jett,13,7,53.85
+"VCT 2026: Pacific Stage 2","Group Stage",Ascent,Killjoy,5,5,100.00
+"VCT 2026: Pacific Stage 2","Group Stage",Ascent,Cypher,12,3,25.00
+"VCT 2026: Pacific Stage 2","Group Stage",Ascent,Harbor,3,3,100.00
+"VCT 2026: Pacific Stage 2","Group Stage",Ascent,Miks,1,1,100.00
+"VCT 2026: Pacific Stage 2","Group Stage",Ascent,Yoru,6,5,83.33
+"VCT 2026: Pacific Stage 2","Group Stage",Ascent,Kayo,3,1,33.33
+"VCT 2026: Pacific Stage 2","Group Stage",Ascent,Deadlock,1,1,100.00
+"VCT 2026: Pacific Stage 2",Play-Ins,Ascent,Cypher,14,7,50.00
+"VCT 2026: Pacific Stage 2",Play-Ins,Ascent,Jett,9,3,33.33
+"VCT 2026: Pacific Stage 2",Play-Ins,Ascent,Neon,10,7,70.00
+"VCT 2026: Pacific Stage 2",Play-Ins,Ascent,Omen,15,8,53.33
+"VCT 2026: Pacific Stage 2",Play-Ins,Ascent,Sova,16,8,50.00
+"VCT 2026: Pacific Stage 2",Play-Ins,Ascent,Sage,3,3,100.00
+"VCT 2026: Pacific Stage 2",Play-Ins,Ascent,Astra,1,0,0.00
+"VCT 2026: Pacific Stage 2",Play-Ins,Ascent,Deadlock,1,0,0.00
+"VCT 2026: Pacific Stage 2",Play-Ins,Ascent,Phoenix,4,1,25.00
+"VCT 2026: Pacific Stage 2",Play-Ins,Ascent,Vyse,2,1,50.00
+"VCT 2026: Pacific Stage 2",Play-Ins,Ascent,Yoru,4,2,50.00
+"VCT 2026: Pacific Stage 2",Play-Ins,Ascent,Waylay,1,0,0.00
+"VCT 2026: Pacific Stage 2",Playoffs,Ascent,Jett,3,1,33.33
+"VCT 2026: Pacific Stage 2",Playoffs,Ascent,Killjoy,1,0,0.00
+"VCT 2026: Pacific Stage 2",Playoffs,Ascent,Omen,10,5,50.00
+"VCT 2026: Pacific Stage 2",Playoffs,Ascent,Sova,10,5,50.00
+"VCT 2026: Pacific Stage 2",Playoffs,Ascent,Yoru,6,2,33.33
+"VCT 2026: Pacific Stage 2",Playoffs,Ascent,Cypher,5,2,40.00
+"VCT 2026: Pacific Stage 2",Playoffs,Ascent,Phoenix,2,1,50.00
+"VCT 2026: Pacific Stage 2",Playoffs,Ascent,Neon,6,3,50.00
+"VCT 2026: Pacific Stage 2",Playoffs,Ascent,Chamber,3,3,100.00
+"VCT 2026: Pacific Stage 2",Playoffs,Ascent,Sage,3,3,100.00
+"VCT 2026: Pacific Stage 2",Playoffs,Ascent,Vyse,1,0,0.00
+"VCT 2026: EMEA Stage 2","Group Stage",Ascent,Chamber,3,0,0.00
+"VCT 2026: EMEA Stage 2","Group Stage",Ascent,Jett,12,6,50.00
+"VCT 2026: EMEA Stage 2","Group Stage",Ascent,Omen,30,15,50.00
+"VCT 2026: EMEA Stage 2","Group Stage",Ascent,Phoenix,20,9,45.00
+"VCT 2026: EMEA Stage 2","Group Stage",Ascent,Sova,30,15,50.00
+"VCT 2026: EMEA Stage 2","Group Stage",Ascent,Sage,2,1,50.00
+"VCT 2026: EMEA Stage 2","Group Stage",Ascent,Vyse,3,2,66.67
+"VCT 2026: EMEA Stage 2","Group Stage",Ascent,Yoru,7,5,71.43
+"VCT 2026: EMEA Stage 2","Group Stage",Ascent,Cypher,24,13,54.17
+"VCT 2026: EMEA Stage 2","Group Stage",Ascent,Kayo,2,1,50.00
+"VCT 2026: EMEA Stage 2","Group Stage",Ascent,Neon,9,5,55.56
+"VCT 2026: EMEA Stage 2","Group Stage",Ascent,Deadlock,5,3,60.00
+"VCT 2026: EMEA Stage 2","Group Stage",Ascent,Waylay,1,0,0.00
+"VCT 2026: EMEA Stage 2","Group Stage",Ascent,Viper,2,0,0.00
+"VCT 2026: EMEA Stage 2",Play-Ins,Ascent,Cypher,10,5,50.00
+"VCT 2026: EMEA Stage 2",Play-Ins,Ascent,Jett,8,3,37.50
+"VCT 2026: EMEA Stage 2",Play-Ins,Ascent,Omen,12,6,50.00
+"VCT 2026: EMEA Stage 2",Play-Ins,Ascent,Phoenix,6,3,50.00
+"VCT 2026: EMEA Stage 2",Play-Ins,Ascent,Sova,12,6,50.00
+"VCT 2026: EMEA Stage 2",Play-Ins,Ascent,Neon,2,1,50.00
+"VCT 2026: EMEA Stage 2",Play-Ins,Ascent,Kayo,3,1,33.33
+"VCT 2026: EMEA Stage 2",Play-Ins,Ascent,Vyse,2,1,50.00
+"VCT 2026: EMEA Stage 2",Play-Ins,Ascent,Waylay,2,1,50.00
+"VCT 2026: EMEA Stage 2",Play-Ins,Ascent,Deadlock,1,1,100.00
+"VCT 2026: EMEA Stage 2",Play-Ins,Ascent,Yoru,1,1,100.00
+"VCT 2026: EMEA Stage 2",Play-Ins,Ascent,Chamber,1,1,100.00
+"VCT 2026: EMEA Stage 2",Playoffs,Ascent,Cypher,9,5,55.56
+"VCT 2026: EMEA Stage 2",Playoffs,Ascent,Deadlock,1,0,0.00
+"VCT 2026: EMEA Stage 2",Playoffs,Ascent,Omen,10,5,50.00
+"VCT 2026: EMEA Stage 2",Playoffs,Ascent,Sova,10,5,50.00
+"VCT 2026: EMEA Stage 2",Playoffs,Ascent,Yoru,1,0,0.00
+"VCT 2026: EMEA Stage 2",Playoffs,Ascent,Jett,8,4,50.00
+"VCT 2026: EMEA Stage 2",Playoffs,Ascent,Phoenix,8,4,50.00
+"VCT 2026: EMEA Stage 2",Playoffs,Ascent,Vyse,1,0,0.00
+"VCT 2026: EMEA Stage 2",Playoffs,Ascent,Waylay,1,1,100.00
+"VCT 2026: EMEA Stage 2",Playoffs,Ascent,Neon,1,1,100.00
+"VCT 2026: China Stage 2","Group Stage",Ascent,Cypher,18,8,44.44
+"VCT 2026: China Stage 2","Group Stage",Ascent,Jett,16,7,43.75
+"VCT 2026: China Stage 2","Group Stage",Ascent,Kayo,9,3,33.33
+"VCT 2026: China Stage 2","Group Stage",Ascent,Omen,22,11,50.00
+"VCT 2026: China Stage 2","Group Stage",Ascent,Sova,22,11,50.00
+"VCT 2026: China Stage 2","Group Stage",Ascent,Chamber,3,3,100.00
+"VCT 2026: China Stage 2","Group Stage",Ascent,Neon,10,7,70.00
+"VCT 2026: China Stage 2","Group Stage",Ascent,Phoenix,9,5,55.56
+"VCT 2026: China Stage 2","Group Stage",Ascent,Killjoy,1,0,0.00
+"VCT 2026: China Stage 2",Play-Ins,Ascent,Cypher,15,8,53.33
+"VCT 2026: China Stage 2",Play-Ins,Ascent,Neon,8,4,50.00
+"VCT 2026: China Stage 2",Play-Ins,Ascent,Omen,16,8,50.00
+"VCT 2026: China Stage 2",Play-Ins,Ascent,Phoenix,7,3,42.86
+"VCT 2026: China Stage 2",Play-Ins,Ascent,Sova,16,8,50.00
+"VCT 2026: China Stage 2",Play-Ins,Ascent,Jett,11,5,45.45
+"VCT 2026: China Stage 2",Play-Ins,Ascent,Kayo,6,4,66.67
+"VCT 2026: China Stage 2",Play-Ins,Ascent,Chamber,1,0,0.00
+"VCT 2026: China Stage 2",Playoffs,Ascent,Cypher,5,3,60.00
+"VCT 2026: China Stage 2",Playoffs,Ascent,Jett,4,2,50.00
+"VCT 2026: China Stage 2",Playoffs,Ascent,Omen,6,3,50.00
+"VCT 2026: China Stage 2",Playoffs,Ascent,Phoenix,4,2,50.00
+"VCT 2026: China Stage 2",Playoffs,Ascent,Sova,6,3,50.00
+"VCT 2026: China Stage 2",Playoffs,Ascent,Kayo,1,0,0.00
+"VCT 2026: China Stage 2",Playoffs,Ascent,Deadlock,1,1,100.00
+"VCT 2026: China Stage 2",Playoffs,Ascent,Yoru,1,1,100.00
+"VCT 2026: China Stage 2",Playoffs,Ascent,Chamber,1,0,0.00
+"VCT 2026: China Stage 2",Playoffs,Ascent,Neon,1,0,0.00
+"Valorant Masters London 2026","Swiss Stage",Ascent,Astra,1,0,0.00
+"Valorant Masters London 2026","Swiss Stage",Ascent,Jett,1,0,0.00
+"Valorant Masters London 2026","Swiss Stage",Ascent,Phoenix,2,1,50.00
+"Valorant Masters London 2026","Swiss Stage",Ascent,Sova,2,1,50.00
+"Valorant Masters London 2026","Swiss Stage",Ascent,Vyse,1,0,0.00
+"Valorant Masters London 2026","Swiss Stage",Ascent,Chamber,1,1,100.00
+"Valorant Masters London 2026","Swiss Stage",Ascent,Neon,1,1,100.00
+"Valorant Masters London 2026","Swiss Stage",Ascent,Omen,1,1,100.00
+"Valorant Masters London 2026",Playoffs,Ascent,Omen,12,6,50.00
+"Valorant Masters London 2026",Playoffs,Ascent,Sage,4,2,50.00
+"Valorant Masters London 2026",Playoffs,Ascent,Sova,12,6,50.00
+"Valorant Masters London 2026",Playoffs,Ascent,Vyse,5,2,40.00
+"Valorant Masters London 2026",Playoffs,Ascent,Yoru,2,1,50.00
+"Valorant Masters London 2026",Playoffs,Ascent,Chamber,3,2,66.67
+"Valorant Masters London 2026",Playoffs,Ascent,Neon,5,2,40.00
+"Valorant Masters London 2026",Playoffs,Ascent,Phoenix,7,4,57.14
+"Valorant Masters London 2026",Playoffs,Ascent,Cypher,4,2,50.00
+"Valorant Masters London 2026",Playoffs,Ascent,Jett,5,3,60.00
+"Valorant Masters London 2026",Playoffs,Ascent,Waylay,1,0,0.00
+"VCT 2026: Americas Stage 1",Playoffs,Ascent,Jett,2,0,0.00
+"VCT 2026: Americas Stage 1",Playoffs,Ascent,Omen,5,3,60.00
+"VCT 2026: Americas Stage 1",Playoffs,Ascent,Sage,2,0,0.00
+"VCT 2026: Americas Stage 1",Playoffs,Ascent,Sova,8,4,50.00
+"VCT 2026: Americas Stage 1",Playoffs,Ascent,Vyse,5,1,20.00
+"VCT 2026: Americas Stage 1",Playoffs,Ascent,Chamber,3,3,100.00
+"VCT 2026: Americas Stage 1",Playoffs,Ascent,Neon,3,3,100.00
+"VCT 2026: Americas Stage 1",Playoffs,Ascent,Phoenix,6,4,66.67
+"VCT 2026: Americas Stage 1",Playoffs,Ascent,Astra,3,1,33.33
+"VCT 2026: Americas Stage 1",Playoffs,Ascent,Yoru,3,1,33.33
+"VCT 2026: EMEA Stage 1",Playoffs,Ascent,Cypher,15,9,60.00
+"VCT 2026: EMEA Stage 1",Playoffs,Ascent,Neon,11,7,63.64
+"VCT 2026: EMEA Stage 1",Playoffs,Ascent,Omen,16,8,50.00
+"VCT 2026: EMEA Stage 1",Playoffs,Ascent,Phoenix,11,5,45.45
+"VCT 2026: EMEA Stage 1",Playoffs,Ascent,Sova,18,9,50.00
+"VCT 2026: EMEA Stage 1",Playoffs,Ascent,Vyse,3,0,0.00
+"VCT 2026: EMEA Stage 1",Playoffs,Ascent,Kayo,2,0,0.00
+"VCT 2026: EMEA Stage 1",Playoffs,Ascent,Waylay,1,0,0.00
+"VCT 2026: EMEA Stage 1",Playoffs,Ascent,Jett,10,6,60.00
+"VCT 2026: EMEA Stage 1",Playoffs,Ascent,Deadlock,1,0,0.00
+"VCT 2026: EMEA Stage 1",Playoffs,Ascent,Astra,2,1,50.00
+"VCT 2026: Pacific Stage 1",Playoffs,Ascent,Chamber,1,0,0.00
+"VCT 2026: Pacific Stage 1",Playoffs,Ascent,Jett,4,2,50.00
+"VCT 2026: Pacific Stage 1",Playoffs,Ascent,Omen,8,4,50.00
+"VCT 2026: Pacific Stage 1",Playoffs,Ascent,Sova,8,4,50.00
+"VCT 2026: Pacific Stage 1",Playoffs,Ascent,Vyse,5,2,40.00
+"VCT 2026: Pacific Stage 1",Playoffs,Ascent,Cypher,1,1,100.00
+"VCT 2026: Pacific Stage 1",Playoffs,Ascent,Neon,1,1,100.00
+"VCT 2026: Pacific Stage 1",Playoffs,Ascent,Sage,4,2,50.00
+"VCT 2026: Pacific Stage 1",Playoffs,Ascent,Yoru,3,2,66.67
+"VCT 2026: Pacific Stage 1",Playoffs,Ascent,Waylay,1,0,0.00
+"VCT 2026: Pacific Stage 1",Playoffs,Ascent,Kayo,2,1,50.00
+"VCT 2026: Pacific Stage 1",Playoffs,Ascent,Killjoy,1,1,100.00
+"VCT 2026: Pacific Stage 1",Playoffs,Ascent,Phoenix,1,0,0.00
+"VCT 2026: China Stage 1",Playoffs,Ascent,Jett,2,1,50.00
+"VCT 2026: China Stage 1",Playoffs,Ascent,Omen,2,1,50.00
+"VCT 2026: China Stage 1",Playoffs,Ascent,Phoenix,1,0,0.00
+"VCT 2026: China Stage 1",Playoffs,Ascent,Sova,2,1,50.00
+"VCT 2026: China Stage 1",Playoffs,Ascent,Vyse,1,0,0.00
+"VCT 2026: China Stage 1",Playoffs,Ascent,Cypher,1,1,100.00
+"VCT 2026: China Stage 1",Playoffs,Ascent,Neon,1,1,100.00
+"VCT 2026: Americas Stage 1","Group Stage",Bind,Brimstone,11,5,45.45
+"VCT 2026: Americas Stage 1","Group Stage",Bind,Fade,3,1,33.33
+"VCT 2026: Americas Stage 1","Group Stage",Bind,Raze,4,1,25.00
+"VCT 2026: Americas Stage 1","Group Stage",Bind,Viper,14,7,50.00
+"VCT 2026: Americas Stage 1","Group Stage",Bind,Vyse,3,1,33.33
+"VCT 2026: Americas Stage 1","Group Stage",Bind,Neon,10,5,50.00
+"VCT 2026: Americas Stage 1","Group Stage",Bind,Phoenix,4,3,75.00
+"VCT 2026: Americas Stage 1","Group Stage",Bind,Skye,11,6,54.55
+"VCT 2026: Americas Stage 1","Group Stage",Bind,Chamber,3,1,33.33
+"VCT 2026: Americas Stage 1","Group Stage",Bind,Waylay,2,1,50.00
+"VCT 2026: Americas Stage 1","Group Stage",Bind,Harbor,2,1,50.00
+"VCT 2026: Americas Stage 1","Group Stage",Bind,Clove,1,1,100.00
+"VCT 2026: Americas Stage 1","Group Stage",Bind,Reyna,1,1,100.00
+"VCT 2026: Americas Stage 1","Group Stage",Bind,Yoru,1,1,100.00
+"VCT 2026: EMEA Stage 1","Group Stage",Bind,Brimstone,16,9,56.25
+"VCT 2026: EMEA Stage 1","Group Stage",Bind,Neon,17,9,52.94
+"VCT 2026: EMEA Stage 1","Group Stage",Bind,Skye,17,9,52.94
+"VCT 2026: EMEA Stage 1","Group Stage",Bind,Viper,18,9,50.00
+"VCT 2026: EMEA Stage 1","Group Stage",Bind,Waylay,5,3,60.00
+"VCT 2026: EMEA Stage 1","Group Stage",Bind,Astra,2,0,0.00
+"VCT 2026: EMEA Stage 1","Group Stage",Bind,Chamber,4,1,25.00
+"VCT 2026: EMEA Stage 1","Group Stage",Bind,Phoenix,3,2,66.67
+"VCT 2026: EMEA Stage 1","Group Stage",Bind,Raze,3,2,66.67
+"VCT 2026: EMEA Stage 1","Group Stage",Bind,Vyse,2,1,50.00
+"VCT 2026: EMEA Stage 1","Group Stage",Bind,Fade,1,0,0.00
+"VCT 2026: EMEA Stage 1","Group Stage",Bind,Tejo,1,0,0.00
+"VCT 2026: EMEA Stage 1","Group Stage",Bind,Gekko,1,0,0.00
+"VCT 2026: Pacific Stage 1","Group Stage",Bind,Brimstone,15,8,53.33
+"VCT 2026: Pacific Stage 1","Group Stage",Bind,Fade,1,0,0.00
+"VCT 2026: Pacific Stage 1","Group Stage",Bind,Neon,15,8,53.33
+"VCT 2026: Pacific Stage 1","Group Stage",Bind,Viper,13,7,53.85
+"VCT 2026: Pacific Stage 1","Group Stage",Bind,Yoru,1,0,0.00
+"VCT 2026: Pacific Stage 1","Group Stage",Bind,Deadlock,2,1,50.00
+"VCT 2026: Pacific Stage 1","Group Stage",Bind,Gekko,2,1,50.00
+"VCT 2026: Pacific Stage 1","Group Stage",Bind,Kayo,2,1,50.00
+"VCT 2026: Pacific Stage 1","Group Stage",Bind,Skye,13,7,53.85
+"VCT 2026: Pacific Stage 1","Group Stage",Bind,Waylay,7,3,42.86
+"VCT 2026: Pacific Stage 1","Group Stage",Bind,Astra,1,0,0.00
+"VCT 2026: Pacific Stage 1","Group Stage",Bind,Chamber,3,1,33.33
+"VCT 2026: Pacific Stage 1","Group Stage",Bind,Jett,1,0,0.00
+"VCT 2026: Pacific Stage 1","Group Stage",Bind,Phoenix,1,1,100.00
+"VCT 2026: Pacific Stage 1","Group Stage",Bind,Raze,3,2,66.67
+"VCT 2026: China Stage 1","Group Stage",Bind,Brimstone,27,14,51.85
+"VCT 2026: China Stage 1","Group Stage",Bind,Neon,24,13,54.17
+"VCT 2026: China Stage 1","Group Stage",Bind,Skye,26,13,50.00
+"VCT 2026: China Stage 1","Group Stage",Bind,Viper,24,12,50.00
+"VCT 2026: China Stage 1","Group Stage",Bind,Waylay,25,14,56.00
+"VCT 2026: China Stage 1","Group Stage",Bind,Gekko,2,1,50.00
+"VCT 2026: China Stage 1","Group Stage",Bind,Miks,1,0,0.00
+"VCT 2026: China Stage 1","Group Stage",Bind,Tejo,1,0,0.00
+"VCT 2026: China Stage 1","Group Stage",Bind,Astra,1,0,0.00
+"VCT 2026: China Stage 1","Group Stage",Bind,Chamber,1,0,0.00
+"VCT 2026: China Stage 1","Group Stage",Bind,Raze,2,0,0.00
+"VCT 2026: China Stage 1","Group Stage",Bind,Omen,2,1,50.00
+"VCT 2026: China Stage 1","Group Stage",Bind,Cypher,1,1,100.00
+"VCT 2026: China Stage 1","Group Stage",Bind,Fade,1,0,0.00
+"VCT 2026: China Stage 1","Group Stage",Bind,Kayo,2,1,50.00
+"Valorant Masters Santiago 2026","Swiss Stage",Bind,Astra,1,1,100.00
+"Valorant Masters Santiago 2026","Swiss Stage",Bind,Fade,2,2,100.00
+"Valorant Masters Santiago 2026","Swiss Stage",Bind,Viper,4,2,50.00
+"Valorant Masters Santiago 2026","Swiss Stage",Bind,Waylay,3,2,66.67
+"Valorant Masters Santiago 2026","Swiss Stage",Bind,Yoru,2,2,100.00
+"Valorant Masters Santiago 2026","Swiss Stage",Bind,Brimstone,3,1,33.33
+"Valorant Masters Santiago 2026","Swiss Stage",Bind,Neon,2,0,0.00
+"Valorant Masters Santiago 2026","Swiss Stage",Bind,Skye,2,0,0.00
+"Valorant Masters Santiago 2026","Swiss Stage",Bind,Chamber,1,0,0.00
+"Valorant Masters Santiago 2026",Playoffs,Bind,Astra,1,0,0.00
+"Valorant Masters Santiago 2026",Playoffs,Bind,Fade,5,3,60.00
+"Valorant Masters Santiago 2026",Playoffs,Bind,Viper,5,3,60.00
+"Valorant Masters Santiago 2026",Playoffs,Bind,Waylay,1,0,0.00
+"Valorant Masters Santiago 2026",Playoffs,Bind,Yoru,5,3,60.00
+"Valorant Masters Santiago 2026",Playoffs,Bind,Brimstone,5,3,60.00
+"Valorant Masters Santiago 2026",Playoffs,Bind,Raze,4,2,50.00
+"Valorant Masters Santiago 2026",Playoffs,Bind,Gekko,1,0,0.00
+"Valorant Masters Santiago 2026",Playoffs,Bind,Harbor,1,0,0.00
+"Valorant Masters Santiago 2026",Playoffs,Bind,Skye,1,0,0.00
+"Valorant Masters Santiago 2026",Playoffs,Bind,Neon,1,1,100.00
+"VCT 2026: Americas Kickoff","Main Event",Bind,Brimstone,23,12,52.17
+"VCT 2026: Americas Kickoff","Main Event",Bind,Skye,13,8,61.54
+"VCT 2026: Americas Kickoff","Main Event",Bind,Viper,24,12,50.00
+"VCT 2026: Americas Kickoff","Main Event",Bind,Waylay,19,9,47.37
+"VCT 2026: Americas Kickoff","Main Event",Bind,Yoru,12,5,41.67
+"VCT 2026: Americas Kickoff","Main Event",Bind,Fade,11,4,36.36
+"VCT 2026: Americas Kickoff","Main Event",Bind,Chamber,11,7,63.64
+"VCT 2026: Americas Kickoff","Main Event",Bind,Tejo,2,0,0.00
+"VCT 2026: Americas Kickoff","Main Event",Bind,Astra,1,0,0.00
+"VCT 2026: Americas Kickoff","Main Event",Bind,Raze,4,3,75.00
+"VCT 2026: EMEA Kickoff","Main Event",Bind,Brimstone,20,8,40.00
+"VCT 2026: EMEA Kickoff","Main Event",Bind,Fade,11,7,63.64
+"VCT 2026: EMEA Kickoff","Main Event",Bind,Raze,13,3,23.08
+"VCT 2026: EMEA Kickoff","Main Event",Bind,Viper,24,12,50.00
+"VCT 2026: EMEA Kickoff","Main Event",Bind,Yoru,9,6,66.67
+"VCT 2026: EMEA Kickoff","Main Event",Bind,Skye,13,5,38.46
+"VCT 2026: EMEA Kickoff","Main Event",Bind,Tejo,5,1,20.00
+"VCT 2026: EMEA Kickoff","Main Event",Bind,Sage,3,0,0.00
+"VCT 2026: EMEA Kickoff","Main Event",Bind,Astra,4,4,100.00
+"VCT 2026: EMEA Kickoff","Main Event",Bind,Waylay,10,8,80.00
+"VCT 2026: EMEA Kickoff","Main Event",Bind,Veto,1,1,100.00
+"VCT 2026: EMEA Kickoff","Main Event",Bind,Chamber,1,0,0.00
+"VCT 2026: EMEA Kickoff","Main Event",Bind,Gekko,3,2,66.67
+"VCT 2026: EMEA Kickoff","Main Event",Bind,Neon,3,3,100.00
+"VCT 2026: Pacific Kickoff","Main Event",Bind,Brimstone,20,11,55.00
+"VCT 2026: Pacific Kickoff","Main Event",Bind,Fade,15,9,60.00
+"VCT 2026: Pacific Kickoff","Main Event",Bind,Raze,14,6,42.86
+"VCT 2026: Pacific Kickoff","Main Event",Bind,Viper,19,11,57.89
+"VCT 2026: Pacific Kickoff","Main Event",Bind,Yoru,15,9,60.00
+"VCT 2026: Pacific Kickoff","Main Event",Bind,Astra,3,0,0.00
+"VCT 2026: Pacific Kickoff","Main Event",Bind,Veto,2,0,0.00
+"VCT 2026: Pacific Kickoff","Main Event",Bind,Waylay,9,4,44.44
+"VCT 2026: Pacific Kickoff","Main Event",Bind,Skye,6,2,33.33
+"VCT 2026: Pacific Kickoff","Main Event",Bind,Neon,2,2,100.00
+"VCT 2026: Pacific Kickoff","Main Event",Bind,Chamber,2,1,50.00
+"VCT 2026: Pacific Kickoff","Main Event",Bind,Kayo,2,0,0.00
+"VCT 2026: Pacific Kickoff","Main Event",Bind,Tejo,1,0,0.00
+"VCT 2026: China Kickoff","Main Event",Bind,Brimstone,20,10,50.00
+"VCT 2026: China Kickoff","Main Event",Bind,Fade,16,8,50.00
+"VCT 2026: China Kickoff","Main Event",Bind,Raze,14,6,42.86
+"VCT 2026: China Kickoff","Main Event",Bind,Viper,21,11,52.38
+"VCT 2026: China Kickoff","Main Event",Bind,Yoru,11,6,54.55
+"VCT 2026: China Kickoff","Main Event",Bind,Chamber,4,3,75.00
+"VCT 2026: China Kickoff","Main Event",Bind,Skye,6,3,50.00
+"VCT 2026: China Kickoff","Main Event",Bind,Waylay,8,5,62.50
+"VCT 2026: China Kickoff","Main Event",Bind,Harbor,2,1,50.00
+"VCT 2026: China Kickoff","Main Event",Bind,Phoenix,2,1,50.00
+"VCT 2026: China Kickoff","Main Event",Bind,Tejo,2,0,0.00
+"VCT 2026: China Kickoff","Main Event",Bind,Kayo,2,1,50.00
+"VCT 2026: China Kickoff","Main Event",Bind,Cypher,1,0,0.00
+"VCT 2026: China Kickoff","Main Event",Bind,Reyna,1,0,0.00
+"VCT 2026: Americas Stage 2","Group Stage",Breeze,Astra,9,3,33.33
+"VCT 2026: Americas Stage 2","Group Stage",Breeze,Harbor,24,12,50.00
+"VCT 2026: Americas Stage 2","Group Stage",Breeze,Jett,15,7,46.67
+"VCT 2026: Americas Stage 2","Group Stage",Breeze,Phoenix,15,7,46.67
+"VCT 2026: Americas Stage 2","Group Stage",Breeze,Sova,34,17,50.00
+"VCT 2026: Americas Stage 2","Group Stage",Breeze,Omen,3,2,66.67
+"VCT 2026: Americas Stage 2","Group Stage",Breeze,Viper,24,13,54.17
+"VCT 2026: Americas Stage 2","Group Stage",Breeze,Neon,18,9,50.00
+"VCT 2026: Americas Stage 2","Group Stage",Breeze,Cypher,11,6,54.55
+"VCT 2026: Americas Stage 2","Group Stage",Breeze,Kayo,10,5,50.00
+"VCT 2026: Americas Stage 2","Group Stage",Breeze,Chamber,4,3,75.00
+"VCT 2026: Americas Stage 2","Group Stage",Breeze,Waylay,2,1,50.00
+"VCT 2026: Americas Stage 2","Group Stage",Breeze,Yoru,1,0,0.00
+"VCT 2026: Americas Stage 2",Play-Ins,Breeze,Chamber,5,2,40.00
+"VCT 2026: Americas Stage 2",Play-Ins,Breeze,Kayo,2,0,0.00
+"VCT 2026: Americas Stage 2",Play-Ins,Breeze,Neon,17,9,52.94
+"VCT 2026: Americas Stage 2",Play-Ins,Breeze,Sova,18,9,50.00
+"VCT 2026: Americas Stage 2",Play-Ins,Breeze,Viper,9,4,44.44
+"VCT 2026: Americas Stage 2",Play-Ins,Breeze,Cypher,10,7,70.00
+"VCT 2026: Americas Stage 2",Play-Ins,Breeze,Harbor,14,9,64.29
+"VCT 2026: Americas Stage 2",Play-Ins,Breeze,Jett,4,2,50.00
+"VCT 2026: Americas Stage 2",Play-Ins,Breeze,Omen,3,0,0.00
+"VCT 2026: Americas Stage 2",Play-Ins,Breeze,Vyse,1,0,0.00
+"VCT 2026: Americas Stage 2",Play-Ins,Breeze,Phoenix,6,3,50.00
+"VCT 2026: Americas Stage 2",Play-Ins,Breeze,Astra,1,0,0.00
+"VCT 2026: Pacific Stage 2","Group Stage",Breeze,Jett,4,1,25.00
+"VCT 2026: Pacific Stage 2","Group Stage",Breeze,Omen,5,2,40.00
+"VCT 2026: Pacific Stage 2","Group Stage",Breeze,Sova,20,10,50.00
+"VCT 2026: Pacific Stage 2","Group Stage",Breeze,Viper,17,8,47.06
+"VCT 2026: Pacific Stage 2","Group Stage",Breeze,Yoru,3,2,66.67
+"VCT 2026: Pacific Stage 2","Group Stage",Breeze,Harbor,14,8,57.14
+"VCT 2026: Pacific Stage 2","Group Stage",Breeze,Kayo,5,2,40.00
+"VCT 2026: Pacific Stage 2","Group Stage",Breeze,Cypher,4,2,50.00
+"VCT 2026: Pacific Stage 2","Group Stage",Breeze,Neon,16,9,56.25
+"VCT 2026: Pacific Stage 2","Group Stage",Breeze,Phoenix,9,4,44.44
+"VCT 2026: Pacific Stage 2","Group Stage",Breeze,Veto,3,2,66.67
+"VCT 2026: Pacific Stage 2",Play-Ins,Breeze,Cypher,6,2,33.33
+"VCT 2026: Pacific Stage 2",Play-Ins,Breeze,Harbor,11,6,54.55
+"VCT 2026: Pacific Stage 2",Play-Ins,Breeze,Neon,12,6,50.00
+"VCT 2026: Pacific Stage 2",Play-Ins,Breeze,Sova,12,6,50.00
+"VCT 2026: Pacific Stage 2",Play-Ins,Breeze,Yoru,4,2,50.00
+"VCT 2026: Pacific Stage 2",Play-Ins,Breeze,Phoenix,6,3,50.00
+"VCT 2026: Pacific Stage 2",Play-Ins,Breeze,Viper,7,4,57.14
+"VCT 2026: Pacific Stage 2",Play-Ins,Breeze,Astra,1,0,0.00
+"VCT 2026: Pacific Stage 2",Play-Ins,Breeze,Kayo,1,1,100.00
+"VCT 2026: EMEA Stage 2","Group Stage",Breeze,Harbor,5,3,60.00
+"VCT 2026: EMEA Stage 2","Group Stage",Breeze,Jett,2,1,50.00
+"VCT 2026: EMEA Stage 2","Group Stage",Breeze,Kayo,2,1,50.00
+"VCT 2026: EMEA Stage 2","Group Stage",Breeze,Sova,6,3,50.00
+"VCT 2026: EMEA Stage 2","Group Stage",Breeze,Viper,4,1,25.00
+"VCT 2026: EMEA Stage 2","Group Stage",Breeze,Cypher,3,2,66.67
+"VCT 2026: EMEA Stage 2","Group Stage",Breeze,Neon,4,2,50.00
+"VCT 2026: EMEA Stage 2","Group Stage",Breeze,Phoenix,4,2,50.00
+"VCT 2026: EMEA Stage 2",Play-Ins,Breeze,Cypher,2,0,0.00
+"VCT 2026: EMEA Stage 2",Play-Ins,Breeze,Harbor,2,0,0.00
+"VCT 2026: EMEA Stage 2",Play-Ins,Breeze,Neon,4,2,50.00
+"VCT 2026: EMEA Stage 2",Play-Ins,Breeze,Phoenix,2,0,0.00
+"VCT 2026: EMEA Stage 2",Play-Ins,Breeze,Sova,4,2,50.00
+"VCT 2026: EMEA Stage 2",Play-Ins,Breeze,Jett,2,2,100.00
+"VCT 2026: EMEA Stage 2",Play-Ins,Breeze,Omen,2,2,100.00
+"VCT 2026: EMEA Stage 2",Play-Ins,Breeze,Viper,2,2,100.00
+"VCT 2026: China Stage 2","Group Stage",Breeze,Harbor,15,10,66.67
+"VCT 2026: China Stage 2","Group Stage",Breeze,Jett,20,10,50.00
+"VCT 2026: China Stage 2","Group Stage",Breeze,Sova,26,13,50.00
+"VCT 2026: China Stage 2","Group Stage",Breeze,Viper,26,13,50.00
+"VCT 2026: China Stage 2","Group Stage",Breeze,Waylay,2,1,50.00
+"VCT 2026: China Stage 2","Group Stage",Breeze,Neon,11,5,45.45
+"VCT 2026: China Stage 2","Group Stage",Breeze,Omen,5,2,40.00
+"VCT 2026: China Stage 2","Group Stage",Breeze,Phoenix,7,4,57.14
+"VCT 2026: China Stage 2","Group Stage",Breeze,Astra,6,1,16.67
+"VCT 2026: China Stage 2","Group Stage",Breeze,Kayo,10,5,50.00
+"VCT 2026: China Stage 2","Group Stage",Breeze,Iso,1,1,100.00
+"VCT 2026: China Stage 2","Group Stage",Breeze,Yoru,1,0,0.00
+"VCT 2026: China Stage 2",Play-Ins,Breeze,Harbor,3,2,66.67
+"VCT 2026: China Stage 2",Play-Ins,Breeze,Iso,1,0,0.00
+"VCT 2026: China Stage 2",Play-Ins,Breeze,Neon,3,2,66.67
+"VCT 2026: China Stage 2",Play-Ins,Breeze,Sova,4,2,50.00
+"VCT 2026: China Stage 2",Play-Ins,Breeze,Viper,4,2,50.00
+"VCT 2026: China Stage 2",Play-Ins,Breeze,Jett,3,2,66.67
+"VCT 2026: China Stage 2",Play-Ins,Breeze,Omen,1,0,0.00
+"VCT 2026: China Stage 2",Play-Ins,Breeze,Phoenix,1,0,0.00
+"VCT 2026: China Stage 2",Playoffs,Breeze,Harbor,5,3,60.00
+"VCT 2026: China Stage 2",Playoffs,Breeze,Jett,5,2,40.00
+"VCT 2026: China Stage 2",Playoffs,Breeze,Kayo,2,1,50.00
+"VCT 2026: China Stage 2",Playoffs,Breeze,Sova,6,3,50.00
+"VCT 2026: China Stage 2",Playoffs,Breeze,Viper,6,3,50.00
+"VCT 2026: China Stage 2",Playoffs,Breeze,Neon,3,2,66.67
+"VCT 2026: China Stage 2",Playoffs,Breeze,Omen,1,0,0.00
+"VCT 2026: China Stage 2",Playoffs,Breeze,Phoenix,2,1,50.00
+"Valorant Masters London 2026","Swiss Stage",Breeze,Harbor,1,1,100.00
+"Valorant Masters London 2026","Swiss Stage",Breeze,Jett,4,2,50.00
+"Valorant Masters London 2026","Swiss Stage",Breeze,Kayo,1,1,100.00
+"Valorant Masters London 2026","Swiss Stage",Breeze,Sova,6,3,50.00
+"Valorant Masters London 2026","Swiss Stage",Breeze,Viper,6,3,50.00
+"Valorant Masters London 2026","Swiss Stage",Breeze,Astra,1,0,0.00
+"Valorant Masters London 2026","Swiss Stage",Breeze,Chamber,3,1,33.33
+"Valorant Masters London 2026","Swiss Stage",Breeze,Neon,2,1,50.00
+"Valorant Masters London 2026","Swiss Stage",Breeze,Sage,3,1,33.33
+"Valorant Masters London 2026","Swiss Stage",Breeze,Omen,2,1,50.00
+"Valorant Masters London 2026","Swiss Stage",Breeze,Phoenix,1,1,100.00
+"Valorant Masters London 2026",Playoffs,Breeze,Chamber,1,0,0.00
+"Valorant Masters London 2026",Playoffs,Breeze,Neon,5,2,40.00
+"Valorant Masters London 2026",Playoffs,Breeze,Sage,1,0,0.00
+"Valorant Masters London 2026",Playoffs,Breeze,Sova,10,5,50.00
+"Valorant Masters London 2026",Playoffs,Breeze,Viper,9,5,55.56
+"Valorant Masters London 2026",Playoffs,Breeze,Harbor,5,2,40.00
+"Valorant Masters London 2026",Playoffs,Breeze,Jett,9,5,55.56
+"Valorant Masters London 2026",Playoffs,Breeze,Kayo,4,2,50.00
+"Valorant Masters London 2026",Playoffs,Breeze,Omen,5,3,60.00
+"Valorant Masters London 2026",Playoffs,Breeze,Phoenix,1,1,100.00
+"VCT 2026: Americas Stage 1","Group Stage",Breeze,Harbor,22,11,50.00
+"VCT 2026: Americas Stage 1","Group Stage",Breeze,Iso,7,3,42.86
+"VCT 2026: Americas Stage 1","Group Stage",Breeze,Neon,19,9,47.37
+"VCT 2026: Americas Stage 1","Group Stage",Breeze,Sova,22,11,50.00
+"VCT 2026: Americas Stage 1","Group Stage",Breeze,Viper,13,6,46.15
+"VCT 2026: Americas Stage 1","Group Stage",Breeze,Chamber,2,1,50.00
+"VCT 2026: Americas Stage 1","Group Stage",Breeze,Omen,4,1,25.00
+"VCT 2026: Americas Stage 1","Group Stage",Breeze,Jett,10,4,40.00
+"VCT 2026: Americas Stage 1","Group Stage",Breeze,Kayo,8,5,62.50
+"VCT 2026: Americas Stage 1","Group Stage",Breeze,Astra,8,5,62.50
+"VCT 2026: Americas Stage 1","Group Stage",Breeze,Vyse,1,1,100.00
+"VCT 2026: Americas Stage 1","Group Stage",Breeze,Skye,2,1,50.00
+"VCT 2026: Americas Stage 1","Group Stage",Breeze,Cypher,1,1,100.00
+"VCT 2026: Americas Stage 1","Group Stage",Breeze,Phoenix,1,1,100.00
+"VCT 2026: Americas Stage 1",Playoffs,Breeze,Harbor,14,7,50.00
+"VCT 2026: Americas Stage 1",Playoffs,Breeze,Jett,7,4,57.14
+"VCT 2026: Americas Stage 1",Playoffs,Breeze,Kayo,7,4,57.14
+"VCT 2026: Americas Stage 1",Playoffs,Breeze,Sova,13,7,53.85
+"VCT 2026: Americas Stage 1",Playoffs,Breeze,Viper,6,4,66.67
+"VCT 2026: Americas Stage 1",Playoffs,Breeze,Neon,9,3,33.33
+"VCT 2026: Americas Stage 1",Playoffs,Breeze,Omen,1,0,0.00
+"VCT 2026: Americas Stage 1",Playoffs,Breeze,Astra,4,1,25.00
+"VCT 2026: Americas Stage 1",Playoffs,Breeze,Vyse,2,1,50.00
+"VCT 2026: Americas Stage 1",Playoffs,Breeze,Cypher,3,2,66.67
+"VCT 2026: Americas Stage 1",Playoffs,Breeze,Phoenix,3,2,66.67
+"VCT 2026: Americas Stage 1",Playoffs,Breeze,Skye,1,0,0.00
+"VCT 2026: EMEA Stage 1","Group Stage",Breeze,Harbor,5,3,60.00
+"VCT 2026: EMEA Stage 1","Group Stage",Breeze,Iso,1,1,100.00
+"VCT 2026: EMEA Stage 1","Group Stage",Breeze,Neon,10,7,70.00
+"VCT 2026: EMEA Stage 1","Group Stage",Breeze,Sova,15,7,46.67
+"VCT 2026: EMEA Stage 1","Group Stage",Breeze,Viper,14,8,57.14
+"VCT 2026: EMEA Stage 1","Group Stage",Breeze,Astra,4,2,50.00
+"VCT 2026: EMEA Stage 1","Group Stage",Breeze,Cypher,2,1,50.00
+"VCT 2026: EMEA Stage 1","Group Stage",Breeze,Jett,8,3,37.50
+"VCT 2026: EMEA Stage 1","Group Stage",Breeze,Kayo,8,3,37.50
+"VCT 2026: EMEA Stage 1","Group Stage",Breeze,Omen,7,2,28.57
+"VCT 2026: EMEA Stage 1","Group Stage",Breeze,Skye,4,1,25.00
+"VCT 2026: EMEA Stage 1","Group Stage",Breeze,Phoenix,1,1,100.00
+"VCT 2026: EMEA Stage 1","Group Stage",Breeze,Tejo,1,1,100.00
+"VCT 2026: EMEA Stage 1",Playoffs,Breeze,Harbor,3,2,66.67
+"VCT 2026: EMEA Stage 1",Playoffs,Breeze,Kayo,3,2,66.67
+"VCT 2026: EMEA Stage 1",Playoffs,Breeze,Neon,6,2,33.33
+"VCT 2026: EMEA Stage 1",Playoffs,Breeze,Sova,8,4,50.00
+"VCT 2026: EMEA Stage 1",Playoffs,Breeze,Viper,8,4,50.00
+"VCT 2026: EMEA Stage 1",Playoffs,Breeze,Jett,4,2,50.00
+"VCT 2026: EMEA Stage 1",Playoffs,Breeze,Chamber,3,2,66.67
+"VCT 2026: EMEA Stage 1",Playoffs,Breeze,Sage,3,2,66.67
+"VCT 2026: EMEA Stage 1",Playoffs,Breeze,Omen,2,0,0.00
+"VCT 2026: Pacific Stage 1","Group Stage",Breeze,Astra,3,1,33.33
+"VCT 2026: Pacific Stage 1","Group Stage",Breeze,Jett,6,2,33.33
+"VCT 2026: Pacific Stage 1","Group Stage",Breeze,Kayo,6,3,50.00
+"VCT 2026: Pacific Stage 1","Group Stage",Breeze,Sova,16,8,50.00
+"VCT 2026: Pacific Stage 1","Group Stage",Breeze,Viper,16,8,50.00
+"VCT 2026: Pacific Stage 1","Group Stage",Breeze,Neon,14,8,57.14
+"VCT 2026: Pacific Stage 1","Group Stage",Breeze,Omen,4,2,50.00
+"VCT 2026: Pacific Stage 1","Group Stage",Breeze,Harbor,8,4,50.00
+"VCT 2026: Pacific Stage 1","Group Stage",Breeze,Phoenix,4,2,50.00
+"VCT 2026: Pacific Stage 1","Group Stage",Breeze,Chamber,2,1,50.00
+"VCT 2026: Pacific Stage 1","Group Stage",Breeze,Sage,1,1,100.00
+"VCT 2026: Pacific Stage 1",Playoffs,Breeze,Harbor,6,3,50.00
+"VCT 2026: Pacific Stage 1",Playoffs,Breeze,Kayo,6,3,50.00
+"VCT 2026: Pacific Stage 1",Playoffs,Breeze,Neon,13,6,46.15
+"VCT 2026: Pacific Stage 1",Playoffs,Breeze,Sova,14,7,50.00
+"VCT 2026: Pacific Stage 1",Playoffs,Breeze,Viper,14,7,50.00
+"VCT 2026: Pacific Stage 1",Playoffs,Breeze,Chamber,3,2,66.67
+"VCT 2026: Pacific Stage 1",Playoffs,Breeze,Sage,3,2,66.67
+"VCT 2026: Pacific Stage 1",Playoffs,Breeze,Jett,6,3,50.00
+"VCT 2026: Pacific Stage 1",Playoffs,Breeze,Omen,5,2,40.00
+"VCT 2026: China Stage 1","Group Stage",Breeze,Astra,14,8,57.14
+"VCT 2026: China Stage 1","Group Stage",Breeze,Neon,15,5,33.33
+"VCT 2026: China Stage 1","Group Stage",Breeze,Sova,18,9,50.00
+"VCT 2026: China Stage 1","Group Stage",Breeze,Viper,21,10,47.62
+"VCT 2026: China Stage 1","Group Stage",Breeze,Waylay,10,5,50.00
+"VCT 2026: China Stage 1","Group Stage",Breeze,Jett,12,7,58.33
+"VCT 2026: China Stage 1","Group Stage",Breeze,Omen,9,4,44.44
+"VCT 2026: China Stage 1","Group Stage",Breeze,Harbor,3,2,66.67
+"VCT 2026: China Stage 1","Group Stage",Breeze,Kayo,6,5,83.33
+"VCT 2026: China Stage 1","Group Stage",Breeze,Chamber,2,0,0.00
+"VCT 2026: China Stage 1","Group Stage",Breeze,Skye,6,3,50.00
+"VCT 2026: China Stage 1","Group Stage",Breeze,Phoenix,3,2,66.67
+"VCT 2026: China Stage 1","Group Stage",Breeze,Sage,1,0,0.00
+"VCT 2026: China Stage 1",Playoffs,Breeze,Jett,4,4,100.00
+"VCT 2026: China Stage 1",Playoffs,Breeze,Kayo,7,5,71.43
+"VCT 2026: China Stage 1",Playoffs,Breeze,Omen,4,2,50.00
+"VCT 2026: China Stage 1",Playoffs,Breeze,Sova,9,5,55.56
+"VCT 2026: China Stage 1",Playoffs,Breeze,Viper,10,5,50.00
+"VCT 2026: China Stage 1",Playoffs,Breeze,Harbor,4,3,75.00
+"VCT 2026: China Stage 1",Playoffs,Breeze,Neon,6,1,16.67
+"VCT 2026: China Stage 1",Playoffs,Breeze,Phoenix,1,0,0.00
+"VCT 2026: China Stage 1",Playoffs,Breeze,Astra,2,0,0.00
+"VCT 2026: China Stage 1",Playoffs,Breeze,Skye,1,0,0.00
+"VCT 2026: China Stage 1",Playoffs,Breeze,Waylay,2,0,0.00
+"Valorant Masters Santiago 2026","Swiss Stage",Breeze,Astra,3,1,33.33
+"Valorant Masters Santiago 2026","Swiss Stage",Breeze,Jett,3,1,33.33
+"Valorant Masters Santiago 2026","Swiss Stage",Breeze,Sova,6,3,50.00
+"Valorant Masters Santiago 2026","Swiss Stage",Breeze,Viper,6,3,50.00
+"Valorant Masters Santiago 2026","Swiss Stage",Breeze,Yoru,6,3,50.00
+"Valorant Masters Santiago 2026","Swiss Stage",Breeze,Neon,3,2,66.67
+"Valorant Masters Santiago 2026","Swiss Stage",Breeze,Omen,3,2,66.67
+"Valorant Masters Santiago 2026",Playoffs,Breeze,Neon,4,2,50.00
+"Valorant Masters Santiago 2026",Playoffs,Breeze,Omen,6,4,66.67
+"Valorant Masters Santiago 2026",Playoffs,Breeze,Sova,10,5,50.00
+"Valorant Masters Santiago 2026",Playoffs,Breeze,Viper,10,5,50.00
+"Valorant Masters Santiago 2026",Playoffs,Breeze,Yoru,10,5,50.00
+"Valorant Masters Santiago 2026",Playoffs,Breeze,Jett,6,3,50.00
+"Valorant Masters Santiago 2026",Playoffs,Breeze,Cypher,2,0,0.00
+"Valorant Masters Santiago 2026",Playoffs,Breeze,Astra,2,1,50.00
+"VCT 2026: Americas Kickoff","Main Event",Breeze,Chamber,1,0,0.00
+"VCT 2026: Americas Kickoff","Main Event",Breeze,Jett,14,8,57.14
+"VCT 2026: Americas Kickoff","Main Event",Breeze,Kayo,4,2,50.00
+"VCT 2026: Americas Kickoff","Main Event",Breeze,Sova,19,10,52.63
+"VCT 2026: Americas Kickoff","Main Event",Breeze,Viper,20,10,50.00
+"VCT 2026: Americas Kickoff","Main Event",Breeze,Astra,18,10,55.56
+"VCT 2026: Americas Kickoff","Main Event",Breeze,Yoru,16,8,50.00
+"VCT 2026: Americas Kickoff","Main Event",Breeze,Neon,6,2,33.33
+"VCT 2026: Americas Kickoff","Main Event",Breeze,Breach,1,0,0.00
+"VCT 2026: Americas Kickoff","Main Event",Breeze,Skye,1,0,0.00
+"VCT 2026: EMEA Kickoff","Main Event",Breeze,Astra,10,2,20.00
+"VCT 2026: EMEA Kickoff","Main Event",Breeze,Omen,11,6,54.55
+"VCT 2026: EMEA Kickoff","Main Event",Breeze,Sova,22,11,50.00
+"VCT 2026: EMEA Kickoff","Main Event",Breeze,Waylay,2,0,0.00
+"VCT 2026: EMEA Kickoff","Main Event",Breeze,Yoru,17,10,58.82
+"VCT 2026: EMEA Kickoff","Main Event",Breeze,Cypher,2,2,100.00
+"VCT 2026: EMEA Kickoff","Main Event",Breeze,Jett,12,6,50.00
+"VCT 2026: EMEA Kickoff","Main Event",Breeze,Viper,20,11,55.00
+"VCT 2026: EMEA Kickoff","Main Event",Breeze,Neon,8,5,62.50
+"VCT 2026: EMEA Kickoff","Main Event",Breeze,Sage,2,1,50.00
+"VCT 2026: EMEA Kickoff","Main Event",Breeze,Phoenix,1,0,0.00
+"VCT 2026: EMEA Kickoff","Main Event",Breeze,Kayo,2,0,0.00
+"VCT 2026: EMEA Kickoff","Main Event",Breeze,Chamber,1,1,100.00
+"VCT 2026: Pacific Kickoff","Main Event",Breeze,Astra,19,8,42.11
+"VCT 2026: Pacific Kickoff","Main Event",Breeze,Jett,18,9,50.00
+"VCT 2026: Pacific Kickoff","Main Event",Breeze,Sova,23,12,52.17
+"VCT 2026: Pacific Kickoff","Main Event",Breeze,Viper,20,11,55.00
+"VCT 2026: Pacific Kickoff","Main Event",Breeze,Yoru,23,11,47.83
+"VCT 2026: Pacific Kickoff","Main Event",Breeze,Fade,1,0,0.00
+"VCT 2026: Pacific Kickoff","Main Event",Breeze,Omen,6,3,50.00
+"VCT 2026: Pacific Kickoff","Main Event",Breeze,Vyse,1,0,0.00
+"VCT 2026: Pacific Kickoff","Main Event",Breeze,Brimstone,1,1,100.00
+"VCT 2026: Pacific Kickoff","Main Event",Breeze,Veto,3,1,33.33
+"VCT 2026: Pacific Kickoff","Main Event",Breeze,Chamber,1,1,100.00
+"VCT 2026: Pacific Kickoff","Main Event",Breeze,Neon,3,2,66.67
+"VCT 2026: Pacific Kickoff","Main Event",Breeze,Sage,1,1,100.00
+"VCT 2026: China Kickoff","Main Event",Breeze,Jett,8,3,37.50
+"VCT 2026: China Kickoff","Main Event",Breeze,Omen,3,1,33.33
+"VCT 2026: China Kickoff","Main Event",Breeze,Sova,14,7,50.00
+"VCT 2026: China Kickoff","Main Event",Breeze,Viper,13,6,46.15
+"VCT 2026: China Kickoff","Main Event",Breeze,Yoru,11,4,36.36
+"VCT 2026: China Kickoff","Main Event",Breeze,Astra,11,6,54.55
+"VCT 2026: China Kickoff","Main Event",Breeze,Veto,1,0,0.00
+"VCT 2026: China Kickoff","Main Event",Breeze,Cypher,1,1,100.00
+"VCT 2026: China Kickoff","Main Event",Breeze,Neon,5,4,80.00
+"VCT 2026: China Kickoff","Main Event",Breeze,Gekko,3,3,100.00
+"Valorant Masters Santiago 2026","Swiss Stage",Corrode,Astra,1,0,0.00
+"Valorant Masters Santiago 2026","Swiss Stage",Corrode,Iso,1,0,0.00
+"Valorant Masters Santiago 2026","Swiss Stage",Corrode,Skye,1,0,0.00
+"Valorant Masters Santiago 2026","Swiss Stage",Corrode,Viper,2,1,50.00
+"Valorant Masters Santiago 2026","Swiss Stage",Corrode,Waylay,2,1,50.00
+"Valorant Masters Santiago 2026","Swiss Stage",Corrode,Fade,1,1,100.00
+"Valorant Masters Santiago 2026","Swiss Stage",Corrode,Omen,1,1,100.00
+"Valorant Masters Santiago 2026","Swiss Stage",Corrode,Vyse,1,1,100.00
+"Valorant Masters Santiago 2026",Playoffs,Corrode,Fade,9,6,66.67
+"Valorant Masters Santiago 2026",Playoffs,Corrode,Neon,6,4,66.67
+"Valorant Masters Santiago 2026",Playoffs,Corrode,Omen,9,6,66.67
+"Valorant Masters Santiago 2026",Playoffs,Corrode,Viper,10,6,60.00
+"Valorant Masters Santiago 2026",Playoffs,Corrode,Yoru,4,3,75.00
+"Valorant Masters Santiago 2026",Playoffs,Corrode,Astra,3,0,0.00
+"Valorant Masters Santiago 2026",Playoffs,Corrode,Kayo,1,0,0.00
+"Valorant Masters Santiago 2026",Playoffs,Corrode,Phoenix,1,0,0.00
+"Valorant Masters Santiago 2026",Playoffs,Corrode,Sova,2,0,0.00
+"Valorant Masters Santiago 2026",Playoffs,Corrode,Iso,1,0,0.00
+"Valorant Masters Santiago 2026",Playoffs,Corrode,Skye,2,0,0.00
+"Valorant Masters Santiago 2026",Playoffs,Corrode,Waylay,6,2,33.33
+"Valorant Masters Santiago 2026",Playoffs,Corrode,Vyse,5,2,40.00
+"Valorant Masters Santiago 2026",Playoffs,Corrode,Chamber,1,1,100.00
+"VCT 2026: Americas Kickoff","Main Event",Corrode,Fade,10,4,40.00
+"VCT 2026: Americas Kickoff","Main Event",Corrode,Omen,17,8,47.06
+"VCT 2026: Americas Kickoff","Main Event",Corrode,Viper,16,8,50.00
+"VCT 2026: Americas Kickoff","Main Event",Corrode,Waylay,19,10,52.63
+"VCT 2026: Americas Kickoff","Main Event",Corrode,Yoru,6,2,33.33
+"VCT 2026: Americas Kickoff","Main Event",Corrode,Sova,8,4,50.00
+"VCT 2026: Americas Kickoff","Main Event",Corrode,Kayo,5,3,60.00
+"VCT 2026: Americas Kickoff","Main Event",Corrode,Tejo,2,0,0.00
+"VCT 2026: Americas Kickoff","Main Event",Corrode,Sage,4,2,50.00
+"VCT 2026: Americas Kickoff","Main Event",Corrode,Veto,4,2,50.00
+"VCT 2026: Americas Kickoff","Main Event",Corrode,Astra,3,2,66.67
+"VCT 2026: Americas Kickoff","Main Event",Corrode,Iso,2,2,100.00
+"VCT 2026: Americas Kickoff","Main Event",Corrode,Skye,2,2,100.00
+"VCT 2026: Americas Kickoff","Main Event",Corrode,Neon,1,0,0.00
+"VCT 2026: Americas Kickoff","Main Event",Corrode,Chamber,1,1,100.00
+"VCT 2026: EMEA Kickoff","Main Event",Corrode,Astra,14,6,42.86
+"VCT 2026: EMEA Kickoff","Main Event",Corrode,Breach,1,0,0.00
+"VCT 2026: EMEA Kickoff","Main Event",Corrode,Fade,7,2,28.57
+"VCT 2026: EMEA Kickoff","Main Event",Corrode,Neon,2,1,50.00
+"VCT 2026: EMEA Kickoff","Main Event",Corrode,Omen,7,2,28.57
+"VCT 2026: EMEA Kickoff","Main Event",Corrode,Chamber,3,3,100.00
+"VCT 2026: EMEA Kickoff","Main Event",Corrode,Phoenix,3,3,100.00
+"VCT 2026: EMEA Kickoff","Main Event",Corrode,Sova,10,6,60.00
+"VCT 2026: EMEA Kickoff","Main Event",Corrode,Yoru,7,4,57.14
+"VCT 2026: EMEA Kickoff","Main Event",Corrode,Kayo,7,3,42.86
+"VCT 2026: EMEA Kickoff","Main Event",Corrode,Waylay,13,5,38.46
+"VCT 2026: EMEA Kickoff","Main Event",Corrode,Vyse,4,2,50.00
+"VCT 2026: EMEA Kickoff","Main Event",Corrode,Brimstone,2,2,100.00
+"VCT 2026: EMEA Kickoff","Main Event",Corrode,Jett,1,1,100.00
+"VCT 2026: EMEA Kickoff","Main Event",Corrode,Tejo,2,1,50.00
+"VCT 2026: EMEA Kickoff","Main Event",Corrode,Viper,4,2,50.00
+"VCT 2026: EMEA Kickoff","Main Event",Corrode,Cypher,1,0,0.00
+"VCT 2026: EMEA Kickoff","Main Event",Corrode,Sage,1,1,100.00
+"VCT 2026: EMEA Kickoff","Main Event",Corrode,Skye,1,1,100.00
+"VCT 2026: Pacific Kickoff","Main Event",Corrode,Fade,17,8,47.06
+"VCT 2026: Pacific Kickoff","Main Event",Corrode,Neon,6,4,66.67
+"VCT 2026: Pacific Kickoff","Main Event",Corrode,Omen,18,9,50.00
+"VCT 2026: Pacific Kickoff","Main Event",Corrode,Viper,13,7,53.85
+"VCT 2026: Pacific Kickoff","Main Event",Corrode,Yoru,8,2,25.00
+"VCT 2026: Pacific Kickoff","Main Event",Corrode,Cypher,2,1,50.00
+"VCT 2026: Pacific Kickoff","Main Event",Corrode,Waylay,11,5,45.45
+"VCT 2026: Pacific Kickoff","Main Event",Corrode,Chamber,4,3,75.00
+"VCT 2026: Pacific Kickoff","Main Event",Corrode,Phoenix,4,1,25.00
+"VCT 2026: Pacific Kickoff","Main Event",Corrode,Brimstone,1,1,100.00
+"VCT 2026: Pacific Kickoff","Main Event",Corrode,Raze,1,1,100.00
+"VCT 2026: Pacific Kickoff","Main Event",Corrode,Sova,1,1,100.00
+"VCT 2026: Pacific Kickoff","Main Event",Corrode,Kayo,2,2,100.00
+"VCT 2026: Pacific Kickoff","Main Event",Corrode,Sage,1,0,0.00
+"VCT 2026: Pacific Kickoff","Main Event",Corrode,Veto,1,0,0.00
+"VCT 2026: China Kickoff","Main Event",Corrode,Fade,13,7,53.85
+"VCT 2026: China Kickoff","Main Event",Corrode,Omen,17,7,41.18
+"VCT 2026: China Kickoff","Main Event",Corrode,Viper,12,5,41.67
+"VCT 2026: China Kickoff","Main Event",Corrode,Waylay,7,3,42.86
+"VCT 2026: China Kickoff","Main Event",Corrode,Yoru,15,8,53.33
+"VCT 2026: China Kickoff","Main Event",Corrode,Kayo,5,2,40.00
+"VCT 2026: China Kickoff","Main Event",Corrode,Sova,3,1,33.33
+"VCT 2026: China Kickoff","Main Event",Corrode,Cypher,4,2,50.00
+"VCT 2026: China Kickoff","Main Event",Corrode,Gekko,4,2,50.00
+"VCT 2026: China Kickoff","Main Event",Corrode,Neon,10,4,40.00
+"VCT 2026: China Kickoff","Main Event",Corrode,Veto,1,0,0.00
+"VCT 2026: China Kickoff","Main Event",Corrode,Astra,3,3,100.00
+"VCT 2026: China Kickoff","Main Event",Corrode,Phoenix,3,3,100.00
+"VCT 2026: China Kickoff","Main Event",Corrode,Sage,3,3,100.00
+"Valorant Masters London 2026","Swiss Stage",Fracture,Brimstone,9,5,55.56
+"Valorant Masters London 2026","Swiss Stage",Fracture,Cypher,8,4,50.00
+"Valorant Masters London 2026","Swiss Stage",Fracture,Fade,8,3,37.50
+"Valorant Masters London 2026","Swiss Stage",Fracture,Neon,2,1,50.00
+"Valorant Masters London 2026","Swiss Stage",Fracture,Phoenix,5,1,20.00
+"Valorant Masters London 2026","Swiss Stage",Fracture,Jett,3,2,66.67
+"Valorant Masters London 2026","Swiss Stage",Fracture,Raze,4,3,75.00
+"Valorant Masters London 2026","Swiss Stage",Fracture,Breach,1,1,100.00
+"Valorant Masters London 2026","Swiss Stage",Fracture,Tejo,2,2,100.00
+"Valorant Masters London 2026","Swiss Stage",Fracture,Waylay,5,2,40.00
+"Valorant Masters London 2026","Swiss Stage",Fracture,Astra,1,0,0.00
+"Valorant Masters London 2026","Swiss Stage",Fracture,Chamber,1,0,0.00
+"Valorant Masters London 2026","Swiss Stage",Fracture,Skye,1,1,100.00
+"Valorant Masters London 2026",Playoffs,Fracture,Brimstone,8,4,50.00
+"Valorant Masters London 2026",Playoffs,Fracture,Cypher,4,1,25.00
+"Valorant Masters London 2026",Playoffs,Fracture,Fade,4,1,25.00
+"Valorant Masters London 2026",Playoffs,Fracture,Neon,3,1,33.33
+"Valorant Masters London 2026",Playoffs,Fracture,Phoenix,3,1,33.33
+"Valorant Masters London 2026",Playoffs,Fracture,Jett,1,0,0.00
+"Valorant Masters London 2026",Playoffs,Fracture,Raze,5,3,60.00
+"Valorant Masters London 2026",Playoffs,Fracture,Breach,4,3,75.00
+"Valorant Masters London 2026",Playoffs,Fracture,Killjoy,3,3,100.00
+"Valorant Masters London 2026",Playoffs,Fracture,Skye,3,3,100.00
+"Valorant Masters London 2026",Playoffs,Fracture,Tejo,1,0,0.00
+"Valorant Masters London 2026",Playoffs,Fracture,Waylay,1,0,0.00
+"VCT 2026: Americas Stage 1","Group Stage",Fracture,Breach,3,1,33.33
+"VCT 2026: Americas Stage 1","Group Stage",Fracture,Brimstone,6,3,50.00
+"VCT 2026: Americas Stage 1","Group Stage",Fracture,Neon,4,1,25.00
+"VCT 2026: Americas Stage 1","Group Stage",Fracture,Tejo,1,1,100.00
+"VCT 2026: Americas Stage 1","Group Stage",Fracture,Waylay,3,3,100.00
+"VCT 2026: Americas Stage 1","Group Stage",Fracture,Skye,1,0,0.00
+"VCT 2026: Americas Stage 1","Group Stage",Fracture,Veto,1,0,0.00
+"VCT 2026: Americas Stage 1","Group Stage",Fracture,Chamber,1,0,0.00
+"VCT 2026: Americas Stage 1","Group Stage",Fracture,Sova,1,0,0.00
+"VCT 2026: Americas Stage 1","Group Stage",Fracture,Cypher,3,2,66.67
+"VCT 2026: Americas Stage 1","Group Stage",Fracture,Fade,3,2,66.67
+"VCT 2026: Americas Stage 1","Group Stage",Fracture,Phoenix,2,2,100.00
+"VCT 2026: Americas Stage 1","Group Stage",Fracture,Raze,1,0,0.00
+"VCT 2026: Americas Stage 1",Playoffs,Fracture,Brimstone,8,4,50.00
+"VCT 2026: Americas Stage 1",Playoffs,Fracture,Cypher,5,3,60.00
+"VCT 2026: Americas Stage 1",Playoffs,Fracture,Jett,2,1,50.00
+"VCT 2026: Americas Stage 1",Playoffs,Fracture,Neon,7,3,42.86
+"VCT 2026: Americas Stage 1",Playoffs,Fracture,Skye,2,1,50.00
+"VCT 2026: Americas Stage 1",Playoffs,Fracture,Breach,2,0,0.00
+"VCT 2026: Americas Stage 1",Playoffs,Fracture,Tejo,2,0,0.00
+"VCT 2026: Americas Stage 1",Playoffs,Fracture,Waylay,3,1,33.33
+"VCT 2026: Americas Stage 1",Playoffs,Fracture,Fade,4,3,75.00
+"VCT 2026: Americas Stage 1",Playoffs,Fracture,Raze,2,1,50.00
+"VCT 2026: Americas Stage 1",Playoffs,Fracture,Phoenix,1,1,100.00
+"VCT 2026: Americas Stage 1",Playoffs,Fracture,Chamber,1,1,100.00
+"VCT 2026: Americas Stage 1",Playoffs,Fracture,Sage,1,1,100.00
+"VCT 2026: EMEA Stage 1","Group Stage",Fracture,Breach,3,1,33.33
+"VCT 2026: EMEA Stage 1","Group Stage",Fracture,Brimstone,8,5,62.50
+"VCT 2026: EMEA Stage 1","Group Stage",Fracture,Cypher,6,4,66.67
+"VCT 2026: EMEA Stage 1","Group Stage",Fracture,Neon,10,6,60.00
+"VCT 2026: EMEA Stage 1","Group Stage",Fracture,Raze,3,2,66.67
+"VCT 2026: EMEA Stage 1","Group Stage",Fracture,Chamber,1,1,100.00
+"VCT 2026: EMEA Stage 1","Group Stage",Fracture,Fade,8,5,62.50
+"VCT 2026: EMEA Stage 1","Group Stage",Fracture,Omen,1,1,100.00
+"VCT 2026: EMEA Stage 1","Group Stage",Fracture,Viper,1,1,100.00
+"VCT 2026: EMEA Stage 1","Group Stage",Fracture,Veto,3,1,33.33
+"VCT 2026: EMEA Stage 1","Group Stage",Fracture,Astra,3,0,0.00
+"VCT 2026: EMEA Stage 1","Group Stage",Fracture,Kayo,2,0,0.00
+"VCT 2026: EMEA Stage 1","Group Stage",Fracture,Vyse,2,0,0.00
+"VCT 2026: EMEA Stage 1","Group Stage",Fracture,Waylay,2,0,0.00
+"VCT 2026: EMEA Stage 1","Group Stage",Fracture,Skye,2,1,50.00
+"VCT 2026: EMEA Stage 1","Group Stage",Fracture,Tejo,3,1,33.33
+"VCT 2026: EMEA Stage 1","Group Stage",Fracture,Jett,1,0,0.00
+"VCT 2026: EMEA Stage 1","Group Stage",Fracture,Phoenix,1,1,100.00
+"VCT 2026: EMEA Stage 1",Playoffs,Fracture,Astra,3,1,33.33
+"VCT 2026: EMEA Stage 1",Playoffs,Fracture,Breach,2,0,0.00
+"VCT 2026: EMEA Stage 1",Playoffs,Fracture,Cypher,7,4,57.14
+"VCT 2026: EMEA Stage 1",Playoffs,Fracture,Tejo,1,0,0.00
+"VCT 2026: EMEA Stage 1",Playoffs,Fracture,Waylay,1,0,0.00
+"VCT 2026: EMEA Stage 1",Playoffs,Fracture,Brimstone,5,3,60.00
+"VCT 2026: EMEA Stage 1",Playoffs,Fracture,Fade,6,4,66.67
+"VCT 2026: EMEA Stage 1",Playoffs,Fracture,Neon,6,3,50.00
+"VCT 2026: EMEA Stage 1",Playoffs,Fracture,Raze,6,3,50.00
+"VCT 2026: EMEA Stage 1",Playoffs,Fracture,Killjoy,1,0,0.00
+"VCT 2026: EMEA Stage 1",Playoffs,Fracture,Phoenix,2,2,100.00
+"VCT 2026: Pacific Stage 1","Group Stage",Fracture,Breach,16,7,43.75
+"VCT 2026: Pacific Stage 1","Group Stage",Fracture,Brimstone,24,12,50.00
+"VCT 2026: Pacific Stage 1","Group Stage",Fracture,Cypher,15,8,53.33
+"VCT 2026: Pacific Stage 1","Group Stage",Fracture,Neon,21,11,52.38
+"VCT 2026: Pacific Stage 1","Group Stage",Fracture,Tejo,10,5,50.00
+"VCT 2026: Pacific Stage 1","Group Stage",Fracture,Killjoy,2,1,50.00
+"VCT 2026: Pacific Stage 1","Group Stage",Fracture,Raze,10,6,60.00
+"VCT 2026: Pacific Stage 1","Group Stage",Fracture,Skye,8,5,62.50
+"VCT 2026: Pacific Stage 1","Group Stage",Fracture,Waylay,8,2,25.00
+"VCT 2026: Pacific Stage 1","Group Stage",Fracture,Veto,5,3,60.00
+"VCT 2026: Pacific Stage 1","Group Stage",Fracture,Deadlock,1,0,0.00
+"VCT 2026: Pacific Stage 1",Playoffs,Fracture,Breach,2,1,50.00
+"VCT 2026: Pacific Stage 1",Playoffs,Fracture,Brimstone,4,2,50.00
+"VCT 2026: Pacific Stage 1",Playoffs,Fracture,Cypher,3,1,33.33
+"VCT 2026: Pacific Stage 1",Playoffs,Fracture,Neon,4,2,50.00
+"VCT 2026: Pacific Stage 1",Playoffs,Fracture,Raze,2,1,50.00
+"VCT 2026: Pacific Stage 1",Playoffs,Fracture,Fade,2,1,50.00
+"VCT 2026: Pacific Stage 1",Playoffs,Fracture,Phoenix,2,1,50.00
+"VCT 2026: Pacific Stage 1",Playoffs,Fracture,Killjoy,1,1,100.00
+"VCT 2026: China Stage 1","Group Stage",Fracture,Breach,5,1,20.00
+"VCT 2026: China Stage 1","Group Stage",Fracture,Brimstone,22,11,50.00
+"VCT 2026: China Stage 1","Group Stage",Fracture,Chamber,1,0,0.00
+"VCT 2026: China Stage 1","Group Stage",Fracture,Neon,22,11,50.00
+"VCT 2026: China Stage 1","Group Stage",Fracture,Tejo,12,4,33.33
+"VCT 2026: China Stage 1","Group Stage",Fracture,Cypher,20,11,55.00
+"VCT 2026: China Stage 1","Group Stage",Fracture,Skye,13,8,61.54
+"VCT 2026: China Stage 1","Group Stage",Fracture,Waylay,19,11,57.89
+"VCT 2026: China Stage 1","Group Stage",Fracture,Phoenix,1,1,100.00
+"VCT 2026: China Stage 1","Group Stage",Fracture,Astra,2,1,50.00
+"VCT 2026: China Stage 1","Group Stage",Fracture,Sage,2,1,50.00
+"VCT 2026: China Stage 1","Group Stage",Fracture,Veto,1,0,0.00
+"VCT 2026: China Stage 1",Playoffs,Fracture,Brimstone,10,5,50.00
+"VCT 2026: China Stage 1",Playoffs,Fracture,Cypher,8,4,50.00
+"VCT 2026: China Stage 1",Playoffs,Fracture,Neon,10,5,50.00
+"VCT 2026: China Stage 1",Playoffs,Fracture,Raze,4,1,25.00
+"VCT 2026: China Stage 1",Playoffs,Fracture,Skye,10,5,50.00
+"VCT 2026: China Stage 1",Playoffs,Fracture,Tejo,4,3,75.00
+"VCT 2026: China Stage 1",Playoffs,Fracture,Chamber,2,1,50.00
+"VCT 2026: China Stage 1",Playoffs,Fracture,Jett,2,1,50.00
+"Valorant Champions 2026","Group Stage",Haven,Fade,4,2,50.00
+"Valorant Champions 2026","Group Stage",Haven,Harbor,1,1,100.00
+"Valorant Champions 2026","Group Stage",Haven,Killjoy,3,3,100.00
+"Valorant Champions 2026","Group Stage",Haven,Raze,1,1,100.00
+"Valorant Champions 2026","Group Stage",Haven,Yoru,5,3,60.00
+"Valorant Champions 2026","Group Stage",Haven,Astra,2,1,50.00
+"Valorant Champions 2026","Group Stage",Haven,Chamber,4,2,50.00
+"Valorant Champions 2026","Group Stage",Haven,Phoenix,6,3,50.00
+"Valorant Champions 2026","Group Stage",Haven,Neon,7,3,42.86
+"Valorant Champions 2026","Group Stage",Haven,Omen,7,3,42.86
+"Valorant Champions 2026","Group Stage",Haven,Cypher,3,0,0.00
+"Valorant Champions 2026","Group Stage",Haven,Sova,6,3,50.00
+"Valorant Champions 2026","Group Stage",Haven,Waylay,1,0,0.00
+"Valorant Champions 2026",Playoffs,Haven,Astra,3,1,33.33
+"Valorant Champions 2026",Playoffs,Haven,Chamber,8,4,50.00
+"Valorant Champions 2026",Playoffs,Haven,Neon,10,5,50.00
+"Valorant Champions 2026",Playoffs,Haven,Sova,10,5,50.00
+"Valorant Champions 2026",Playoffs,Haven,Yoru,4,1,25.00
+"Valorant Champions 2026",Playoffs,Haven,Killjoy,1,0,0.00
+"Valorant Champions 2026",Playoffs,Haven,Omen,7,4,57.14
+"Valorant Champions 2026",Playoffs,Haven,Phoenix,3,1,33.33
+"Valorant Champions 2026",Playoffs,Haven,Viper,3,3,100.00
+"Valorant Champions 2026",Playoffs,Haven,Cypher,1,1,100.00
+"VCT 2026: Americas Stage 2","Group Stage",Haven,Astra,5,1,20.00
+"VCT 2026: Americas Stage 2","Group Stage",Haven,Chamber,11,3,27.27
+"VCT 2026: Americas Stage 2","Group Stage",Haven,Neon,18,9,50.00
+"VCT 2026: Americas Stage 2","Group Stage",Haven,Phoenix,17,9,52.94
+"VCT 2026: Americas Stage 2","Group Stage",Haven,Sova,21,10,47.62
+"VCT 2026: Americas Stage 2","Group Stage",Haven,Cypher,10,7,70.00
+"VCT 2026: Americas Stage 2","Group Stage",Haven,Jett,3,1,33.33
+"VCT 2026: Americas Stage 2","Group Stage",Haven,Omen,17,10,58.82
+"VCT 2026: Americas Stage 2","Group Stage",Haven,Waylay,2,1,50.00
+"VCT 2026: Americas Stage 2","Group Stage",Haven,Fade,1,1,100.00
+"VCT 2026: Americas Stage 2","Group Stage",Haven,Breach,2,1,50.00
+"VCT 2026: Americas Stage 2","Group Stage",Haven,Viper,1,1,100.00
+"VCT 2026: Americas Stage 2","Group Stage",Haven,Vyse,1,1,100.00
+"VCT 2026: Americas Stage 2","Group Stage",Haven,Sage,1,0,0.00
+"VCT 2026: Americas Stage 2",Play-Ins,Haven,Astra,4,2,50.00
+"VCT 2026: Americas Stage 2",Play-Ins,Haven,Chamber,3,1,33.33
+"VCT 2026: Americas Stage 2",Play-Ins,Haven,Fade,2,1,50.00
+"VCT 2026: Americas Stage 2",Play-Ins,Haven,Phoenix,9,5,55.56
+"VCT 2026: Americas Stage 2",Play-Ins,Haven,Yoru,2,1,50.00
+"VCT 2026: Americas Stage 2",Play-Ins,Haven,Cypher,7,5,71.43
+"VCT 2026: Americas Stage 2",Play-Ins,Haven,Neon,11,6,54.55
+"VCT 2026: Americas Stage 2",Play-Ins,Haven,Sova,10,5,50.00
+"VCT 2026: Americas Stage 2",Play-Ins,Haven,Omen,8,4,50.00
+"VCT 2026: Americas Stage 2",Play-Ins,Haven,Viper,2,0,0.00
+"VCT 2026: Americas Stage 2",Play-Ins,Haven,Vyse,1,0,0.00
+"VCT 2026: Americas Stage 2",Play-Ins,Haven,Killjoy,1,0,0.00
+"VCT 2026: Americas Stage 2",Playoffs,Haven,Chamber,6,3,50.00
+"VCT 2026: Americas Stage 2",Playoffs,Haven,Neon,12,6,50.00
+"VCT 2026: Americas Stage 2",Playoffs,Haven,Omen,9,4,44.44
