@@ -251,6 +251,26 @@
           <div class="feature"><span class="feature-mark"></span><div><b>Рекомендації</b><span>Формуються на основі історичної статистики</span></div></div>
         </div>
       </section>
+      <div class="section-head" id="rag">
+        <div><h2>AI-рекомендації (RAG)</h2><p>Пошук релевантних фактів у knowledge_base.jsonl (TF-IDF + Cosine Similarity)</p></div>
+        <span class="tag">RAG</span>
+      </div>
+      <section class="panel">
+        <form id="ragForm" style="display:flex; gap:12px; flex-wrap:wrap;">
+          <input
+            type="text"
+            id="ragQuery"
+            placeholder="Наприклад: Ascent Paper Rex або Omen Breeze"
+            required
+            style="flex:1; min-width:240px; padding:12px 14px; border-radius:10px; border:1px solid var(--line); background:var(--panel-2); color:var(--text);"
+          />
+          <button type="submit" style="
+            padding: 12px 20px; border-radius: 10px; border: none; cursor: pointer; font-weight: 700;
+            color: white; background: linear-gradient(135deg, var(--blue), var(--cyan));
+          ">Отримати рекомендацію</button>
+        </form>
+        <div id="ragResult" style="margin-top: 16px; display: none;" class="insight"></div>
+      </section>
     </main>
 
     <div class="section-head" id="predict">
@@ -267,6 +287,7 @@
           ">Спрогнозувати</button>
         </form>
         <div id="predictResult" style="margin-top: 18px; display: none;" class="insight"></div>
+        
       </section>
 
     <footer>
@@ -386,6 +407,40 @@
       link.textContent = 'Прогноз (ML)';
       nav.appendChild(link);
     }
+    // 6. Обробка RAG-запиту
+    async function runRag(queryText) {
+      const ragBox = document.getElementById('ragResult');
+      ragBox.style.display = 'block';
+      ragBox.innerHTML = '<b>Пошук у базі знань...</b><p>Аналізуємо knowledge_base.jsonl...</p>';
+
+      try {
+        const res = await fetch('/api/rag', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ query: queryText, top_k: 3 })
+        });
+        const data = await res.json();
+        if (!res.ok) throw new Error(data.detail || 'Помилка RAG');
+
+        const sourcesHtml = (data.sources || [])
+          .map(s => `<li style="margin-bottom:6px;"><b>[Score: ${s.score}]</b> ${s.text}</li>`)
+          .join('');
+
+        ragBox.innerHTML = `
+          <b style="color:var(--cyan);">Рекомендація RAG:</b>
+          <p style="margin-bottom:10px;">${data.recommendation}</p>
+          ${sourcesHtml ? `<ul style="margin:0; padding-left:18px; color:var(--muted); font-size:11px; line-height:1.5;">${sourcesHtml}</ul>` : ''}
+        `;
+      } catch (err) {
+        ragBox.innerHTML = `<b style="color:#ff9caa;">Помилка RAG</b><p>${err.message}</p>`;
+      }
+    }
+
+    document.getElementById('ragForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const q = document.getElementById('ragQuery').value.trim();
+      if (q) runRag(q);
+    });
 
     // Старт
     loadSummary();
