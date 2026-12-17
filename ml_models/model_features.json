@@ -1,0 +1,9 @@
+[
+  "tournament_name",
+  "stage_name",
+  "match_type_name",
+  "map_name",
+  "team_name",
+  "opponent_team_name",
+  "agent_composition"
+]

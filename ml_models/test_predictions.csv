@@ -1,0 +1,203 @@
+tournament_name,stage_name,match_type_name,map_name,team_name,opponent_team_name,agent_composition,actual_target_won,predicted_target_won,predicted_win_probability
+Valorant Champions 2026,Group Stage,Decider (A),Ascent,FUT Esports,T1,Cypher|Jett|Omen|Phoenix|Sova,0,0,0.47830507356539076
+Valorant Champions 2026,Group Stage,Decider (A),Ascent,T1,FUT Esports,Chamber|Neon|Omen|Sage|Sova,1,0,0.44560068317768586
+Valorant Champions 2026,Group Stage,Decider (A),Sunset,FUT Esports,T1,Cypher|Neon|Omen|Sova|Waylay,0,0,0.4942580694893858
+Valorant Champions 2026,Group Stage,Decider (A),Sunset,T1,FUT Esports,Chamber|Fade|Neon|Omen|Sage,1,0,0.45909911375992823
+Valorant Champions 2026,Group Stage,Elimination (B),Summit,EDward Gaming,Global Esports,Fade|Neon|Omen|Sage|Yoru,0,0,0.4303564766909316
+Valorant Champions 2026,Group Stage,Elimination (B),Summit,Global Esports,EDward Gaming,Astra|Chamber|Fade|Neon|Sage,1,1,0.5141177277749686
+Valorant Champions 2026,Group Stage,Elimination (B),Sunset,EDward Gaming,Global Esports,Cypher|Kayo|Neon|Omen|Sova,0,0,0.4247938777469399
+Valorant Champions 2026,Group Stage,Elimination (B),Sunset,Global Esports,EDward Gaming,Chamber|Fade|Neon|Omen|Yoru,1,0,0.4959284670526267
+Valorant Champions 2026,Group Stage,Opening (C),Ascent,Paper Rex,Team Liquid,Chamber|Omen|Sage|Sova|Yoru,1,1,0.6111250929512587
+Valorant Champions 2026,Group Stage,Opening (C),Ascent,Team Liquid,Paper Rex,Cypher|Jett|Omen|Phoenix|Sova,0,0,0.37397101011264366
+Valorant Champions 2026,Group Stage,Opening (C),Haven,Paper Rex,Team Liquid,Astra|Chamber|Fade|Phoenix|Yoru,0,1,0.6305637639983989
+Valorant Champions 2026,Group Stage,Opening (C),Haven,Team Liquid,Paper Rex,Fade|Harbor|Killjoy|Raze|Yoru,1,0,0.4104265631819252
+Valorant Champions 2026,Group Stage,Opening (C),Lotus,Paper Rex,Team Liquid,Fade|Omen|Raze|Vyse|Yoru,1,1,0.5479666767511957
+Valorant Champions 2026,Group Stage,Opening (C),Lotus,Team Liquid,Paper Rex,Cypher|Fade|Omen|Raze|Yoru,0,0,0.411154912636152
+Valorant Champions 2026,Group Stage,Opening (D),Lotus,Mega Minors,Nongshim RedForce,Fade|Omen|Raze|Viper|Vyse,1,0,0.49767024316189246
+Valorant Champions 2026,Group Stage,Opening (D),Lotus,Nongshim RedForce,Mega Minors,Chamber|Fade|Neon|Omen|Viper,0,1,0.5486370385932136
+Valorant Champions 2026,Group Stage,Opening (D),Split,Mega Minors,Nongshim RedForce,Fade|Neon|Omen|Raze|Viper,1,0,0.38623499009958284
+Valorant Champions 2026,Group Stage,Opening (D),Split,Nongshim RedForce,Mega Minors,Fade|Neon|Omen|Viper|Yoru,0,1,0.6349214785815994
+Valorant Champions 2026,Playoffs,Upper Quarterfinals,Abyss,100 Thieves,G2 Esports,Cypher|Harbor|Jett|Phoenix|Sova,0,0,0.4558939891912743
+Valorant Champions 2026,Playoffs,Upper Quarterfinals,Abyss,G2 Esports,100 Thieves,Astra|Harbor|Neon|Sova|Waylay,1,1,0.5255495280144078
+Valorant Champions 2026,Playoffs,Upper Quarterfinals,Ascent,100 Thieves,G2 Esports,Cypher|Jett|Omen|Phoenix|Sova,0,1,0.5181253257407047
+Valorant Champions 2026,Playoffs,Upper Quarterfinals,Ascent,G2 Esports,100 Thieves,Chamber|Neon|Omen|Sova|Vyse,1,0,0.4442377653214797
+Valorant Masters London 2026,Playoffs,Lower Round 1,Ascent,FUT Esports,G2 Esports,Cypher|Jett|Omen|Sage|Sova,1,0,0.3930060878242186
+Valorant Masters London 2026,Playoffs,Lower Round 1,Ascent,G2 Esports,FUT Esports,Omen|Phoenix|Sova|Vyse|Waylay,0,1,0.5439591313984794
+Valorant Masters London 2026,Playoffs,Lower Round 1,Lotus,FUT Esports,G2 Esports,Fade|Neon|Omen|Raze|Vyse,1,0,0.2957076579817851
+Valorant Masters London 2026,Playoffs,Lower Round 1,Lotus,G2 Esports,FUT Esports,Fade|Omen|Raze|Viper|Vyse,0,1,0.7074209713573141
+Valorant Masters London 2026,Swiss Stage,Round 2 (1-0),Ascent,LEVIATÁN,Mega Minors,Chamber|Neon|Omen|Phoenix|Sova,1,1,0.6137536408552027
+Valorant Masters London 2026,Swiss Stage,Round 2 (1-0),Ascent,Mega Minors,LEVIATÁN,Astra|Jett|Phoenix|Sova|Vyse,0,0,0.4653053411354651
+Valorant Masters London 2026,Swiss Stage,Round 2 (1-0),Lotus,LEVIATÁN,Mega Minors,Jett|Omen|Raze|Skye|Vyse,0,0,0.48187328479281666
+Valorant Masters London 2026,Swiss Stage,Round 2 (1-0),Lotus,Mega Minors,LEVIATÁN,Fade|Omen|Raze|Viper|Vyse,1,1,0.5721764259288497
+Valorant Masters London 2026,Swiss Stage,Round 2 (1-0),Pearl,LEVIATÁN,Mega Minors,Astra|Chamber|Neon|Phoenix|Sova,1,0,0.4367211882573863
+Valorant Masters London 2026,Swiss Stage,Round 2 (1-0),Pearl,Mega Minors,LEVIATÁN,Astra|Sova|Tejo|Vyse|Waylay,0,1,0.5043474975773159
+Valorant Masters Santiago 2026,Playoffs,Upper Semifinals,Bind,Mega Minors,Paper Rex,Brimstone|Fade|Raze|Viper|Yoru,1,0,0.4727083707440286
+Valorant Masters Santiago 2026,Playoffs,Upper Semifinals,Bind,Paper Rex,Mega Minors,Brimstone|Gekko|Harbor|Raze|Skye,0,1,0.5105128919655807
+Valorant Masters Santiago 2026,Playoffs,Upper Semifinals,Pearl,Mega Minors,Paper Rex,Astra|Killjoy|Sova|Tejo|Waylay,1,1,0.571878136431025
+Valorant Masters Santiago 2026,Playoffs,Upper Semifinals,Pearl,Paper Rex,Mega Minors,Astra|Phoenix|Sova|Vyse|Yoru,0,0,0.4482528493480416
+Valorant Masters Santiago 2026,Swiss Stage,Round 1,Haven,EDward Gaming,Gentle Mates,Chamber|Neon|Omen|Sova|Viper,0,0,0.4302223710461629
+Valorant Masters Santiago 2026,Swiss Stage,Round 1,Haven,Gentle Mates,EDward Gaming,Astra|Cypher|Neon|Sova|Yoru,1,1,0.5500876642298693
+Valorant Masters Santiago 2026,Swiss Stage,Round 1,Pearl,EDward Gaming,Gentle Mates,Astra|Killjoy|Neon|Sova|Yoru,0,0,0.36692305119085844
+Valorant Masters Santiago 2026,Swiss Stage,Round 1,Pearl,Gentle Mates,EDward Gaming,Astra|Cypher|Fade|Neon|Yoru,1,1,0.6115637231330067
+VCT 2026: Americas Kickoff,Main Event,Middle Round 2,Corrode,100 Thieves,Sentinels,Fade|Omen|Sage|Veto|Waylay,1,1,0.5433430807586865
+VCT 2026: Americas Kickoff,Main Event,Middle Round 2,Corrode,Sentinels,100 Thieves,Fade|Omen|Tejo|Viper|Waylay,0,0,0.3918665133229804
+VCT 2026: Americas Kickoff,Main Event,Middle Round 2,Split,100 Thieves,Sentinels,Omen|Sage|Skye|Viper|Waylay,1,1,0.5322860073886114
+VCT 2026: Americas Kickoff,Main Event,Middle Round 2,Split,Sentinels,100 Thieves,Fade|Omen|Viper|Waylay|Yoru,0,0,0.38831856436986384
+VCT 2026: Americas Kickoff,Main Event,Middle Round 2,Breeze,Cloud9,ENVY,Astra|Jett|Sova|Viper|Yoru,0,1,0.5959978780743097
+VCT 2026: Americas Kickoff,Main Event,Middle Round 2,Breeze,ENVY,Cloud9,Astra|Jett|Sova|Viper|Yoru,1,0,0.4316216789473352
+VCT 2026: Americas Kickoff,Main Event,Middle Round 2,Pearl,Cloud9,ENVY,Astra|Chamber|Kayo|Neon|Tejo,1,1,0.5013893003052794
+VCT 2026: Americas Kickoff,Main Event,Middle Round 2,Pearl,ENVY,Cloud9,Astra|Killjoy|Neon|Sova|Yoru,0,0,0.4308951294141697
+VCT 2026: Americas Kickoff,Main Event,Middle Round 2,Split,Cloud9,ENVY,Chamber|Omen|Raze|Skye|Viper,1,1,0.6317566435162625
+VCT 2026: Americas Kickoff,Main Event,Middle Round 2,Split,ENVY,Cloud9,Jett|Omen|Skye|Viper|Yoru,0,0,0.40701736486755424
+VCT 2026: Americas Kickoff,Main Event,Middle Round 3,Bind,Cloud9,G2 Esports,Brimstone|Chamber|Raze|Skye|Viper,0,0,0.3369997145696756
+VCT 2026: Americas Kickoff,Main Event,Middle Round 3,Bind,G2 Esports,Cloud9,Brimstone|Chamber|Skye|Viper|Waylay,1,1,0.6626653270685963
+VCT 2026: Americas Kickoff,Main Event,Middle Round 3,Corrode,Cloud9,G2 Esports,Astra|Fade|Sage|Veto|Waylay,0,0,0.3746577850224145
+VCT 2026: Americas Kickoff,Main Event,Middle Round 3,Corrode,G2 Esports,Cloud9,Astra|Iso|Skye|Viper|Waylay,1,1,0.5811985547593349
+VCT 2026: Americas Kickoff,Main Event,Upper Round 3,Abyss,FURIA,G2 Esports,Astra|Omen|Sova|Tejo|Waylay,1,0,0.41055012657528117
+VCT 2026: Americas Kickoff,Main Event,Upper Round 3,Abyss,G2 Esports,FURIA,Astra|Breach|Jett|Tejo|Yoru,0,1,0.6256638187007995
+VCT 2026: Americas Kickoff,Main Event,Upper Round 3,Bind,FURIA,G2 Esports,Astra|Fade|Viper|Waylay|Yoru,0,0,0.37359642009963945
+VCT 2026: Americas Kickoff,Main Event,Upper Round 3,Bind,G2 Esports,FURIA,Brimstone|Chamber|Skye|Viper|Waylay,1,1,0.6430570126455123
+VCT 2026: Americas Kickoff,Main Event,Upper Round 3,Split,FURIA,G2 Esports,Fade|Omen|Viper|Waylay|Yoru,1,0,0.3886388950538425
+VCT 2026: Americas Kickoff,Main Event,Upper Round 3,Split,G2 Esports,FURIA,Breach|Fade|Omen|Viper|Waylay,0,1,0.628129287450983
+VCT 2026: Americas Stage 1,Group Stage,Week 1,Lotus,G2 Esports,MIBR,Fade|Harbor|Neon|Omen|Vyse,0,1,0.6553219221545759
+VCT 2026: Americas Stage 1,Group Stage,Week 1,Lotus,MIBR,G2 Esports,Fade|Neon|Omen|Raze|Vyse,1,0,0.2663666255853266
+VCT 2026: Americas Stage 1,Group Stage,Week 1,Split,G2 Esports,MIBR,Astra|Fade|Harbor|Neon|Vyse,0,1,0.6328769013311857
+VCT 2026: Americas Stage 1,Group Stage,Week 1,Split,MIBR,G2 Esports,Astra|Fade|Neon|Raze|Vyse,1,0,0.3325265040083798
+VCT 2026: Americas Stage 1,Group Stage,Week 1,Breeze,100 Thieves,Evil Geniuses,Harbor|Jett|Kayo|Sova|Viper,1,1,0.562613744975401
+VCT 2026: Americas Stage 1,Group Stage,Week 1,Breeze,Evil Geniuses,100 Thieves,Harbor|Kayo|Neon|Sova|Viper,0,0,0.37551063559630893
+VCT 2026: Americas Stage 1,Group Stage,Week 1,Haven,100 Thieves,Evil Geniuses,Cypher|Neon|Omen|Phoenix|Sova,1,1,0.6407487163631879
+VCT 2026: Americas Stage 1,Group Stage,Week 1,Haven,Evil Geniuses,100 Thieves,Killjoy|Neon|Omen|Sova|Viper,0,0,0.3993566906670154
+VCT 2026: Americas Stage 1,Group Stage,Week 2,Haven,Cloud9,ENVY,Killjoy|Neon|Omen|Sova|Viper,0,1,0.5151111503298977
+VCT 2026: Americas Stage 1,Group Stage,Week 2,Haven,ENVY,Cloud9,Astra|Chamber|Neon|Phoenix|Sova,1,0,0.4328386237932731
+VCT 2026: Americas Stage 1,Group Stage,Week 2,Pearl,Cloud9,ENVY,Astra|Neon|Skye|Tejo|Vyse,0,0,0.4838879131631156
+VCT 2026: Americas Stage 1,Group Stage,Week 2,Pearl,ENVY,Cloud9,Astra|Chamber|Neon|Phoenix|Sova,1,0,0.4214336352419059
+VCT 2026: Americas Stage 1,Group Stage,Week 2,Split,Cloud9,ENVY,Neon|Omen|Skye|Viper|Vyse,1,1,0.5055067467519031
+VCT 2026: Americas Stage 1,Group Stage,Week 2,Split,ENVY,Cloud9,Jett|Omen|Raze|Skye|Viper,0,0,0.3771419654825747
+VCT 2026: Americas Stage 1,Group Stage,Week 2,Haven,100 Thieves,Sentinels,Cypher|Neon|Omen|Phoenix|Sova,0,1,0.6138549172220424
+VCT 2026: Americas Stage 1,Group Stage,Week 2,Haven,Sentinels,100 Thieves,Killjoy|Neon|Omen|Sova|Viper,1,0,0.4177108039009301
+VCT 2026: Americas Stage 1,Group Stage,Week 2,Split,100 Thieves,Sentinels,Fade|Omen|Raze|Sage|Viper,0,1,0.5131612547474278
+VCT 2026: Americas Stage 1,Group Stage,Week 2,Split,Sentinels,100 Thieves,Neon|Omen|Sage|Skye|Viper,1,0,0.38703288433832705
+VCT 2026: Americas Stage 1,Group Stage,Week 3,Bind,ENVY,LEVIATÁN,Brimstone|Chamber|Neon|Skye|Viper,0,0,0.44142631322868864
+VCT 2026: Americas Stage 1,Group Stage,Week 3,Bind,LEVIATÁN,ENVY,Brimstone|Neon|Phoenix|Skye|Viper,1,1,0.5388895701218053
+VCT 2026: Americas Stage 1,Group Stage,Week 3,Fracture,ENVY,LEVIATÁN,Breach|Brimstone|Neon|Skye|Veto,0,0,0.43556594488876493
+VCT 2026: Americas Stage 1,Group Stage,Week 3,Fracture,LEVIATÁN,ENVY,Breach|Brimstone|Neon|Tejo|Waylay,1,0,0.47099990486167104
+VCT 2026: Americas Stage 1,Group Stage,Week 3,Haven,G2 Esports,LOUD,Astra|Chamber|Fade|Neon|Phoenix,1,1,0.5707106174475782
+VCT 2026: Americas Stage 1,Group Stage,Week 3,Haven,LOUD,G2 Esports,Neon|Omen|Sova|Viper|Vyse,0,0,0.34832578717463614
+VCT 2026: Americas Stage 1,Group Stage,Week 3,Pearl,G2 Esports,LOUD,Astra|Harbor|Neon|Sova|Vyse,1,1,0.6421020517023293
+VCT 2026: Americas Stage 1,Group Stage,Week 3,Pearl,LOUD,G2 Esports,Astra|Chamber|Kayo|Neon|Sova,0,0,0.38288838704699835
+VCT 2026: Americas Stage 1,Group Stage,Week 3,Haven,FURIA,KRÜ Esports,Cypher|Neon|Omen|Phoenix|Sova,0,1,0.5337029386586258
+VCT 2026: Americas Stage 1,Group Stage,Week 3,Haven,KRÜ Esports,FURIA,Cypher|Fade|Neon|Omen|Phoenix,1,0,0.4577071027987739
+VCT 2026: Americas Stage 1,Group Stage,Week 3,Lotus,FURIA,KRÜ Esports,Fade|Neon|Omen|Viper|Vyse,0,1,0.5203941052278983
+VCT 2026: Americas Stage 1,Group Stage,Week 3,Lotus,KRÜ Esports,FURIA,Fade|Neon|Omen|Viper|Vyse,1,0,0.4806368959453224
+VCT 2026: Americas Stage 1,Group Stage,Week 3,Breeze,100 Thieves,Mega Minors,Harbor|Jett|Kayo|Sova|Viper,0,0,0.4402040709827397
+VCT 2026: Americas Stage 1,Group Stage,Week 3,Breeze,Mega Minors,100 Thieves,Harbor|Jett|Kayo|Sova|Viper,1,1,0.5240363842785876
+VCT 2026: Americas Stage 1,Group Stage,Week 3,Lotus,100 Thieves,Mega Minors,Omen|Raze|Sage|Sova|Vyse,0,0,0.4313072533689711
+VCT 2026: Americas Stage 1,Group Stage,Week 3,Lotus,Mega Minors,100 Thieves,Fade|Neon|Omen|Viper|Vyse,1,1,0.5272709614020231
+VCT 2026: Americas Stage 1,Group Stage,Week 3,Pearl,100 Thieves,Mega Minors,Astra|Chamber|Fade|Neon|Phoenix,1,0,0.37396143274190585
+VCT 2026: Americas Stage 1,Group Stage,Week 3,Pearl,Mega Minors,100 Thieves,Astra|Killjoy|Neon|Sova|Tejo,0,1,0.5112970146719229
+VCT 2026: Americas Stage 1,Group Stage,Week 4,Breeze,FURIA,Sentinels,Astra|Harbor|Jett|Neon|Sova,0,0,0.4806486427912105
+VCT 2026: Americas Stage 1,Group Stage,Week 4,Breeze,Sentinels,FURIA,Harbor|Iso|Neon|Sova|Viper,1,0,0.44808614728312585
+VCT 2026: Americas Stage 1,Group Stage,Week 4,Haven,FURIA,Sentinels,Cypher|Neon|Omen|Phoenix|Sova,1,1,0.5346775173916453
+VCT 2026: Americas Stage 1,Group Stage,Week 4,Haven,Sentinels,FURIA,Killjoy|Neon|Omen|Sova|Viper,0,0,0.4739244345248415
+VCT 2026: Americas Stage 1,Group Stage,Week 4,Split,FURIA,Sentinels,Fade|Neon|Omen|Viper|Vyse,1,1,0.5454138353071102
+VCT 2026: Americas Stage 1,Group Stage,Week 4,Split,Sentinels,FURIA,Neon|Omen|Sage|Skye|Viper,0,0,0.4447868650059293
+VCT 2026: Americas Stage 1,Group Stage,Week 4,Breeze,Cloud9,LOUD,Harbor|Iso|Neon|Sova|Viper,0,1,0.5052882940493119
+VCT 2026: Americas Stage 1,Group Stage,Week 4,Breeze,LOUD,Cloud9,Astra|Harbor|Kayo|Neon|Sova,1,0,0.4406264678750309
+VCT 2026: Americas Stage 1,Group Stage,Week 4,Lotus,Cloud9,LOUD,Fade|Neon|Omen|Raze|Vyse,0,0,0.39167967617007027
+VCT 2026: Americas Stage 1,Group Stage,Week 4,Lotus,LOUD,Cloud9,Fade|Neon|Omen|Viper|Vyse,1,0,0.47419526527648054
+VCT 2026: Americas Stage 1,Group Stage,Week 4,Split,Cloud9,LOUD,Fade|Neon|Omen|Raze|Viper,1,1,0.5346095399663642
+VCT 2026: Americas Stage 1,Group Stage,Week 4,Split,LOUD,Cloud9,Fade|Neon|Omen|Viper|Vyse,0,0,0.4675591460898772
+VCT 2026: Americas Stage 1,Group Stage,Week 5,Bind,Evil Geniuses,KRÜ Esports,Brimstone|Neon|Phoenix|Skye|Viper,0,0,0.4932530079927115
+VCT 2026: Americas Stage 1,Group Stage,Week 5,Bind,KRÜ Esports,Evil Geniuses,Brimstone|Fade|Neon|Viper|Vyse,1,0,0.4796650379688851
+VCT 2026: Americas Stage 1,Group Stage,Week 5,Haven,Evil Geniuses,KRÜ Esports,Killjoy|Neon|Omen|Sova|Viper,1,0,0.48755753823849746
+VCT 2026: Americas Stage 1,Group Stage,Week 5,Haven,KRÜ Esports,Evil Geniuses,Cypher|Fade|Neon|Omen|Phoenix,0,0,0.4909253900350743
+VCT 2026: Americas Stage 1,Group Stage,Week 5,Lotus,Evil Geniuses,KRÜ Esports,Fade|Neon|Omen|Viper|Vyse,0,0,0.4678086792992852
+VCT 2026: Americas Stage 1,Group Stage,Week 5,Lotus,KRÜ Esports,Evil Geniuses,Fade|Neon|Omen|Viper|Vyse,1,1,0.540747404847191
+VCT 2026: Americas Stage 1,Group Stage,Week 5,Bind,LEVIATÁN,LOUD,Brimstone|Neon|Phoenix|Skye|Viper,1,1,0.5507316450434341
+VCT 2026: Americas Stage 1,Group Stage,Week 5,Bind,LOUD,LEVIATÁN,Brimstone|Chamber|Raze|Skye|Viper,0,0,0.4257199967325381
+VCT 2026: Americas Stage 1,Group Stage,Week 5,Breeze,LEVIATÁN,LOUD,Harbor|Jett|Neon|Omen|Sova,0,0,0.45420617277561176
+VCT 2026: Americas Stage 1,Group Stage,Week 5,Breeze,LOUD,LEVIATÁN,Astra|Harbor|Kayo|Neon|Sova,1,0,0.4431320882538329
+VCT 2026: Americas Stage 1,Group Stage,Week 5,Haven,LEVIATÁN,LOUD,Astra|Chamber|Neon|Phoenix|Sova,0,1,0.5427624243982099
+VCT 2026: Americas Stage 1,Group Stage,Week 5,Haven,LOUD,LEVIATÁN,Chamber|Neon|Omen|Phoenix|Sova,1,1,0.5438720004654067
+VCT 2026: Americas Stage 1,Playoffs,Lower Final,Ascent,G2 Esports,Mega Minors,Astra|Phoenix|Sova|Vyse|Yoru,1,0,0.46047999462713407
+VCT 2026: Americas Stage 1,Playoffs,Lower Final,Ascent,Mega Minors,G2 Esports,Jett|Omen|Sage|Sova|Vyse,0,0,0.435064861467256
+VCT 2026: Americas Stage 1,Playoffs,Lower Final,Breeze,G2 Esports,Mega Minors,Astra|Harbor|Neon|Sova|Vyse,0,1,0.593865675241599
+VCT 2026: Americas Stage 1,Playoffs,Lower Final,Breeze,Mega Minors,G2 Esports,Harbor|Jett|Kayo|Sova|Viper,1,0,0.43897620158541634
+VCT 2026: Americas Stage 1,Playoffs,Lower Final,Haven,G2 Esports,Mega Minors,Astra|Chamber|Fade|Neon|Phoenix,0,1,0.5256670408902706
+VCT 2026: Americas Stage 1,Playoffs,Lower Final,Haven,Mega Minors,G2 Esports,Cypher|Neon|Omen|Phoenix|Sova,1,0,0.4907727789291601
+VCT 2026: Americas Stage 1,Playoffs,Lower Final,Lotus,G2 Esports,Mega Minors,Fade|Omen|Raze|Viper|Vyse,1,1,0.661077626941744
+VCT 2026: Americas Stage 1,Playoffs,Lower Final,Lotus,Mega Minors,G2 Esports,Fade|Neon|Omen|Viper|Vyse,0,0,0.43114545329060056
+VCT 2026: Americas Stage 1,Playoffs,Lower Final,Pearl,G2 Esports,Mega Minors,Astra|Fade|Neon|Phoenix|Vyse,1,1,0.6286679771908174
+VCT 2026: Americas Stage 1,Playoffs,Lower Final,Pearl,Mega Minors,G2 Esports,Astra|Killjoy|Neon|Sova|Tejo,0,0,0.4056086170703071
+VCT 2026: Americas Stage 1,Playoffs,Lower Round 2,Breeze,100 Thieves,MIBR,Cypher|Harbor|Neon|Phoenix|Sova,1,1,0.5386212153507783
+VCT 2026: Americas Stage 1,Playoffs,Lower Round 2,Breeze,MIBR,100 Thieves,Astra|Harbor|Jett|Neon|Skye,0,0,0.4520049728494732
+VCT 2026: Americas Stage 1,Playoffs,Lower Round 2,Fracture,100 Thieves,MIBR,Brimstone|Cypher|Fade|Neon|Raze,1,0,0.45415239931637424
+VCT 2026: Americas Stage 1,Playoffs,Lower Round 2,Fracture,MIBR,100 Thieves,Brimstone|Cypher|Jett|Neon|Skye,0,0,0.4576253099811852
+VCT 2026: Americas Stage 1,Playoffs,Upper Round 1,Breeze,FURIA,LEVIATÁN,Harbor|Jett|Kayo|Sova|Viper,1,0,0.42455131438117066
+VCT 2026: Americas Stage 1,Playoffs,Upper Round 1,Breeze,LEVIATÁN,FURIA,Harbor|Jett|Neon|Omen|Sova,0,0,0.46338619127773306
+VCT 2026: Americas Stage 1,Playoffs,Upper Round 1,Pearl,FURIA,LEVIATÁN,Astra|Fade|Killjoy|Neon|Phoenix,0,1,0.6487682782018627
+VCT 2026: Americas Stage 1,Playoffs,Upper Round 1,Pearl,LEVIATÁN,FURIA,Astra|Chamber|Neon|Phoenix|Sova,1,1,0.5114633519233424
+VCT 2026: Americas Stage 1,Playoffs,Upper Round 1,Split,FURIA,LEVIATÁN,Fade|Neon|Omen|Viper|Vyse,0,0,0.4356802632423545
+VCT 2026: Americas Stage 1,Playoffs,Upper Round 1,Split,LEVIATÁN,FURIA,Fade|Neon|Omen|Phoenix|Viper,1,1,0.700459146745895
+VCT 2026: Americas Stage 2,Group Stage,Week 1,Breeze,100 Thieves,G2 Esports,Cypher|Harbor|Neon|Phoenix|Sova,1,0,0.4348953873690885
+VCT 2026: Americas Stage 2,Group Stage,Week 1,Breeze,G2 Esports,100 Thieves,Astra|Kayo|Neon|Sova|Viper,0,1,0.5718349364904054
+VCT 2026: Americas Stage 2,Group Stage,Week 1,Haven,100 Thieves,G2 Esports,Cypher|Neon|Omen|Phoenix|Sova,1,0,0.4872774557234966
+VCT 2026: Americas Stage 2,Group Stage,Week 1,Haven,G2 Esports,100 Thieves,Cypher|Neon|Omen|Phoenix|Sova,0,1,0.5937702775080111
+VCT 2026: Americas Stage 2,Group Stage,Week 1,Sunset,100 Thieves,G2 Esports,Cypher|Neon|Omen|Phoenix|Sova,0,0,0.46412922825622804
+VCT 2026: Americas Stage 2,Group Stage,Week 1,Sunset,G2 Esports,100 Thieves,Chamber|Neon|Omen|Sage|Skye,1,1,0.5956465548812464
+VCT 2026: Americas Stage 2,Group Stage,Week 1,Breeze,Mega Minors,MIBR,Harbor|Jett|Kayo|Sova|Viper,1,0,0.4958950522237876
+VCT 2026: Americas Stage 2,Group Stage,Week 1,Breeze,MIBR,Mega Minors,Cypher|Harbor|Neon|Phoenix|Sova,0,1,0.5108345247308397
+VCT 2026: Americas Stage 2,Group Stage,Week 1,Summit,Mega Minors,MIBR,Brimstone|Cypher|Kayo|Neon|Sova,1,1,0.5839748965925352
+VCT 2026: Americas Stage 2,Group Stage,Week 1,Summit,MIBR,Mega Minors,Cypher|Neon|Omen|Phoenix|Sova,0,1,0.5164072811980568
+VCT 2026: Americas Stage 2,Group Stage,Week 1,Sunset,Mega Minors,MIBR,Cypher|Neon|Omen|Phoenix|Sova,0,1,0.5610960501711346
+VCT 2026: Americas Stage 2,Group Stage,Week 1,Sunset,MIBR,Mega Minors,Cypher|Neon|Omen|Phoenix|Sova,1,1,0.5519905376560513
+VCT 2026: Americas Stage 2,Group Stage,Week 2,Breeze,FURIA,Mega Minors,Harbor|Jett|Kayo|Sova|Viper,0,0,0.35504028750328176
+VCT 2026: Americas Stage 2,Group Stage,Week 2,Breeze,Mega Minors,FURIA,Harbor|Jett|Kayo|Sova|Viper,1,1,0.5398657366600312
+VCT 2026: Americas Stage 2,Group Stage,Week 2,Summit,FURIA,Mega Minors,Chamber|Kayo|Omen|Sova|Waylay,0,0,0.36787688096836213
+VCT 2026: Americas Stage 2,Group Stage,Week 2,Summit,Mega Minors,FURIA,Brimstone|Cypher|Kayo|Neon|Sova,1,1,0.591331257172225
+VCT 2026: Americas Stage 2,Group Stage,Week 2,Split,ENVY,LEVIATÁN,Cypher|Omen|Raze|Skye|Viper,0,0,0.3388450640021478
+VCT 2026: Americas Stage 2,Group Stage,Week 2,Split,LEVIATÁN,ENVY,Fade|Neon|Omen|Phoenix|Viper,1,1,0.7075038135690381
+VCT 2026: Americas Stage 2,Group Stage,Week 2,Summit,ENVY,LEVIATÁN,Chamber|Fade|Neon|Omen|Sage,0,0,0.38708103675449906
+VCT 2026: Americas Stage 2,Group Stage,Week 2,Summit,LEVIATÁN,ENVY,Chamber|Fade|Neon|Omen|Phoenix,1,1,0.5872657000928759
+VCT 2026: Americas Stage 2,Group Stage,Week 3,Ascent,100 Thieves,Sentinels,Cypher|Jett|Omen|Phoenix|Sova,1,1,0.527343417689468
+VCT 2026: Americas Stage 2,Group Stage,Week 3,Ascent,Sentinels,100 Thieves,Cypher|Neon|Omen|Phoenix|Sova,0,0,0.4102987672024363
+VCT 2026: Americas Stage 2,Group Stage,Week 3,Breeze,100 Thieves,Sentinels,Cypher|Harbor|Neon|Phoenix|Sova,1,1,0.5369048001134972
+VCT 2026: Americas Stage 2,Group Stage,Week 3,Breeze,Sentinels,100 Thieves,Harbor|Phoenix|Sova|Viper|Waylay,0,0,0.3948762746639507
+VCT 2026: Americas Stage 2,Group Stage,Week 3,Sunset,100 Thieves,Sentinels,Cypher|Neon|Omen|Phoenix|Sova,0,1,0.5954077479231898
+VCT 2026: Americas Stage 2,Group Stage,Week 3,Sunset,Sentinels,100 Thieves,Cypher|Fade|Omen|Phoenix|Waylay,1,0,0.41141182119908304
+VCT 2026: Americas Stage 2,Group Stage,Week 3,Ascent,Evil Geniuses,MIBR,Omen|Sova|Veto|Vyse|Yoru,0,0,0.4340533044858076
+VCT 2026: Americas Stage 2,Group Stage,Week 3,Ascent,MIBR,Evil Geniuses,Cypher|Jett|Neon|Omen|Sova,1,1,0.5067317031295646
+VCT 2026: Americas Stage 2,Group Stage,Week 3,Haven,Evil Geniuses,MIBR,Cypher|Neon|Omen|Phoenix|Sova,0,1,0.5231748196029901
+VCT 2026: Americas Stage 2,Group Stage,Week 3,Haven,MIBR,Evil Geniuses,Cypher|Neon|Omen|Phoenix|Sova,1,1,0.598666546413273
+VCT 2026: Americas Stage 2,Group Stage,Week 4,Breeze,Evil Geniuses,Mega Minors,Jett|Omen|Phoenix|Sova|Viper,0,0,0.4942253011460706
+VCT 2026: Americas Stage 2,Group Stage,Week 4,Breeze,Mega Minors,Evil Geniuses,Harbor|Jett|Kayo|Sova|Viper,1,1,0.572474360009738
+VCT 2026: Americas Stage 2,Group Stage,Week 4,Lotus,Evil Geniuses,Mega Minors,Cypher|Fade|Omen|Raze|Viper,0,0,0.38345161716489606
+VCT 2026: Americas Stage 2,Group Stage,Week 4,Lotus,Mega Minors,Evil Geniuses,Fade|Omen|Raze|Viper|Vyse,1,1,0.6584140440897626
+VCT 2026: Americas Stage 2,Play-Ins,Lower Round 1,Breeze,BESTIA,Cloud9,Cypher|Harbor|Jett|Neon|Sova,1,0,0.40892421538526175
+VCT 2026: Americas Stage 2,Play-Ins,Lower Round 1,Breeze,Cloud9,BESTIA,Cypher|Harbor|Neon|Sova|Viper,0,1,0.706730200149104
+VCT 2026: Americas Stage 2,Play-Ins,Lower Round 1,Lotus,BESTIA,Cloud9,Cypher|Fade|Omen|Raze|Yoru,1,0,0.43789808014885245
+VCT 2026: Americas Stage 2,Play-Ins,Lower Round 1,Lotus,Cloud9,BESTIA,Fade|Neon|Omen|Viper|Vyse,0,1,0.518772800553459
+VCT 2026: Americas Stage 2,Play-Ins,Lower Round 3,Ascent,ENVY,G2 Esports,Chamber|Neon|Omen|Phoenix|Sova,1,1,0.5550373432721478
+VCT 2026: Americas Stage 2,Play-Ins,Lower Round 3,Ascent,G2 Esports,ENVY,Chamber|Omen|Sova|Vyse|Yoru,0,1,0.5449781114860065
+VCT 2026: Americas Stage 2,Play-Ins,Lower Round 3,Haven,ENVY,G2 Esports,Astra|Chamber|Neon|Phoenix|Sova,0,0,0.3251339674908822
+VCT 2026: Americas Stage 2,Play-Ins,Lower Round 3,Haven,G2 Esports,ENVY,Chamber|Fade|Neon|Omen|Yoru,1,1,0.5719674725115272
+VCT 2026: Americas Stage 2,Play-Ins,Lower Round 3,Lotus,ENVY,G2 Esports,Chamber|Fade|Neon|Omen|Viper,0,0,0.37926230905815983
+VCT 2026: Americas Stage 2,Play-Ins,Lower Round 3,Lotus,G2 Esports,ENVY,Omen|Raze|Skye|Viper|Vyse,1,1,0.6446510471467033
+VCT 2026: Americas Stage 2,Play-Ins,Lower Round 3,Lotus,Evil Geniuses,KRÜ Esports,Cypher|Fade|Omen|Raze|Viper,0,0,0.48588221625132283
+VCT 2026: Americas Stage 2,Play-Ins,Lower Round 3,Lotus,KRÜ Esports,Evil Geniuses,Chamber|Fade|Neon|Omen|Viper,1,0,0.4889737522708383
+VCT 2026: Americas Stage 2,Play-Ins,Lower Round 3,Summit,Evil Geniuses,KRÜ Esports,Cypher|Neon|Omen|Sova|Viper,1,1,0.5521481736403633
+VCT 2026: Americas Stage 2,Play-Ins,Lower Round 3,Summit,KRÜ Esports,Evil Geniuses,Chamber|Fade|Kayo|Neon|Omen,0,0,0.4144758544890236
+VCT 2026: Americas Stage 2,Play-Ins,Lower Round 3,Sunset,Evil Geniuses,KRÜ Esports,Cypher|Neon|Omen|Sova|Viper,1,1,0.5616086026263091
+VCT 2026: Americas Stage 2,Play-Ins,Lower Round 3,Sunset,KRÜ Esports,Evil Geniuses,Chamber|Fade|Kayo|Neon|Omen,0,0,0.4171142358487829
+VCT 2026: Americas Stage 2,Play-Ins,Upper Round 1,Breeze,BESTIA,KRÜ Esports,Cypher|Harbor|Jett|Neon|Sova,1,0,0.4695353613840871
+VCT 2026: Americas Stage 2,Play-Ins,Upper Round 1,Breeze,KRÜ Esports,BESTIA,Chamber|Kayo|Neon|Sova|Viper,0,0,0.41690211664709953
+VCT 2026: Americas Stage 2,Play-Ins,Upper Round 1,Summit,BESTIA,KRÜ Esports,Fade|Omen|Sage|Viper|Waylay,0,0,0.4686544217836903
+VCT 2026: Americas Stage 2,Play-Ins,Upper Round 1,Summit,KRÜ Esports,BESTIA,Chamber|Fade|Kayo|Neon|Omen,1,0,0.40824070296027426
+VCT 2026: Americas Stage 2,Play-Ins,Upper Round 1,Sunset,BESTIA,KRÜ Esports,Chamber|Cypher|Fade|Neon|Omen,0,0,0.4760669141541733
+VCT 2026: Americas Stage 2,Play-Ins,Upper Round 1,Sunset,KRÜ Esports,BESTIA,Chamber|Fade|Kayo|Neon|Omen,1,0,0.4175989120743735
+VCT 2026: Americas Stage 2,Play-Ins,Upper Round 1,Ascent,2Game Esports,FURIA,Cypher|Jett|Omen|Phoenix|Sova,1,0,0.380765648552607
+VCT 2026: Americas Stage 2,Play-Ins,Upper Round 1,Ascent,FURIA,2Game Esports,Neon|Omen|Phoenix|Sova|Vyse,0,0,0.481237034268468
+VCT 2026: Americas Stage 2,Play-Ins,Upper Round 1,Split,2Game Esports,FURIA,Jett|Omen|Raze|Skye|Viper,0,0,0.3411967956361437
+VCT 2026: Americas Stage 2,Play-Ins,Upper Round 1,Split,FURIA,2Game Esports,Fade|Neon|Omen|Phoenix|Viper,1,1,0.5919926967264206
+VCT 2026: Americas Stage 2,Play-Ins,Upper Round 1,Sunset,2Game Esports,FURIA,Cypher|Neon|Omen|Phoenix|Sova,0,0,0.49899858778056283
+VCT 2026: Americas Stage 2,Play-Ins,Upper Round 1,Sunset,FURIA,2Game Esports,Cypher|Fade|Neon|Omen|Phoenix,1,0,0.4889248432015284
